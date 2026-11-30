@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 04:06 UTC",
+ "updated": "2026-11-30 05:09 UTC",
  "count": 271,
  "jobs": [
   {
@@ -17,6 +17,38 @@
    "level": "",
    "source": "Glassdoor",
    "link": "https://www.glassdoor.ca/job-listing/j?jl=1010338716585"
+  },
+  {
+   "id": "df3e9af568",
+   "title": "Software Engineer",
+   "company": "AfterQuery Experts",
+   "city": "Vancouver",
+   "province": "BC",
+   "location": "Vancouver, British Columbia, Canada",
+   "workplace": "On-site",
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-03",
+   "pay": "USD 50 - 100 hourly",
+   "experience": "2+ years",
+   "level": "Junior / Entry",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4486120567"
+  },
+  {
+   "id": "95f8708791",
+   "title": "Software Developer",
+   "company": "AfterQuery Experts",
+   "city": "Vancouver",
+   "province": "BC",
+   "location": "Vancouver, British Columbia, Canada",
+   "workplace": "On-site",
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-03",
+   "pay": "USD 50 - 100 hourly",
+   "experience": "2+ years",
+   "level": "Junior / Entry",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4486127326"
   },
   {
    "id": "597a151a2d",
@@ -467,6 +499,22 @@
    "link": "https://www.linkedin.com/jobs/view/4480572720"
   },
   {
+   "id": "7f266c2e41",
+   "title": "Embedded Software Engineer",
+   "company": "Analog Devices",
+   "city": "Toronto",
+   "province": "ON",
+   "location": "Toronto, Ontario, Canada",
+   "workplace": "On-site",
+   "posted": "2026-11-28",
+   "first_seen": "2026-11-05",
+   "pay": "",
+   "experience": "",
+   "level": "",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4469376115"
+  },
+  {
    "id": "52337b5271",
    "title": "Programmer Technician (SMT)",
    "company": "Vexos",
@@ -691,6 +739,22 @@
    "link": "https://www.linkedin.com/jobs/view/4495889594"
   },
   {
+   "id": "c50b1a75f7",
+   "title": "Software Engineering - New Grad",
+   "company": "Ciena",
+   "city": "Ottawa",
+   "province": "ON",
+   "location": "Ottawa",
+   "workplace": "On-site",
+   "posted": "2026-11-27",
+   "first_seen": "2026-11-24",
+   "pay": "CAD 72,000 - 115,000 yearly",
+   "experience": "",
+   "level": "Junior / Entry",
+   "source": "Workday",
+   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Software-Engineering---New-Grad_R032171"
+  },
+  {
    "id": "8f732b4e82",
    "title": "Software Developer – SQL & Application Support (Global)",
    "company": "Inizio Engage",
@@ -801,22 +865,6 @@
    "level": "Junior / Entry",
    "source": "Indeed",
    "link": "https://jobs.lever.co/xsolla/a71646ad-6ac5-4103-b68c-3d399fc10b35"
-  },
-  {
-   "id": "7f266c2e41",
-   "title": "Embedded Software Engineer",
-   "company": "Analog Devices",
-   "city": "Toronto",
-   "province": "ON",
-   "location": "Toronto, Ontario, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-27",
-   "first_seen": "2026-11-05",
-   "pay": "",
-   "experience": "",
-   "level": "",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4469376115"
   },
   {
    "id": "e9f544c9ed",
@@ -1393,22 +1441,6 @@
    "level": "Internship",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4478181032"
-  },
-  {
-   "id": "c50b1a75f7",
-   "title": "Software Engineering - New Grad",
-   "company": "Ciena",
-   "city": "Ottawa",
-   "province": "ON",
-   "location": "Ottawa",
-   "workplace": "On-site",
-   "posted": "2026-11-25",
-   "first_seen": "2026-11-24",
-   "pay": "CAD 72,000 - 115,000 yearly",
-   "experience": "",
-   "level": "Junior / Entry",
-   "source": "Workday",
-   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Software-Engineering---New-Grad_R032171"
   },
   {
    "id": "3fcec9ecd5",
@@ -2849,38 +2881,6 @@
    "level": "",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4491433666"
-  },
-  {
-   "id": "df3e9af568",
-   "title": "Software Engineer",
-   "company": "AfterQuery Experts",
-   "city": "Vancouver",
-   "province": "BC",
-   "location": "Vancouver, British Columbia, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-03",
-   "pay": "USD 50 - 100 hourly",
-   "experience": "2+ years",
-   "level": "Junior / Entry",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4486120567"
-  },
-  {
-   "id": "95f8708791",
-   "title": "Software Developer",
-   "company": "AfterQuery Experts",
-   "city": "Vancouver",
-   "province": "BC",
-   "location": "Vancouver, British Columbia, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-03",
-   "pay": "USD 50 - 100 hourly",
-   "experience": "2+ years",
-   "level": "Junior / Entry",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4486127326"
   },
   {
    "id": "35de3b4edd",

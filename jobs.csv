@@ -1,5 +1,7 @@
 id,title,company,city,province,location,workplace,posted,first_seen,pay,experience,level,source,link
 f6c0393dbc,"Registered Social Worker (MSW, RSW) | Child & Youth Social Skills Development",The Skill Studio Co,Kitchener,ON,"Kitchener, Canada",On-site,2026-11-30,2026-11-29,CAD 85 - 110 hourly,,,Glassdoor,https://www.glassdoor.ca/job-listing/j?jl=1010338716585
+df3e9af568,Software Engineer,AfterQuery Experts,Vancouver,BC,"Vancouver, British Columbia, Canada",On-site,2026-11-30,2026-11-03,USD 50 - 100 hourly,2+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4486120567
+95f8708791,Software Developer,AfterQuery Experts,Vancouver,BC,"Vancouver, British Columbia, Canada",On-site,2026-11-30,2026-11-03,USD 50 - 100 hourly,2+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4486127326
 597a151a2d,Salesforce Developer- Enhance & Operate,Slalom,Vancouver,BC,Greater Vancouver Metropolitan Area,On-site,2026-11-30,2026-11-02,,2+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4409358117
 e96c25a1ea,Speech-Language Pathologist (SLP) | Child & Youth Development,Bliss Counselling,Kitchener,ON,"Kitchener, ON, Canada",On-site,2026-11-29,2026-11-29,CAD 90 - 110 hourly,,,Indeed,https://ca.indeed.com/viewjob?jk=813066ed057e2cb3
 692fb39578,"Registered Social Worker (MSW, RSW) | Child & Youth Social Skills Development",Bliss Counselling,Kitchener,ON,"Kitchener, ON, Canada",On-site,2026-11-29,2026-11-29,CAD 85 - 110 hourly,,,Indeed,https://ca.indeed.com/viewjob?jk=1547d09b5cd7c047
@@ -28,6 +30,7 @@ dac7006602,Intern-Stage Software Engineering Developer - Développeur en génie 
 b70f1fa687,Embedded C/C++ SW Developer Co-op/Intern,Nokia,Kanata,ON,"Kanata, Ontario, Canada",On-site,2026-11-28,2026-11-09,,,Internship,Linkedin,https://www.linkedin.com/jobs/view/4477315857
 704db41de7,AI Engineer I | Ingénieur.e IA I,Sadie,Quebec City,QC,"Saint-Laurent, Quebec, Canada",On-site,2026-11-28,2026-11-07,,,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4488476192
 cd67dd7114,.Net Developer,Descartes Systems Group,Waterloo,ON,"Waterloo, Ontario, Canada",On-site,2026-11-28,2026-11-07,,2+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4480572720
+7f266c2e41,Embedded Software Engineer,Analog Devices,Toronto,ON,"Toronto, Ontario, Canada",On-site,2026-11-28,2026-11-05,,,,Linkedin,https://www.linkedin.com/jobs/view/4469376115
 52337b5271,Programmer Technician (SMT),Vexos,Markham,ON,"Markham, ON, Canada",On-site,2026-11-27,2026-11-30,"CAD 55,000 yearly",2+ years,Junior / Entry,Indeed,https://ca.indeed.com/viewjob?jk=539b8c6b0c2703fc
 bf844ddd4d,Intern-Stage Onboard and Network Developer - Développeur de systèmes de bord et de réseau,CN,Quebec City,QC,"Quebec, Canada",On-site,2026-11-27,2026-11-29,,,Internship,Linkedin,https://www.linkedin.com/jobs/view/4495335743
 53a2156743,Junior Control Systems Software Designer,ATS Industrial Automation,Cambridge,ON,"Cambridge, Ontario, Canada",On-site,2026-11-27,2026-11-29,,2+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4495354042
@@ -42,6 +45,7 @@ a00a13106f,Software Developer – SQL & Application Support (Global),Ashfield He
 568ed38ec1,Web Developer,Y5 Creative,Vancouver,BC,"Vancouver, BC, Canada",On-site,2026-11-27,2026-11-28,CAD 40 - 42 hourly,,,Indeed,https://ca.indeed.com/viewjob?jk=19c5b87716130f13
 7cad5c1b6b,"Software Environment, Developer",iA Groupe financier,Montreal,QC,"Montréal, QC, Canada",On-site,2026-11-27,2026-11-28,,,,Indeed,https://ia.ca/en/carrieres/job/JR10028573
 8262f9ed5f,Développeur d'applications II - Guidewire (D2M),Wawanesa Insurance,Montreal,QC,"Montreal, Quebec, Canada",On-site,2026-11-27,2026-11-28,,,,Linkedin,https://www.linkedin.com/jobs/view/4495889594
+c50b1a75f7,Software Engineering - New Grad,Ciena,Ottawa,ON,Ottawa,On-site,2026-11-27,2026-11-24,"CAD 72,000 - 115,000 yearly",,Junior / Entry,Workday,https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Software-Engineering---New-Grad_R032171
 8f732b4e82,Software Developer – SQL & Application Support (Global),Inizio Engage,Ottawa,ON,"Ottawa, ON, Canada",On-site,2026-11-27,2026-11-19,"CAD 60,000 - 65,000 yearly",,,Indeed,https://inizio.wd3.myworkdayjobs.com/Ashfield_Canada/job/Montreal/Software-Developer---SQL---Application-Support--Global-_JR37110
 ea2b39fd79,Internship – AI Developer (5 positions) (IMS/ADB),International Civil Aviation Organization,Montreal,QC,"Montreal, Quebec, Canada",On-site,2026-11-27,2026-11-18,,,Internship,Linkedin,https://www.linkedin.com/jobs/view/4491700527
 823e5f14d6,AI Inference Core - Software Integration Engineer,Cerebras,Toronto,ON,"Toronto, Ontario, Canada",On-site,2026-11-27,2026-11-08,,,,Linkedin,https://www.linkedin.com/jobs/view/4488109401
@@ -49,7 +53,6 @@ ea2b39fd79,Internship – AI Developer (5 positions) (IMS/ADB),International Civ
 a5b4075c1e,DevSecOps Engineer,KPMG Canada,Hamilton,ON,"Hamilton, Ontario, Canada",On-site,2026-11-27,2026-11-08,,2+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4488112142
 1c50b08196,Software Developer I,Jeppesen ForeFlight,Montreal,QC,"Montreal, Quebec, Canada",Hybrid,2026-11-27,2026-11-06,,1+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4479173209
 85a2a1923e,"Junior Frontend Developer, Custom Webshop Development",Xsolla,Montreal,QC,"Montréal, QC, Canada",On-site,2026-11-27,2026-11-05,,1+ years,Junior / Entry,Indeed,https://jobs.lever.co/xsolla/a71646ad-6ac5-4103-b68c-3d399fc10b35
-7f266c2e41,Embedded Software Engineer,Analog Devices,Toronto,ON,"Toronto, Ontario, Canada",On-site,2026-11-27,2026-11-05,,,,Linkedin,https://www.linkedin.com/jobs/view/4469376115
 e9f544c9ed,Firmware Design Intern,Semtech,Ottawa,ON,"Ottawa, Ontario, Canada",On-site,2026-11-27,2026-11-05,,,Internship,Linkedin,https://www.linkedin.com/jobs/view/4471600010
 22c3d96064,"Software Engineering Co-Op (Waterdown, CAN)",L3Harris Technologies,Waterdown,ON,"Waterdown, Ontario, Canada",On-site,2026-11-27,2026-11-02,,,Internship,Linkedin,https://www.linkedin.com/jobs/view/4469116378
 df87df247a,"Systems Intern - Validation, Software, Design, Architecture & Packaging (Canada)",Tenstorrent,Vancouver,BC,"Vancouver, British Columbia, Canada",On-site,2026-11-26,2026-11-29,,,Internship,Linkedin,https://www.linkedin.com/jobs/view/4479514505
@@ -86,7 +89,6 @@ b27310216b,Programmeur-analyste Microsoft Access / VB/VBA,Astek,Quebec City,QC,"
 57c493e7bd,EPM Solution Analyst - Internship,StafinGo,Toronto,ON,"Toronto, Ontario, Canada",On-site,2026-11-25,2026-11-25,CAD 25 - 30 hourly,,Internship,Linkedin,https://www.linkedin.com/jobs/view/4493446955
 d03c3d4f88,FY27 Intern - Deep Learning Research Internship - Canada (4 Months),Qualcomm,Markham,ON,"Markham, Ontario, Canada",On-site,2026-11-25,2026-11-25,,1+ years,Internship,Linkedin,https://www.linkedin.com/jobs/view/4486073288
 0eda848f1b,"Student Intern, Processes and Applications, Programmer",Celestica,Toronto,ON,"Toronto, Ontario, Canada",Hybrid,2026-11-25,2026-11-25,,,Internship,Linkedin,https://www.linkedin.com/jobs/view/4478181032
-c50b1a75f7,Software Engineering - New Grad,Ciena,Ottawa,ON,Ottawa,On-site,2026-11-25,2026-11-24,"CAD 72,000 - 115,000 yearly",,Junior / Entry,Workday,https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Software-Engineering---New-Grad_R032171
 3fcec9ecd5,AI LLM Analyst,Accenture,Mississauga,ON,"Mississauga, Ontario, Canada",On-site,2026-11-25,2026-11-15,,2+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4481157896
 5c352446b0,AI/ML & Data Platform Specialist- Snowflake/ Databricks,Accenture,Mississauga,ON,"Mississauga, Ontario, Canada",On-site,2026-11-25,2026-11-15,,2+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4481163656
 063f9b4709,Analyste informatique,Hydro Québec,Quebec City,QC,"Varennes, Quebec, Canada",On-site,2026-11-25,2026-11-09,,,,Linkedin,https://www.linkedin.com/jobs/view/4487674939
@@ -177,8 +179,6 @@ b6d7574c66,Drupal Developer,Universal Health Hub,Markham,ON,"Markham, ON, Canada
 98670f118a,Job Developer-Full-Time-Kelowna BC,Serco,Vancouver,BC,"North Vancouver, BC, Canada",On-site,2026-11-23,2026-11-22,"CAD 66,000 - 66,500 yearly",,,Indeed,https://careers.serco-na.com/us/en/job/36513/Job-Developer-Full-Time-Kelowna-BC
 868b810948,Analyste informatique - VB.net / C#,Hydro Québec,Quebec City,QC,"Chicoutimi, Quebec, Canada",On-site,2026-11-23,2026-11-19,,,,Linkedin,https://www.linkedin.com/jobs/view/4491421209
 7b412ba72c,Web Developer,Spait Infotech,Canada,,Canada,On-site,2026-11-23,2026-11-18,,,,Linkedin,https://www.linkedin.com/jobs/view/4491433666
-df3e9af568,Software Engineer,AfterQuery Experts,Vancouver,BC,"Vancouver, British Columbia, Canada",On-site,2026-11-23,2026-11-03,USD 50 - 100 hourly,2+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4486120567
-95f8708791,Software Developer,AfterQuery Experts,Vancouver,BC,"Vancouver, British Columbia, Canada",On-site,2026-11-23,2026-11-03,USD 50 - 100 hourly,2+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4486127326
 35de3b4edd,Software Engineer - Python - Cloud - graduate level,Canonical,Canada,,Canada,On-site,2026-11-23,2026-11-02,,,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4433377410
 9f5acc8548,"Backend / API Engineer, Radar",Stripe,Toronto,ON,Toronto,On-site,2026-11-23,2026-10-21,,2+ years,Junior / Entry,Greenhouse,https://stripe.com/jobs/search?gh_jid=8301379
 4d1c0bd6d1,Java Développeur Fullstack,Société Générale,Montreal,QC,"Montréal, QC, Canada",On-site,2026-11-22,2026-11-24,,,,Indeed,https://careers.societegenerale.com/offres-d-emploi/java-developpeur-fullstack-260003LT-fr
