@@ -2,9 +2,9 @@
 
 Junior, new grad, entry-level, intern and co-op software, data and IT roles in Canada, with a focus on Kitchener-Waterloo-Cambridge and the Greater Toronto Area. Many come straight from company careers pages, including small local companies that don't post on LinkedIn.
 
-**247 open roles** · updated 2026-11-30 21:28 UTC · 🆕 = first seen in the last 48 hours
+**249 open roles** · updated 2026-11-30 23:47 UTC · 🆕 = first seen in the last 48 hours
 
-- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (10) · [Greater Toronto Area](#greater-toronto-area) (78) · [Remote in Canada](#remote-in-canada) (19) · [Elsewhere in Canada](#elsewhere-in-canada) (140)
+- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (10) · [Greater Toronto Area](#greater-toronto-area) (80) · [Remote in Canada](#remote-in-canada) (19) · [Elsewhere in Canada](#elsewhere-in-canada) (140)
 - Spreadsheet: [`jobs.csv`](jobs.csv) · JSON: [`jobs.json`](jobs.json) · recently closed: [`archive.csv`](archive.csv)
 - Google Sheets: in an empty sheet, type `=IMPORTDATA("https://raw.githubusercontent.com/MeetPatel8575/canada-early-career-tech-jobs/main/jobs.csv")` in cell A1. It refreshes about every hour.
 
@@ -31,6 +31,8 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 |---|---|---|---|---|---|---|
 | Wonderbrands | 🆕 Fullstack Software Developer (Open to New Graduates) - Hybrid | Etobicoke, ON (Hybrid) | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4481204483) |
 | Revature | 🆕 Entry Level Software Developer | Mississauga, ON | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4495911844) |
+| VySystems | Python Developer | Mississauga, ON | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4490786087) |
+| Amazon | DevOps Engineer, AFT | Toronto, ON | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4472207912) |
 | Ramp | Software Engineer, Production Engineering | Toronto, ON | 2026-11-29 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4407558987) |
 | SOTI | Software Developer(Android focused) | Mississauga, ON (Hybrid) | 2026-11-29 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4480564081) |
 | DoorDash | Software Engineer, Entry-Level (Graduation Date Winter 2026 - Spring/Summer 2027) | Toronto, ON | 2026-11-29 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4461991238) |
@@ -136,6 +138,7 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 
 | Company | Role | Location | Posted | Pay | Source | |
 |---|---|---|---|---|---|---|
+| Artefact | AI Applied Engineer | Montreal, QC | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4493600642) |
 | Hydro Québec | Analyste informatique | Quebec City, QC | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4487674939) |
 | MDA Space | Satellite Flight Software (FSW) Systems Engineer | Quebec City, QC | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4485788467) |
 | MDA Space | Electronic Circuit Automation and DevOps Developer/Engineer | Quebec City, QC | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4476861436) |
@@ -233,7 +236,6 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | Zenith Medical Centre | Full-Stack Web App Developer | Gloucester, ON | 2026-11-23 | CAD 20 - 25 hourly | Indeed | [Apply](https://ca.indeed.com/viewjob?jk=89d4beca1cc44c95) |
 | Polaris Motion | AI-Enabled .NET UI/UX Software Developer - Advanced Motion Control & Visualization | Victoria, BC | 2026-11-23 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4494046641) |
 | Ville de Québec | Technicienne-analyste ou technicien-analyste en informatique (programmeur-analyste .net - dynamics 365) | Quebec City, QC | 2026-11-23 | CAD 66,600 - 98,609 yearly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4493670133) |
-| Artefact | AI Applied Engineer | Montreal, QC | 2026-11-23 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4493600642) |
 | Boston Pizza International Inc | Omnichannel Menu Technician (Temporary) | Richmond, BC | 2026-11-23 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4494045363) |
 | Revenu Québec | Stagiaire en développement informatique | Quebec City, QC | 2026-11-23 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4493664203) |
 | Trackunit | Software Engineer | London, ON | 2026-11-23 | CAD 80,000 - 110,000 yearly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4494014051) |
@@ -277,4 +279,4 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | mthree Recruiting Portal | Junior Java Developer | Halifax, NS | 2026-09-03 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4710618006) |
 | mthree Recruiting Portal | Développeur génie logiciel / Junior Software Developer – Canada (Montreal) | Montreal, QC | 2024-06-04 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374534006) |
 
-839 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).
+837 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).
