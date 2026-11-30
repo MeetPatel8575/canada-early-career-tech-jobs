@@ -1,7 +1,39 @@
 {
- "updated": "2026-11-30 00:32 UTC",
- "count": 267,
+ "updated": "2026-11-30 04:06 UTC",
+ "count": 271,
  "jobs": [
+  {
+   "id": "f6c0393dbc",
+   "title": "Registered Social Worker (MSW, RSW) | Child & Youth Social Skills Development",
+   "company": "The Skill Studio Co",
+   "city": "Kitchener",
+   "province": "ON",
+   "location": "Kitchener, Canada",
+   "workplace": "On-site",
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-29",
+   "pay": "CAD 85 - 110 hourly",
+   "experience": "",
+   "level": "",
+   "source": "Glassdoor",
+   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010338716585"
+  },
+  {
+   "id": "597a151a2d",
+   "title": "Salesforce Developer- Enhance & Operate",
+   "company": "Slalom",
+   "city": "Vancouver",
+   "province": "BC",
+   "location": "Greater Vancouver Metropolitan Area",
+   "workplace": "On-site",
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-02",
+   "pay": "",
+   "experience": "2+ years",
+   "level": "Junior / Entry",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4409358117"
+  },
   {
    "id": "e96c25a1ea",
    "title": "Speech-Language Pathologist (SLP) | Child & Youth Development",
@@ -35,20 +67,20 @@
    "link": "https://ca.indeed.com/viewjob?jk=1547d09b5cd7c047"
   },
   {
-   "id": "f6c0393dbc",
-   "title": "Registered Social Worker (MSW, RSW) | Child & Youth Social Skills Development",
-   "company": "The Skill Studio Co",
-   "city": "Kitchener",
+   "id": "3469d52a42",
+   "title": "Programmer-Machinist - Waterloo",
+   "company": "Randstad",
+   "city": "Waterloo",
    "province": "ON",
-   "location": "Kitchener, Canada",
+   "location": "Waterloo, Canada",
    "workplace": "On-site",
    "posted": "2026-11-29",
-   "first_seen": "2026-11-29",
-   "pay": "CAD 85 - 110 hourly",
+   "first_seen": "2026-11-28",
+   "pay": "CAD 35 - 37 hourly",
    "experience": "",
    "level": "",
    "source": "Glassdoor",
-   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010338716585"
+   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010338291700"
   },
   {
    "id": "2e20a2b66a",
@@ -179,6 +211,22 @@
    "link": "https://www.linkedin.com/jobs/view/4446941012"
   },
   {
+   "id": "5185c8980b",
+   "title": "Android Developer",
+   "company": "MMIST Inc.",
+   "city": "Ottawa",
+   "province": "ON",
+   "location": "Ottawa, ON, Canada",
+   "workplace": "On-site",
+   "posted": "2026-11-28",
+   "first_seen": "2026-11-30",
+   "pay": "CAD 100,000 - 130,000 yearly",
+   "experience": "",
+   "level": "",
+   "source": "Indeed",
+   "link": "https://mmist.bamboohr.com/careers/199?postedDate=2026-11-27"
+  },
+  {
    "id": "147c70cf8e",
    "title": "Intern-Stage Software Engineering Developer - Développeur en génie logiciel",
    "company": "CN",
@@ -241,22 +289,6 @@
    "level": "Internship",
    "source": "Indeed",
    "link": "https://ca.indeed.com/viewjob?jk=07307aede658b2f2"
-  },
-  {
-   "id": "3469d52a42",
-   "title": "Programmer-Machinist - Waterloo",
-   "company": "Randstad",
-   "city": "Waterloo",
-   "province": "ON",
-   "location": "Waterloo, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-28",
-   "first_seen": "2026-11-28",
-   "pay": "CAD 35 - 37 hourly",
-   "experience": "",
-   "level": "",
-   "source": "Glassdoor",
-   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010338291700"
   },
   {
    "id": "4497c1838b",
@@ -433,6 +465,22 @@
    "level": "Junior / Entry",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4480572720"
+  },
+  {
+   "id": "52337b5271",
+   "title": "Programmer Technician (SMT)",
+   "company": "Vexos",
+   "city": "Markham",
+   "province": "ON",
+   "location": "Markham, ON, Canada",
+   "workplace": "On-site",
+   "posted": "2026-11-27",
+   "first_seen": "2026-11-30",
+   "pay": "CAD 55,000 yearly",
+   "experience": "2+ years",
+   "level": "Junior / Entry",
+   "source": "Indeed",
+   "link": "https://ca.indeed.com/viewjob?jk=539b8c6b0c2703fc"
   },
   {
    "id": "bf844ddd4d",
@@ -707,13 +755,29 @@
    "link": "https://www.linkedin.com/jobs/view/4434719499"
   },
   {
+   "id": "a5b4075c1e",
+   "title": "DevSecOps Engineer",
+   "company": "KPMG Canada",
+   "city": "Hamilton",
+   "province": "ON",
+   "location": "Hamilton, Ontario, Canada",
+   "workplace": "On-site",
+   "posted": "2026-11-27",
+   "first_seen": "2026-11-08",
+   "pay": "",
+   "experience": "2+ years",
+   "level": "Junior / Entry",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4488112142"
+  },
+  {
    "id": "1c50b08196",
    "title": "Software Developer I",
    "company": "Jeppesen ForeFlight",
    "city": "Montreal",
    "province": "QC",
    "location": "Montreal, Quebec, Canada",
-   "workplace": "On-site",
+   "workplace": "Hybrid",
    "posted": "2026-11-27",
    "first_seen": "2026-11-06",
    "pay": "",
