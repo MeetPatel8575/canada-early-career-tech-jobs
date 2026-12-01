@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 03:18 UTC",
+ "updated": "2026-12-01 04:22 UTC",
  "count": 245,
  "jobs": [
   {
@@ -17,6 +17,22 @@
    "level": "Junior / Entry",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4496552347"
+  },
+  {
+   "id": "063f9b4709",
+   "title": "Analyste informatique",
+   "company": "Hydro Québec",
+   "city": "Quebec City",
+   "province": "QC",
+   "location": "Varennes, Quebec, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-01",
+   "first_seen": "2026-11-09",
+   "pay": "",
+   "experience": "",
+   "level": "",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4487674939"
   },
   {
    "id": "a8f6358d53",
@@ -121,7 +137,7 @@
    "city": "Mississauga",
    "province": "ON",
    "location": "Mississauga, Ontario, Canada",
-   "workplace": "Hybrid",
+   "workplace": "On-site",
    "posted": "2026-11-30",
    "first_seen": "2026-11-15",
    "pay": "",
@@ -145,22 +161,6 @@
    "level": "",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4472207912"
-  },
-  {
-   "id": "063f9b4709",
-   "title": "Analyste informatique",
-   "company": "Hydro Québec",
-   "city": "Quebec City",
-   "province": "QC",
-   "location": "Varennes, Quebec, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-30",
-   "first_seen": "2026-11-09",
-   "pay": "",
-   "experience": "",
-   "level": "",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4487674939"
   },
   {
    "id": "c8223b2fa1",
