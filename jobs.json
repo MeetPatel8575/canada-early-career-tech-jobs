@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01 14:20 UTC",
- "count": 239,
+ "updated": "2026-12-01 17:06 UTC",
+ "count": 234,
  "jobs": [
   {
    "id": "2582b56dbf",
@@ -137,7 +137,7 @@
    "city": "Montreal",
    "province": "QC",
    "location": "Montreal, Quebec, Canada",
-   "workplace": "On-site",
+   "workplace": "Hybrid",
    "posted": "2026-12-01",
    "first_seen": "2026-11-05",
    "pay": "",
@@ -217,7 +217,7 @@
    "city": "Niagara Falls",
    "province": "ON",
    "location": "Niagara Falls, ON, Canada",
-   "workplace": "Hybrid",
+   "workplace": "On-site",
    "posted": "2026-11-30",
    "first_seen": "2026-11-29",
    "pay": "CAD 78,000 - 85,000 yearly",
@@ -257,6 +257,22 @@
    "level": "",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4493600642"
+  },
+  {
+   "id": "7b412ba72c",
+   "title": "Web Developer",
+   "company": "Spait Infotech",
+   "city": "Canada",
+   "province": "",
+   "location": "Canada",
+   "workplace": "On-site",
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-18",
+   "pay": "",
+   "experience": "",
+   "level": "",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4491433666"
   },
   {
    "id": "6592e8dbec",
@@ -505,7 +521,7 @@
    "city": "Mississauga",
    "province": "ON",
    "location": "Mississauga, Ontario, Canada",
-   "workplace": "On-site",
+   "workplace": "Hybrid",
    "posted": "2026-11-29",
    "first_seen": "2026-11-08",
    "pay": "",
@@ -2179,22 +2195,6 @@
    "link": "https://ubc.wd10.myworkdayjobs.com/en-US/ubcstaffjobs/job/UBC-Hospital-Site---Vancouver-BC-Canada/Software-Developer_JR26751-1"
   },
   {
-   "id": "ef8c38a6d8",
-   "title": "OpenEdge Developer - Remote",
-   "company": "Randstad Digital",
-   "city": "Toronto",
-   "province": "ON",
-   "location": "Greater Toronto Area, Canada",
-   "workplace": "Remote",
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-24",
-   "pay": "",
-   "experience": "1+ years",
-   "level": "Junior / Entry",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4494310308"
-  },
-  {
    "id": "4e86fc7537",
    "title": "Associate Java Full-Stack Developer",
    "company": "Priceline.com",
@@ -2995,38 +2995,6 @@
    "link": "https://www.linkedin.com/jobs/view/4494078106"
   },
   {
-   "id": "868b810948",
-   "title": "Analyste informatique - VB.net / C#",
-   "company": "Hydro Québec",
-   "city": "Quebec City",
-   "province": "QC",
-   "location": "Chicoutimi, Quebec, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-19",
-   "pay": "",
-   "experience": "",
-   "level": "",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4491421209"
-  },
-  {
-   "id": "7b412ba72c",
-   "title": "Web Developer",
-   "company": "Spait Infotech",
-   "city": "Canada",
-   "province": "",
-   "location": "Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-18",
-   "pay": "",
-   "experience": "",
-   "level": "",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4491433666"
-  },
-  {
    "id": "35de3b4edd",
    "title": "Software Engineer - Python - Cloud - graduate level",
    "company": "Canonical",
@@ -3185,38 +3153,6 @@
    "level": "Junior / Entry",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4482833918"
-  },
-  {
-   "id": "a85c439b64",
-   "title": "Développeur(e) logiciel",
-   "company": "L3Harris Technologies",
-   "city": "Montreal",
-   "province": "QC",
-   "location": "Montreal, Quebec, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-21",
-   "first_seen": "2026-11-22",
-   "pay": "",
-   "experience": "",
-   "level": "",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4492888928"
-  },
-  {
-   "id": "9efe927043",
-   "title": "Junior Software Developer",
-   "company": "ATS Industrial Automation",
-   "city": "Woodbridge",
-   "province": "ON",
-   "location": "Woodbridge, Ontario, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-21",
-   "first_seen": "2026-11-02",
-   "pay": "",
-   "experience": "",
-   "level": "Junior / Entry",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4476857160"
   },
   {
    "id": "606b698c04",
@@ -3393,22 +3329,6 @@
    "level": "",
    "source": "Indeed",
    "link": "https://secure.ukgready.ca/ta/6213208.careers?ShowJob=520220674"
-  },
-  {
-   "id": "205eaa4790",
-   "title": "Junior Software Developer",
-   "company": "Hootsuite",
-   "city": "Toronto",
-   "province": "ON",
-   "location": "Toronto, Ontario, Canada, Vancouver, British Columbia, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-06",
-   "first_seen": "2026-11-06",
-   "pay": "",
-   "experience": "1+ years",
-   "level": "Junior / Entry",
-   "source": "Greenhouse",
-   "link": "https://job-boards.greenhouse.io/hootsuite/jobs/8359647"
   },
   {
    "id": "8228e5221a",
