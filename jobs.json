@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01 20:45 UTC",
- "count": 235,
+ "updated": "2026-12-01 21:45 UTC",
+ "count": 232,
  "jobs": [
   {
    "id": "2582b56dbf",
@@ -217,7 +217,7 @@
    "city": "Montreal",
    "province": "QC",
    "location": "Montreal, Quebec, Canada",
-   "workplace": "On-site",
+   "workplace": "Hybrid",
    "posted": "2026-12-01",
    "first_seen": "2026-11-05",
    "pay": "",
@@ -681,7 +681,7 @@
    "city": "Mississauga",
    "province": "ON",
    "location": "Mississauga, Ontario, Canada",
-   "workplace": "On-site",
+   "workplace": "Hybrid",
    "posted": "2026-11-29",
    "first_seen": "2026-11-08",
    "pay": "",
@@ -2355,22 +2355,6 @@
    "link": "https://www.linkedin.com/jobs/view/4494149962"
   },
   {
-   "id": "f3b24cf037",
-   "title": "Java Full Stack Developer",
-   "company": "Quantum World Technologies Inc.",
-   "city": "Montreal",
-   "province": "QC",
-   "location": "Montreal, Quebec, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-24",
-   "pay": "",
-   "experience": "",
-   "level": "",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4494158368"
-  },
-  {
    "id": "88096b894e",
    "title": "Automation Analyst, Continuous Improvement",
    "company": "CST Savings",
@@ -2707,22 +2691,6 @@
    "link": "https://www.linkedin.com/jobs/view/4494108166"
   },
   {
-   "id": "538bc0340d",
-   "title": "Programmeur(euse)-analyste | Éditeur de logiciels | Transport",
-   "company": "Kernel Solutions",
-   "city": "Quebec City",
-   "province": "QC",
-   "location": "St-Jérôme, Quebec, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "pay": "",
-   "experience": "",
-   "level": "",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4494013909"
-  },
-  {
    "id": "8d4c79846d",
    "title": "Junior AI Developer",
    "company": "Innovation Federal Credit Union",
@@ -2737,22 +2705,6 @@
    "level": "Junior / Entry",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4493966078"
-  },
-  {
-   "id": "d180439296",
-   "title": "Full Stack Engineer",
-   "company": "AfterQuery Experts",
-   "city": "Vancouver",
-   "province": "BC",
-   "location": "Vancouver, British Columbia, Canada",
-   "workplace": "Remote",
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "pay": "USD 50 - 100 hourly",
-   "experience": "2+ years",
-   "level": "Junior / Entry",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4493602430"
   },
   {
    "id": "a3aa883046",
