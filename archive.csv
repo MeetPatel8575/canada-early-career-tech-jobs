@@ -1,6 +1,7 @@
 id,title,company,city,province,location,workplace,posted,first_seen,pay,experience,level,source,link
 e2f2a2e388,Machine Learning Engineer,Amazon,Toronto,ON,"Toronto, Ontario, Canada",On-site,2026-11-24,2026-11-24,,2+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4493950744
 ef8c38a6d8,OpenEdge Developer - Remote,Randstad Digital,Toronto,ON,"Greater Toronto Area, Canada",Remote,2026-11-24,2026-11-24,,1+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4494310308
+db76c189db,Full Stack AI-Native Engineer,Accenture,Mississauga,ON,"Mississauga, Ontario, Canada",On-site,2026-11-24,2026-11-17,,2+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4478815356
 884ea1b673,Développeur Front-End React.js (Mid),Jalfa Tech,Quebec City,QC,"Quebec, Canada",On-site,2026-11-24,2026-11-11,,,,Linkedin,https://www.linkedin.com/jobs/view/4489600034
 f915ef359a,Junior Fullstack Engineer,Quo,Toronto,ON,"Toronto, Ontario, Canada",On-site,2026-11-24,2026-11-10,,2+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4489186262
 6395f0eb6a,Junior Software QA Developer,Delta Controls,Surrey,BC,"Surrey, British Columbia, Canada",On-site,2026-11-23,2026-11-23,,,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4494064299
@@ -12,6 +13,7 @@ b6d7574c66,Drupal Developer,Universal Health Hub,Markham,ON,"Markham, ON, Canada
 98670f118a,Job Developer-Full-Time-Kelowna BC,Serco,Vancouver,BC,"North Vancouver, BC, Canada",On-site,2026-11-23,2026-11-22,"CAD 66,000 - 66,500 yearly",,,Indeed,https://careers.serco-na.com/us/en/job/36513/Job-Developer-Full-Time-Kelowna-BC
 868b810948,Analyste informatique - VB.net / C#,Hydro Québec,Quebec City,QC,"Chicoutimi, Quebec, Canada",On-site,2026-11-23,2026-11-19,,,,Linkedin,https://www.linkedin.com/jobs/view/4491421209
 9f5acc8548,"Backend / API Engineer, Radar",Stripe,Toronto,ON,Toronto,On-site,2026-11-23,2026-10-21,,2+ years,Junior / Entry,Greenhouse,https://stripe.com/jobs/search?gh_jid=8301379
+9ea468a306,Full Stack Developer – C# / SQL Server,Toro Group of Companies,Concord,ON,"Concord, Ontario, Canada",On-site,2026-11-22,2026-11-23,,2+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4448706093
 daf845beed,Développeur(se) en IA,Wepoint,Montreal,QC,"Montreal, Quebec, Canada",On-site,2026-11-21,2026-11-24,,,,Linkedin,https://www.linkedin.com/jobs/view/4485110409
 0691de7e07,Full Stack Engineer,Clear Prism,Toronto,ON,"Toronto, Canada",On-site,2026-11-21,2026-11-23,"CAD 68,000 - 120,000 yearly",,,Glassdoor,https://www.glassdoor.ca/job-listing/j?jl=1010332225475
 95db994468,Salesforce Developer,Harbor,Remote (Canada),,"Remote, Canada",Remote,2026-11-21,2026-11-23,,,,Indeed,https://grnh.se/340yreft7us
@@ -39,7 +41,6 @@ bd1c2b8835,"Software Engineer (New Grad), AI Entities",EvenUp,Toronto,ON,"Toront
 cb86ce9e14,Chief Java Fullstack Developer,National Bank of Canada,Montreal,QC,"Montréal, QC, Canada",Hybrid,2026-11-20,2026-11-21,,,,Indeed,https://emplois.bnc.ca/en_CA/careers/JobDetail/MONTREAL-Quebec-Canada-P5I34-DEVELOPPEUR-PRINCIPAL-FULL-STACK/36777
 0d90574065,Développeur.se Web Fullstack,Robotiq,Quebec City,QC,"St-Nicolas, Quebec, Canada",On-site,2026-11-20,2026-11-21,,,,Linkedin,https://www.linkedin.com/jobs/view/4492839443
 58708fbc2b,Java Full Stack Developer,J&M Group,Montreal,QC,"Montreal, Quebec, Canada",On-site,2026-11-20,2026-11-21,,,,Linkedin,https://www.linkedin.com/jobs/view/4492985022
-2d1c6f230e,"Développeuse ou développeur mobile, Connectivité et développement des applications",BRP,Montreal,QC,Greater Montreal Metropolitan Area,On-site,2026-11-20,2026-11-21,,,,Linkedin,https://www.linkedin.com/jobs/view/4422967865
 9505cd7226,Junior Software Developer,Neurotec IT & Digital Solutions,Toronto,ON,"Toronto, ON, Canada",On-site,2026-11-20,2026-11-21,"CAD 55,000 - 65,000 yearly",,Junior / Entry,Indeed,https://ca.indeed.com/viewjob?jk=b15ff621331eb538
 75bd3c64ea,Junior BI Developer – Revenue & Analytics,Canadian Niagara Hotels,Niagara Falls,ON,"Niagara Falls, ON, Canada",On-site,2026-11-20,2026-11-21,"CAD 60,000 - 70,000 yearly",,Junior / Entry,Indeed,https://ca.indeed.com/viewjob?jk=7de6726e6319036a
 1c6727b0e8,Jr. Software Developer (Vancouver Island residents ONLY),Plexxis Software,Victoria,BC,"Victoria, Canada",Remote,2026-11-20,2026-11-20,"CAD 65,500 - 88,000 yearly",,Junior / Entry,Glassdoor,https://www.glassdoor.ca/job-listing/j?jl=1010331364643
@@ -101,7 +102,6 @@ dc9f2a2b2b,"ServiceNow Developer - Platform Configuration, Scripting and Adminis
 9c27722806,Vehicle Systems Engineering,Geotab,Waterloo,ON,"Waterloo, Ontario, Canada",On-site,2026-11-19,2026-11-19,,1+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4484961583
 baf27d25b5,Backend Engineer,DOMAINE,Remote (Canada),,"Remote, Canada",Remote,2026-11-19,2026-11-19,,,,Indeed,https://ats.rippling.com/domaine-careers/jobs/3ee466b1-609b-4943-9185-6d5e5f4f284b
 354fd710a1,Job Developer-Full-Time-Penticton BC,Serco North America,Vancouver,BC,"North Vancouver, Canada",On-site,2026-11-19,2026-11-19,"CAD 66,000 - 66,500 yearly",,,Glassdoor,https://www.glassdoor.ca/job-listing/j?jl=1010331235124
-0910f73b88,Business Analyst,Deloitte,Toronto,ON,"Toronto, Ontario, Canada",Hybrid,2026-11-19,2026-11-19,,,,Linkedin,https://www.linkedin.com/jobs/view/4476909572
 48ac67b897,Website Developer,MITB Mechanical & IT bulls,Surrey,BC,"Surrey, BC, Canada",On-site,2026-11-19,2026-11-19,CAD 23 - 47 hourly,,,Indeed,https://ca.indeed.com/viewjob?jk=376d81ea01b9eb73
 d260d3a27e,"Engineer, Embedded Software",Analog Devices,Vancouver,BC,"Vancouver, BC, Canada",On-site,2026-11-19,2026-11-19,,,Junior / Entry,Indeed,https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Canada-Vancouver/Engineer--Embedded-Software_R268243
 d0ba1c5dd3,Software Developer - Common Cloud Services (Co-Op),Ribbon Communications,Montreal,QC,"Montréal, QC, Canada",On-site,2026-11-19,2026-11-19,CAD 26 - 30 hourly,,Internship,Indeed,https://vhr-genband.wd1.myworkdayjobs.com/en-US/ribboncareers/job/Canada-Quebec-Montreal/Software-Developer---Common-Cloud-Services--Co-Op-_REQ-2026-3079
@@ -830,6 +830,7 @@ a544056c92,Junior Security Engineer,1Password,Remote (Canada),,Remote (United St
 2ff8e0ba9f,"Data Analyst, Intern",Stripe,Toronto,ON,Toronto,On-site,2026-10-20,2026-10-21,,,Internship,Greenhouse,https://stripe.com/jobs/search?gh_jid=8194287
 f8b5428e4b,"PhD Data Scientist, Intern",Stripe,Toronto,ON,Toronto,On-site,2026-10-20,2026-10-21,,,Internship,Greenhouse,https://stripe.com/jobs/search?gh_jid=8194285
 a04332166f,Systems Developer - Guidewire,Co-operators,Guelph,ON,"Guelph, ON, Canada",Hybrid,2026-10-20,2026-10-21,CAD 60574.0 - 100956.0 yearly,1+ years,Junior / Entry,Indeed,https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=dff98a6b-4e1f-4d42-829a-91b53ca992ae&postingId=5009de8d-eec7-47a5-92b5-e9fc955753b6
+efce08cb5e,Associate Technical Services Engineer,Mongodb,Toronto,ON,Toronto,On-site,2026-10-09,2026-11-06,,,Junior / Entry,Greenhouse,https://www.mongodb.com/careers/job?gh_jid=8234520
 5eb1119fdd,Integrations Developer,Stackadapt,Canada,,Canada,On-site,2026-10-09,2026-10-25,,,,Greenhouse,https://job-boards.greenhouse.io/stackadapt/jobs/4357710009
 42705b562f,Software Engineering Intern 2027 (Toronto),Pinterest,Toronto,ON,"Toronto, ON, CA",On-site,2026-10-02,2026-10-21,,,Internship,Greenhouse,https://www.pinterestcareers.com/jobs?gh_jid=8138039
 b09dabfdca,Machine Learning Intern 2027 (Toronto),Pinterest,Toronto,ON,"Toronto, ON, CA",On-site,2026-10-02,2026-10-21,,,Internship,Greenhouse,https://www.pinterestcareers.com/jobs?gh_jid=8138080
