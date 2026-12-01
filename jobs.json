@@ -1,7 +1,55 @@
 {
- "updated": "2026-11-30 23:47 UTC",
- "count": 249,
+ "updated": "2026-12-01 03:18 UTC",
+ "count": 245,
  "jobs": [
+  {
+   "id": "2582b56dbf",
+   "title": "Technical Salesforce Associate (Bilingual FR/EN)",
+   "company": "PwC Canada",
+   "city": "Vancouver",
+   "province": "BC",
+   "location": "Vancouver, British Columbia, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "pay": "",
+   "experience": "0+ years",
+   "level": "Junior / Entry",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4496552347"
+  },
+  {
+   "id": "a8f6358d53",
+   "title": "Jr. Embedded Software Developer - Timing and Synchronization",
+   "company": "Nokia",
+   "city": "Kanata",
+   "province": "ON",
+   "location": "Kanata, Ontario, Canada",
+   "workplace": "On-site",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "pay": "",
+   "experience": "",
+   "level": "Junior / Entry",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4494580372"
+  },
+  {
+   "id": "5c712d20c7",
+   "title": "Full-Stack Developer & IT Support",
+   "company": "All Equip Repair",
+   "city": "St. Marys",
+   "province": "ON",
+   "location": "St. Marys, ON, Canada",
+   "workplace": "On-site",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "pay": "CAD 55,000 - 95,000 yearly",
+   "experience": "",
+   "level": "",
+   "source": "Indeed",
+   "link": "https://allequiprepair.betterteam.com/full-stack-developer-it-support-2"
+  },
   {
    "id": "ebec98a648",
    "title": "Fullstack Software Developer (Open to New Graduates) - Hybrid",
@@ -73,7 +121,7 @@
    "city": "Mississauga",
    "province": "ON",
    "location": "Mississauga, Ontario, Canada",
-   "workplace": "On-site",
+   "workplace": "Hybrid",
    "posted": "2026-11-30",
    "first_seen": "2026-11-15",
    "pay": "",
@@ -609,6 +657,22 @@
    "level": "Internship",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4477315857"
+  },
+  {
+   "id": "983b585f7d",
+   "title": "Applied Machine Learning Scientist II",
+   "company": "OpenTable",
+   "city": "Toronto",
+   "province": "ON",
+   "location": "Toronto, Ontario, Canada",
+   "workplace": "Hybrid",
+   "posted": "2026-11-28",
+   "first_seen": "2026-11-08",
+   "pay": "",
+   "experience": "0+ years",
+   "level": "Junior / Entry",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4461940850"
   },
   {
    "id": "704db41de7",
@@ -1955,22 +2019,6 @@
    "link": "https://www.linkedin.com/jobs/view/4494310174"
   },
   {
-   "id": "e2f2a2e388",
-   "title": "Machine Learning Engineer",
-   "company": "Amazon",
-   "city": "Toronto",
-   "province": "ON",
-   "location": "Toronto, Ontario, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-24",
-   "pay": "",
-   "experience": "2+ years",
-   "level": "Junior / Entry",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4493950744"
-  },
-  {
    "id": "4a574fd524",
    "title": "Software Developer",
    "company": "University of British Columbia",
@@ -2963,22 +3011,6 @@
    "link": "https://www.linkedin.com/jobs/view/4433377410"
   },
   {
-   "id": "9f5acc8548",
-   "title": "Backend / API Engineer, Radar",
-   "company": "Stripe",
-   "city": "Toronto",
-   "province": "ON",
-   "location": "Toronto",
-   "workplace": "On-site",
-   "posted": "2026-11-23",
-   "first_seen": "2026-10-21",
-   "pay": "",
-   "experience": "2+ years",
-   "level": "Junior / Entry",
-   "source": "Greenhouse",
-   "link": "https://stripe.com/jobs/search?gh_jid=8301379"
-  },
-  {
    "id": "4d1c0bd6d1",
    "title": "Java Développeur Fullstack",
    "company": "Société Générale",
@@ -3139,22 +3171,6 @@
    "link": "https://www.linkedin.com/jobs/view/4485110409"
   },
   {
-   "id": "95db994468",
-   "title": "Salesforce Developer",
-   "company": "Harbor",
-   "city": "Remote (Canada)",
-   "province": "",
-   "location": "Remote, Canada",
-   "workplace": "Remote",
-   "posted": "2026-11-21",
-   "first_seen": "2026-11-23",
-   "pay": "",
-   "experience": "",
-   "level": "",
-   "source": "Indeed",
-   "link": "https://grnh.se/340yreft7us"
-  },
-  {
    "id": "b2c2f8b422",
    "title": "Front Office – Analyste Développeur",
    "company": "Societe Generale",
@@ -3185,22 +3201,6 @@
    "level": "",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4492888928"
-  },
-  {
-   "id": "acae648217",
-   "title": "Job Developer-Full-Time-Kelowna BC",
-   "company": "Serco North America",
-   "city": "Vancouver",
-   "province": "BC",
-   "location": "North Vancouver, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-21",
-   "first_seen": "2026-11-22",
-   "pay": "CAD 66,000 - 66,500 yearly",
-   "experience": "",
-   "level": "",
-   "source": "Glassdoor",
-   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010332716923"
   },
   {
    "id": "cafa331e32",
@@ -3507,38 +3507,6 @@
    "link": "https://job-boards.greenhouse.io/mozilla/jobs/8302305"
   },
   {
-   "id": "791909fac8",
-   "title": "Hardware Engineering Co-op (Winter 2027)",
-   "company": "Ciena",
-   "city": "Ottawa",
-   "province": "ON",
-   "location": "Ottawa",
-   "workplace": "On-site",
-   "posted": "2026-11-03",
-   "first_seen": "2026-11-24",
-   "pay": "",
-   "experience": "",
-   "level": "Internship",
-   "source": "Company careers page",
-   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Hardware-Engineering-Co-op--Winter-2027-_R032054"
-  },
-  {
-   "id": "2417b991fa",
-   "title": "Stagiaire en développement logiciel - Software developer Intern/Co-op",
-   "company": "Ciena",
-   "city": "Remote (Canada)",
-   "province": "",
-   "location": "Remote-Canada",
-   "workplace": "Remote",
-   "posted": "2026-11-03",
-   "first_seen": "2026-11-24",
-   "pay": "",
-   "experience": "",
-   "level": "Internship",
-   "source": "Company careers page",
-   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046"
-  },
-  {
    "id": "9183a0ead0",
    "title": "Software Engineer, International Expansion",
    "company": "Robinhood",
@@ -3601,22 +3569,6 @@
    "level": "Junior / Entry",
    "source": "Company careers page",
    "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379"
-  },
-  {
-   "id": "fcd513df86",
-   "title": "Hardware Characterization Automation Co-op (Winter 2027)",
-   "company": "Ciena",
-   "city": "Ottawa",
-   "province": "ON",
-   "location": "Ottawa",
-   "workplace": "On-site",
-   "posted": "2026-10-29",
-   "first_seen": "2026-11-24",
-   "pay": "",
-   "experience": "",
-   "level": "Internship",
-   "source": "Company careers page",
-   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Hardware-Characterization-Automation-Co-op--Winter-2027-_R032014"
   },
   {
    "id": "24a9a7e025",
@@ -3873,22 +3825,6 @@
    "level": "Junior / Entry",
    "source": "Greenhouse",
    "link": "https://stripe.com/jobs/search?gh_jid=8157838"
-  },
-  {
-   "id": "8b289bf74b",
-   "title": "Quantitative Analyst II (Capital Structuring & Analytics)",
-   "company": "Affirm",
-   "city": "Remote (Canada)",
-   "province": "",
-   "location": "Remote Canada",
-   "workplace": "Remote",
-   "posted": "2026-08-28",
-   "first_seen": "2026-11-23",
-   "pay": "",
-   "experience": "2+ years",
-   "level": "Junior / Entry",
-   "source": "Company careers page",
-   "link": "https://job-boards.greenhouse.io/affirm/jobs/7815954003"
   },
   {
    "id": "adca63b4d8",
