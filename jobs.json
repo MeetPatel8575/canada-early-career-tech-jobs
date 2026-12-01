@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01 19:45 UTC",
- "count": 239,
+ "updated": "2026-12-01 20:45 UTC",
+ "count": 235,
  "jobs": [
   {
    "id": "2582b56dbf",
@@ -81,6 +81,22 @@
    "level": "",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4496648566"
+  },
+  {
+   "id": "82d8f62de6",
+   "title": "Software Developer / Engineer, Mobile Applications",
+   "company": "Acara Solutions",
+   "city": "Abbotsford",
+   "province": "",
+   "location": "Abbotsford, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "pay": "",
+   "experience": "",
+   "level": "",
+   "source": "Glassdoor",
+   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010341542575"
   },
   {
    "id": "77518b25d7",
@@ -201,7 +217,7 @@
    "city": "Montreal",
    "province": "QC",
    "location": "Montreal, Quebec, Canada",
-   "workplace": "Hybrid",
+   "workplace": "On-site",
    "posted": "2026-12-01",
    "first_seen": "2026-11-05",
    "pay": "",
@@ -313,7 +329,7 @@
    "city": "Niagara Falls",
    "province": "ON",
    "location": "Niagara Falls, ON, Canada",
-   "workplace": "On-site",
+   "workplace": "Hybrid",
    "posted": "2026-11-30",
    "first_seen": "2026-11-29",
    "pay": "CAD 78,000 - 85,000 yearly",
@@ -665,7 +681,7 @@
    "city": "Mississauga",
    "province": "ON",
    "location": "Mississauga, Ontario, Canada",
-   "workplace": "Hybrid",
+   "workplace": "On-site",
    "posted": "2026-11-29",
    "first_seen": "2026-11-08",
    "pay": "",
@@ -753,6 +769,22 @@
    "level": "",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4446941012"
+  },
+  {
+   "id": "d9b9380b67",
+   "title": "Software Developer",
+   "company": "Fidelity Canada",
+   "city": "Toronto",
+   "province": "ON",
+   "location": "Toronto, Ontario, Canada",
+   "workplace": "On-site",
+   "posted": "2026-11-29",
+   "first_seen": "2026-11-02",
+   "pay": "",
+   "experience": "1+ years",
+   "level": "Junior / Entry",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4458028036"
   },
   {
    "id": "5133008236",
@@ -1683,22 +1715,6 @@
    "link": "https://www.linkedin.com/jobs/view/4414616975"
   },
   {
-   "id": "d9b9380b67",
-   "title": "Software Developer",
-   "company": "Fidelity Canada",
-   "city": "Toronto",
-   "province": "ON",
-   "location": "Toronto, Ontario, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-26",
-   "first_seen": "2026-11-02",
-   "pay": "",
-   "experience": "1+ years",
-   "level": "Junior / Entry",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4458028036"
-  },
-  {
    "id": "50ebcece53",
    "title": "Junior Software Developer",
    "company": "Toast",
@@ -2323,22 +2339,6 @@
    "link": "https://ubc.wd10.myworkdayjobs.com/en-US/ubcstaffjobs/job/UBC-Hospital-Site---Vancouver-BC-Canada/Software-Developer_JR26751-1"
   },
   {
-   "id": "4e86fc7537",
-   "title": "Associate Java Full-Stack Developer",
-   "company": "Priceline.com",
-   "city": "Toronto",
-   "province": "ON",
-   "location": "Toronto, ON, Canada",
-   "workplace": "Hybrid",
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-24",
-   "pay": "CAD 85,000 - 100,000 yearly",
-   "experience": "2+ years",
-   "level": "Junior / Entry",
-   "source": "Indeed",
-   "link": "https://priceline.wd1.myworkdayjobs.com/en-US/Priceline/job/Toronto/Associate-Java-Full-Stack-Developer_R5934"
-  },
-  {
    "id": "0605aca630",
    "title": "Ingénieur Full Stack/Ingénieure Full Stack",
    "company": "St-Amour",
@@ -2369,22 +2369,6 @@
    "level": "",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4494158368"
-  },
-  {
-   "id": "83b1f019e1",
-   "title": "AI Software Developer – Full Stack (In-House)",
-   "company": "RootOS Inc.",
-   "city": "Cambridge",
-   "province": "ON",
-   "location": "Cambridge, ON, Canada",
-   "workplace": "Remote",
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-24",
-   "pay": "CAD 90,000 - 120,000 yearly",
-   "experience": "",
-   "level": "",
-   "source": "Indeed",
-   "link": "https://ca.indeed.com/viewjob?jk=41c63e06b1e18605"
   },
   {
    "id": "88096b894e",
@@ -2755,38 +2739,6 @@
    "link": "https://www.linkedin.com/jobs/view/4493966078"
   },
   {
-   "id": "1fde0f1a04",
-   "title": "CHIEF FULLSTACK DEVELOPER",
-   "company": "National Bank of Canada",
-   "city": "Toronto",
-   "province": "ON",
-   "location": "Toronto, ON, Canada",
-   "workplace": "Hybrid",
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "pay": "",
-   "experience": "",
-   "level": "",
-   "source": "Indeed",
-   "link": "https://emplois.bnc.ca/en_CA/careers/Login?fromDetail=1&jobId=36199"
-  },
-  {
-   "id": "76e67b111e",
-   "title": "Full-Stack Web App Developer",
-   "company": "Zenith Medical Centre",
-   "city": "Gloucester",
-   "province": "ON",
-   "location": "Gloucester, ON, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "pay": "CAD 20 - 25 hourly",
-   "experience": "",
-   "level": "",
-   "source": "Indeed",
-   "link": "https://ca.indeed.com/viewjob?jk=89d4beca1cc44c95"
-  },
-  {
    "id": "d180439296",
    "title": "Full Stack Engineer",
    "company": "AfterQuery Experts",
@@ -2801,22 +2753,6 @@
    "level": "Junior / Entry",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4493602430"
-  },
-  {
-   "id": "78c63e7e02",
-   "title": "AI-Enabled .NET UI/UX Software Developer - Advanced Motion Control & Visualization",
-   "company": "Polaris Motion",
-   "city": "Victoria",
-   "province": "BC",
-   "location": "Victoria, British Columbia, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "pay": "",
-   "experience": "",
-   "level": "",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4494046641"
   },
   {
    "id": "a3aa883046",
