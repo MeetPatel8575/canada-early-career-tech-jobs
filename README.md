@@ -2,9 +2,9 @@
 
 Junior, new grad, entry-level, intern and co-op software, data and IT roles in Canada, with a focus on Kitchener-Waterloo-Cambridge and the Greater Toronto Area. Many come straight from company careers pages, including small local companies that don't post on LinkedIn.
 
-**235 open roles** · updated 2026-12-01 18:41 UTC · 🆕 = first seen in the last 48 hours
+**239 open roles** · updated 2026-12-01 19:45 UTC · 🆕 = first seen in the last 48 hours
 
-- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (11) · [Greater Toronto Area](#greater-toronto-area) (71) · [Remote in Canada](#remote-in-canada) (14) · [Elsewhere in Canada](#elsewhere-in-canada) (139)
+- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (12) · [Greater Toronto Area](#greater-toronto-area) (74) · [Remote in Canada](#remote-in-canada) (15) · [Elsewhere in Canada](#elsewhere-in-canada) (138)
 - Spreadsheet: [`jobs.csv`](jobs.csv) · JSON: [`jobs.json`](jobs.json) · recently closed: [`archive.csv`](archive.csv)
 - Google Sheets: in an empty sheet, type `=IMPORTDATA("https://raw.githubusercontent.com/MeetPatel8575/canada-early-career-tech-jobs/main/jobs.csv")` in cell A1. It refreshes about every hour.
 
@@ -14,6 +14,7 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 
 | Company | Role | Location | Posted | Pay | Source | |
 |---|---|---|---|---|---|---|
+| TextNow | 🆕 Software Developer — iOS (Canada) | Waterloo, ON | 2026-12-01 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4496648566) |
 | AfterQuery Experts | 🆕 Web Developer | Waterloo, ON (Remote) | 2026-11-30 | USD 50 - 100 hourly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4496088986) |
 | The Skill Studio Co | 🆕 Registered Social Worker (MSW, RSW) / Child & Youth Social Skills Development | Kitchener, ON | 2026-11-30 | CAD 85 - 110 hourly | Glassdoor | [Apply](https://www.glassdoor.ca/job-listing/j?jl=1010338716585) |
 | Bliss Counselling | 🆕 Speech-Language Pathologist (SLP) / Child & Youth Development | Kitchener, ON | 2026-11-29 | CAD 90 - 110 hourly | Indeed | [Apply](https://ca.indeed.com/viewjob?jk=813066ed057e2cb3) |
@@ -31,15 +32,18 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | Company | Role | Location | Posted | Pay | Source | |
 |---|---|---|---|---|---|---|
 | Deloitte | Business Analyst | Toronto, ON (Hybrid) | 2026-12-01 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4476909572) |
+| ZS | LLM Engineer | Toronto, ON | 2026-12-01 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4475271838) |
 | Ashby | Design Engineer - Canada | Toronto, ON | 2026-12-01 | CAD 121,000 - 248,000 yearly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4427260024) |
+| Trench Group | 🆕 AI & ML Developer Intern | Scarborough, ON | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4454557773) |
 | Wonderbrands | 🆕 Fullstack Software Developer (Open to New Graduates) - Hybrid | Etobicoke, ON (Hybrid) | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4481204483) |
 | Revature | 🆕 Entry Level Software Developer | Mississauga, ON | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4495911844) |
 | VySystems | Python Developer | Mississauga, ON | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4490786087) |
 | Amazon | DevOps Engineer, AFT | Toronto, ON | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4472207912) |
 | Qualcomm | FY27 Intern - Automotive Engineering Internship - Canada (16 months) | Markham, ON | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4479675638) |
+| Thumbtack | Software Engineer, AI/ML Infrastructure | Toronto, ON | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4409017661) |
 | Canadian Armed Forces / Forces armées canadiennes | Geomatics Technician | Toronto, ON | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4451218861) |
 | Ramp | Software Engineer, Production Engineering | Toronto, ON | 2026-11-29 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4407558987) |
-| SOTI | Software Developer(Android focused) | Mississauga, ON | 2026-11-29 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4480564081) |
+| SOTI | Software Developer(Android focused) | Mississauga, ON (Hybrid) | 2026-11-29 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4480564081) |
 | DoorDash | Software Engineer, Entry-Level (Graduation Date Winter 2026 - Spring/Summer 2027) | Toronto, ON | 2026-11-29 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4461991238) |
 | Qualcomm | AI and DSP Applications Software Engineer | Markham, ON | 2026-11-29 | CAD 104,800 - 154,800 yearly | Indeed | [Apply](https://app.eightfold.ai/careers/job/446722003218?domain=qualcomm.com) |
 | Independent Electricity System Operator (IESO) | Analyst Solutions (Appian Developer) | Mississauga, ON | 2026-11-29 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4446941012) |
@@ -107,6 +111,7 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | Company | Role | Location | Posted | Pay | Source | |
 |---|---|---|---|---|---|---|
 | AfterQuery Experts | Software Engineer | Vancouver, BC (Remote) | 2026-11-30 | USD 50 - 100 hourly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4486120567) |
+| AfterQuery Experts | Software Developer | Vancouver, BC (Remote) | 2026-11-30 | USD 50 - 100 hourly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4486127326) |
 | Wave HQ | Software Engineer, DevOps | Remote (Canada) (Remote) | 2026-11-25 | CAD 76,800 - 115,200 yearly | Indeed | [Apply](https://jobs.lever.co/waveapps/3d167795-9544-4288-99ca-077b2accd5a6) |
 | Super.com | Data Engineering Intern | Canada (Remote) | 2026-11-24 |  | Company careers page | [Apply](https://jobs.ashbyhq.com/super.com/5251792e-093d-42c6-ae9e-08c656e90807/application) |
 | AfterQuery Experts | Full Stack Engineer | Vancouver, BC (Remote) | 2026-11-23 | USD 50 - 100 hourly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4493602430) |
@@ -133,7 +138,7 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | Veriforce Canada | Software Developer (.NETCore and React) | Montreal, QC | 2026-12-01 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4481258455) |
 | Alithya | Développeur ou développeuse full-stack | Montreal, QC | 2026-12-01 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4463076877) |
 | Hydro Québec | Analyste informatique | Quebec City, QC | 2026-12-01 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4487674939) |
-| Hunter Bond | Junior React Engineer - Montreal - Up to $145,000 CAD Starting Base + Exceptional Bonuses/Benefits | Montreal, QC | 2026-12-01 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4485850698) |
+| Hunter Bond | Junior React Engineer - Montreal - Up to $145,000 CAD Starting Base + Exceptional Bonuses/Benefits | Montreal, QC (Hybrid) | 2026-12-01 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4485850698) |
 | Nokia | 🆕 Jr. Embedded Software Developer - Timing and Synchronization | Kanata, ON | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4494580372) |
 | All Equip Repair | 🆕 Full-Stack Developer & IT Support | St. Marys, ON | 2026-11-30 | CAD 55,000 - 95,000 yearly | Indeed | [Apply](https://allequiprepair.betterteam.com/full-stack-developer-it-support-2) |
 | University of Niagara Falls Canada | 🆕 Courseware Developer | Niagara Falls, ON | 2026-11-30 | CAD 78,000 - 85,000 yearly | Indeed | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3b66c1f0-8cf2-4998-bb48-8075d65af718&ccId=19000101_000001&jobId=578029&lang=en_CA) |
@@ -141,7 +146,6 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | Spait Infotech | Web Developer | Canada | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4491433666) |
 | International Civil Aviation Organization | Internship – AI Developer (5 positions) (IMS/ADB) | Montreal, QC | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4491700527) |
 | MDA Space | Satellite Flight Software (FSW) Systems Engineer | Quebec City, QC | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4485788467) |
-| AfterQuery Experts | Software Developer | Vancouver, BC | 2026-11-30 | USD 50 - 100 hourly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4486127326) |
 | MDA Space | Electronic Circuit Automation and DevOps Developer/Engineer | Quebec City, QC | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4476861436) |
 | Slalom | Salesforce Developer- Enhance & Operate | Vancouver, BC | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4409358117) |
 | Hydro Québec | Analyste informatique - UIPATH | Montreal, QC | 2026-11-29 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4494717664) |
@@ -265,4 +269,4 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | mthree Recruiting Portal | Junior Java Developer | Halifax, NS | 2026-09-03 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4710618006) |
 | mthree Recruiting Portal | Développeur génie logiciel / Junior Software Developer – Canada (Montreal) | Montreal, QC | 2024-07-30 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374767006) |
 
-859 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).
+857 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).

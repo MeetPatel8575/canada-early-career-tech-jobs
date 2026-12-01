@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01 18:41 UTC",
- "count": 235,
+ "updated": "2026-12-01 19:45 UTC",
+ "count": 239,
  "jobs": [
   {
    "id": "2582b56dbf",
@@ -67,6 +67,22 @@
    "link": "https://www.linkedin.com/jobs/view/4494869914"
   },
   {
+   "id": "b6a7fdb210",
+   "title": "Software Developer — iOS (Canada)",
+   "company": "TextNow",
+   "city": "Waterloo",
+   "province": "ON",
+   "location": "Waterloo, Ontario, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "pay": "",
+   "experience": "",
+   "level": "",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4496648566"
+  },
+  {
    "id": "77518b25d7",
    "title": "Junior .NET Developer",
    "company": "Highspring",
@@ -131,6 +147,22 @@
    "link": "https://www.linkedin.com/jobs/view/4463076877"
   },
   {
+   "id": "d671167433",
+   "title": "LLM Engineer",
+   "company": "ZS",
+   "city": "Toronto",
+   "province": "ON",
+   "location": "Toronto, Ontario, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-01",
+   "first_seen": "2026-11-11",
+   "pay": "",
+   "experience": "1+ years",
+   "level": "Junior / Entry",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4475271838"
+  },
+  {
    "id": "c61b78973f",
    "title": "Design Engineer - Canada",
    "company": "Ashby",
@@ -169,7 +201,7 @@
    "city": "Montreal",
    "province": "QC",
    "location": "Montreal, Quebec, Canada",
-   "workplace": "On-site",
+   "workplace": "Hybrid",
    "posted": "2026-12-01",
    "first_seen": "2026-11-05",
    "pay": "",
@@ -225,6 +257,22 @@
    "level": "Junior / Entry",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4496088986"
+  },
+  {
+   "id": "bdcf9a18b1",
+   "title": "AI & ML Developer Intern",
+   "company": "Trench Group",
+   "city": "Scarborough",
+   "province": "ON",
+   "location": "Scarborough, Ontario, Canada",
+   "workplace": "On-site",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "pay": "",
+   "experience": "",
+   "level": "Internship",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4454557773"
   },
   {
    "id": "ebec98a648",
@@ -387,6 +435,22 @@
    "link": "https://www.linkedin.com/jobs/view/4479675638"
   },
   {
+   "id": "ba239ddb72",
+   "title": "Software Engineer, AI/ML Infrastructure",
+   "company": "Thumbtack",
+   "city": "Toronto",
+   "province": "ON",
+   "location": "Toronto, Ontario, Canada",
+   "workplace": "On-site",
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-09",
+   "pay": "",
+   "experience": "2+ years",
+   "level": "Junior / Entry",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4409017661"
+  },
+  {
    "id": "a88b67cc38",
    "title": "Geomatics Technician",
    "company": "Canadian Armed Forces | Forces armées canadiennes",
@@ -441,7 +505,7 @@
    "city": "Vancouver",
    "province": "BC",
    "location": "Vancouver, British Columbia, Canada",
-   "workplace": "On-site",
+   "workplace": "Remote",
    "posted": "2026-11-30",
    "first_seen": "2026-11-03",
    "pay": "USD 50 - 100 hourly",
@@ -601,7 +665,7 @@
    "city": "Mississauga",
    "province": "ON",
    "location": "Mississauga, Ontario, Canada",
-   "workplace": "On-site",
+   "workplace": "Hybrid",
    "posted": "2026-11-29",
    "first_seen": "2026-11-08",
    "pay": "",
