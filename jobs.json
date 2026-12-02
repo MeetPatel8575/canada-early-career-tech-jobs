@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01 23:52 UTC",
- "count": 234,
+ "updated": "2026-12-02 00:54 UTC",
+ "count": 233,
  "jobs": [
   {
    "id": "2582b56dbf",
@@ -121,7 +121,7 @@
    "city": "Vancouver",
    "province": "BC",
    "location": "Vancouver, British Columbia, Canada",
-   "workplace": "Hybrid",
+   "workplace": "On-site",
    "posted": "2026-12-01",
    "first_seen": "2026-12-01",
    "pay": "USD 37 - 53 hourly",
@@ -345,7 +345,7 @@
    "city": "Montreal",
    "province": "QC",
    "location": "Montreal, Quebec, Canada",
-   "workplace": "On-site",
+   "workplace": "Hybrid",
    "posted": "2026-12-01",
    "first_seen": "2026-11-05",
    "pay": "",
@@ -2481,22 +2481,6 @@
    "level": "",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4494149962"
-  },
-  {
-   "id": "88096b894e",
-   "title": "Automation Analyst, Continuous Improvement",
-   "company": "CST Savings",
-   "city": "Toronto",
-   "province": "ON",
-   "location": "Greater Toronto Area, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-24",
-   "pay": "CAD 77,000 - 87,000 yearly",
-   "experience": "2+ years",
-   "level": "Junior / Entry",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4494148966"
   },
   {
    "id": "06772a8efe",
