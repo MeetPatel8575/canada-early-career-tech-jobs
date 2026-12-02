@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 16:16 UTC",
- "count": 234,
+ "updated": "2026-12-02 17:18 UTC",
+ "count": 236,
  "jobs": [
   {
    "id": "ea45328897",
@@ -355,6 +355,22 @@
    "link": "https://www.linkedin.com/jobs/view/4496629491"
   },
   {
+   "id": "e8418b4736",
+   "title": "Stagiare/Étudiant",
+   "company": "Kruger Products | Produits Kruger",
+   "city": "Quebec City",
+   "province": "QC",
+   "location": "Gatineau, Quebec, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-02",
+   "pay": "",
+   "experience": "",
+   "level": "",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4494889703"
+  },
+  {
    "id": "2582b56dbf",
    "title": "Technical Salesforce Associate (Bilingual FR/EN)",
    "company": "PwC Canada",
@@ -689,6 +705,22 @@
    "level": "Internship",
    "source": "Indeed",
    "link": "https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/YOW-B/Application-Software-Developer-Co-Op_R-31984"
+  },
+  {
+   "id": "ff30518932",
+   "title": "Embedded Software Developer Co-op",
+   "company": "Siemens Healthineers",
+   "city": "Ottawa",
+   "province": "ON",
+   "location": "Ottawa, Ontario, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-01",
+   "first_seen": "2026-11-09",
+   "pay": "CAD 20 - 32 hourly",
+   "experience": "",
+   "level": "Internship",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4486257364"
   },
   {
    "id": "c61b78973f",

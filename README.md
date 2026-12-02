@@ -2,9 +2,9 @@
 
 Junior, new grad, entry-level, intern and co-op software, data and IT roles in Canada, with a focus on Kitchener-Waterloo-Cambridge and the Greater Toronto Area. Many come straight from company careers pages, including small local companies that don't post on LinkedIn.
 
-**234 open roles** · updated 2026-12-02 16:16 UTC · 🆕 = first seen in the last 48 hours
+**236 open roles** · updated 2026-12-02 17:18 UTC · 🆕 = first seen in the last 48 hours
 
-- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (17) · [Greater Toronto Area](#greater-toronto-area) (72) · [Remote in Canada](#remote-in-canada) (13) · [Elsewhere in Canada](#elsewhere-in-canada) (132)
+- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (17) · [Greater Toronto Area](#greater-toronto-area) (72) · [Remote in Canada](#remote-in-canada) (13) · [Elsewhere in Canada](#elsewhere-in-canada) (134)
 - Spreadsheet: [`jobs.csv`](jobs.csv) · JSON: [`jobs.json`](jobs.json) · recently closed: [`archive.csv`](archive.csv)
 - Google Sheets: in an empty sheet, type `=IMPORTDATA("https://raw.githubusercontent.com/MeetPatel8575/canada-early-career-tech-jobs/main/jobs.csv")` in cell A1. It refreshes about every hour.
 
@@ -139,6 +139,7 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | AMAR CAS TECHNOLOGIES | 🆕 Software Developer – Virtual/Augmented/Mixed Reality | Montreal, QC | 2026-12-01 | CAD 58,200 - 150,000 yearly | Indeed | [Apply](https://ca.indeed.com/viewjob?jk=3e211d58d39fcbba) |
 | Ubisoft | 🆕 AI Programmer (Far Cry) | Montreal, QC | 2026-12-01 |  | Indeed | [Apply](https://jobs.smartrecruiters.com/Ubisoft2/744000164576679-ai-programmer-far-cry-) |
 | Nakisa | 🆕 Développeur(euse) de logiciels, Applications | Montreal, QC | 2026-12-01 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4496667006) |
+| Kruger Products / Produits Kruger | 🆕 Stagiare/Étudiant | Quebec City, QC | 2026-12-01 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4494889703) |
 | PwC Canada | 🆕 Technical Salesforce Associate (Bilingual FR/EN) | Vancouver, BC | 2026-12-01 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4496552347) |
 | All Equip Repair | 🆕 Full-Stack Developer & IT Support | St. Marys, ON | 2026-12-01 | CAD 55,000 - 95,000 yearly | Indeed | [Apply](https://allequiprepair.betterteam.com/full-stack-developer-it-support-2) |
 | RBC | 🆕 Software Developer- EN | Montreal, QC | 2026-12-01 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4465375474) |
@@ -155,6 +156,7 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | Veriforce Canada | Software Developer (.NETCore and React) | Montreal, QC | 2026-12-01 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4481258455) |
 | Alithya | Développeur ou développeuse full-stack | Montreal, QC | 2026-12-01 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4463076877) |
 | Siemens Healthineers | Application Software Developer Co-Op | Ottawa, ON | 2026-12-01 | CAD 20 - 32 hourly | Indeed | [Apply](https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/YOW-B/Application-Software-Developer-Co-Op_R-31984) |
+| Siemens Healthineers | Embedded Software Developer Co-op | Ottawa, ON | 2026-12-01 | CAD 20 - 32 hourly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4486257364) |
 | Hydro Québec | Analyste informatique | Quebec City, QC | 2026-12-01 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4487674939) |
 | Hunter Bond | Junior Python Engineer - Montreal - Up to $145,000 CAD + Exceptional Bonuses/Benefits | Montreal, QC | 2026-12-01 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4485855311) |
 | Hunter Bond | Junior React Engineer - Montreal - Up to $145,000 CAD Starting Base + Exceptional Bonuses/Benefits | Montreal, QC (Hybrid) | 2026-12-01 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4485850698) |
@@ -264,4 +266,4 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | mthree Recruiting Portal | Junior Java Developer | Halifax, NS | 2026-09-03 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4710618006) |
 | mthree Recruiting Portal | Développeur génie logiciel / Junior Software Developer – Canada (Montreal) | Montreal, QC | 2024-07-30 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374767006) |
 
-890 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).
+889 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).
