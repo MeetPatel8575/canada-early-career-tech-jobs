@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 17:18 UTC",
+ "updated": "2026-12-02 19:09 UTC",
  "count": 236,
  "jobs": [
   {
@@ -3619,6 +3619,22 @@
    "link": "https://stripe.com/jobs/search?gh_jid=8212517"
   },
   {
+   "id": "754fd79ab4",
+   "title": "Développeur génie logiciel / Junior Software Developer – Canada (Montreal)",
+   "company": "mthree Recruiting Portal",
+   "city": "Montreal",
+   "province": "QC",
+   "location": "Montréal, Quebec, Canada",
+   "workplace": "On-site",
+   "posted": "2026-09-14",
+   "first_seen": "2026-11-17",
+   "pay": "",
+   "experience": "",
+   "level": "Junior / Entry",
+   "source": "Company careers page",
+   "link": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4713052006"
+  },
+  {
    "id": "d6bb4e5d2c",
    "title": "Junior Java Developer",
    "company": "mthree Recruiting Portal",
@@ -3729,22 +3745,6 @@
    "level": "",
    "source": "Greenhouse",
    "link": "https://job-boards.greenhouse.io/tenstorrent/jobs/4484179007"
-  },
-  {
-   "id": "754fd79ab4",
-   "title": "Développeur génie logiciel / Junior Software Developer – Canada (Montreal)",
-   "company": "mthree Recruiting Portal",
-   "city": "Montreal",
-   "province": "QC",
-   "location": "Montréal, Quebec, Canada",
-   "workplace": "On-site",
-   "posted": "2024-07-30",
-   "first_seen": "2026-11-17",
-   "pay": "",
-   "experience": "",
-   "level": "Junior / Entry",
-   "source": "Company careers page",
-   "link": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374767006"
   },
   {
    "id": "8b774c15df",
