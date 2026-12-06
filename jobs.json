@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-06 10:18 UTC",
- "count": 231,
+ "updated": "2026-12-06 21:27 UTC",
+ "count": 228,
  "jobs": [
+  {
+   "id": "74100f3ec0",
+   "title": "Junior Omniverse Developer",
+   "company": "Eclipse Automation",
+   "city": "Cambridge",
+   "province": "ON",
+   "location": "Cambridge, ON, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-05",
+   "first_seen": "2026-12-06",
+   "pay": "CAD 65,000 - 80,000 yearly",
+   "experience": "",
+   "level": "Junior / Entry",
+   "source": "Indeed",
+   "link": "https://jobs.dayforcehcm.com/en-CA/eclipse/CANDIDATEPORTAL/jobs/4345"
+  },
   {
    "id": "076ee8b948",
    "title": "Full Stack Developer (1-year contract)",
@@ -33,22 +49,6 @@
    "level": "",
    "source": "Indeed",
    "link": "https://ca.indeed.com/viewjob?jk=bf42b0c02bafcb07"
-  },
-  {
-   "id": "104c3df0e5",
-   "title": "Automation Engineer",
-   "company": "Manpower",
-   "city": "Saint Thomas",
-   "province": "",
-   "location": "Saint Thomas, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-05",
-   "first_seen": "2026-12-06",
-   "pay": "CAD 55 hourly",
-   "experience": "",
-   "level": "",
-   "source": "Glassdoor",
-   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010345354802"
   },
   {
    "id": "f19cfcf45d",
@@ -131,6 +131,22 @@
    "link": "https://www.linkedin.com/jobs/view/4497314817"
   },
   {
+   "id": "f97ac11f65",
+   "title": "Job Developer - STEP Program",
+   "company": "London Cross Cultural Learner Centre",
+   "city": "London",
+   "province": "ON",
+   "location": "London, ON, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-05",
+   "first_seen": "2026-12-06",
+   "pay": "CAD 28 hourly",
+   "experience": "",
+   "level": "",
+   "source": "Indeed",
+   "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6689f3e5-ce4c-4764-a1b5-d90dace2ebf6&ccId=19000101_000001&jobId=641986&lang=en_CA"
+  },
+  {
    "id": "7f6ccfa83e",
    "title": "Trading électronique Fixed Income - Analyste programmeur",
    "company": "Societe Generale",
@@ -145,6 +161,22 @@
    "level": "",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4472962024"
+  },
+  {
+   "id": "cbde69755f",
+   "title": "Configuration Engineer",
+   "company": "Cover Genius",
+   "city": "Vancouver",
+   "province": "BC",
+   "location": "Vancouver, British Columbia, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-05",
+   "first_seen": "2026-11-11",
+   "pay": "",
+   "experience": "2+ years",
+   "level": "Junior / Entry",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4489678582"
   },
   {
    "id": "2cfb856a4f",
@@ -193,22 +225,6 @@
    "level": "Junior / Entry",
    "source": "Linkedin",
    "link": "https://jobs.ashbyhq.com/ramp/f564dcf9-9390-4a3f-896f-8047a5086040/application"
-  },
-  {
-   "id": "74100f3ec0",
-   "title": "Junior Omniverse Developer",
-   "company": "Eclipse Automation",
-   "city": "Cambridge",
-   "province": "ON",
-   "location": "Cambridge, ON, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-06",
-   "pay": "CAD 65,000 - 80,000 yearly",
-   "experience": "",
-   "level": "Junior / Entry",
-   "source": "Indeed",
-   "link": "https://jobs.dayforcehcm.com/en-CA/eclipse/CANDIDATEPORTAL/jobs/4345"
   },
   {
    "id": "2143aceed4",
@@ -273,6 +289,22 @@
    "level": "",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4496117897"
+  },
+  {
+   "id": "104c3df0e5",
+   "title": "Automation Engineer",
+   "company": "Manpower",
+   "city": "Saint Thomas",
+   "province": "",
+   "location": "Saint Thomas, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-06",
+   "pay": "CAD 55 hourly",
+   "experience": "",
+   "level": "",
+   "source": "Glassdoor",
+   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010345354802"
   },
   {
    "id": "d49be7ecc2",
@@ -465,6 +497,38 @@
    "level": "",
    "source": "Indeed",
    "link": "https://careers.graitec.com/jobs/2251/job"
+  },
+  {
+   "id": "d325a67375",
+   "title": "Health Information Coder (CUPE), Health Information",
+   "company": "Oak Valley Health",
+   "city": "Markham",
+   "province": "ON",
+   "location": "Markham, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-06",
+   "pay": "CAD 33 - 39 hourly",
+   "experience": "2+ years",
+   "level": "Junior / Entry",
+   "source": "Glassdoor",
+   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010344490464"
+  },
+  {
+   "id": "f8c774b1dd",
+   "title": "Software Engineer, IoT",
+   "company": "Lime",
+   "city": "Canada",
+   "province": "",
+   "location": "Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-04",
+   "first_seen": "2026-11-16",
+   "pay": "CAD 121,000 - 147,000 yearly",
+   "experience": "1+ years",
+   "level": "Junior / Entry",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4481376752"
   },
   {
    "id": "aa06195a3e",
@@ -739,6 +803,22 @@
    "link": "https://jobs.smartrecruiters.com/Ubisoft2/744000165130488-r-d-developer-simulation-la-forge"
   },
   {
+   "id": "9672cf39e5",
+   "title": "PHP JavaScript Developer",
+   "company": "Compugen Inc",
+   "city": "Edmonton",
+   "province": "AB",
+   "location": "Edmonton, AB, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-06",
+   "pay": "",
+   "experience": "",
+   "level": "",
+   "source": "Indeed",
+   "link": "https://compugen-pc.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN10269&portal=ITR"
+  },
+  {
    "id": "f62e5a23e5",
    "title": "Developer T2 (CAN)",
    "company": "Apex Systems",
@@ -817,22 +897,6 @@
    "level": "",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4490322786"
-  },
-  {
-   "id": "29a7e6ef25",
-   "title": "Embedded Software Engineer - New Grad",
-   "company": "Ciena",
-   "city": "Ottawa",
-   "province": "ON",
-   "location": "Ottawa",
-   "workplace": "On-site",
-   "posted": "2026-12-03",
-   "first_seen": "2026-11-11",
-   "pay": "CAD 72,000 - 115,000 yearly",
-   "experience": "",
-   "level": "Junior / Entry",
-   "source": "Company careers page",
-   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R031571"
   },
   {
    "id": "2f8303946b",
@@ -2483,22 +2547,6 @@
    "link": "https://mmist.bamboohr.com/careers/199?postedDate=2026-11-27"
   },
   {
-   "id": "147c70cf8e",
-   "title": "Intern-Stage Software Engineering Developer - Développeur en génie logiciel",
-   "company": "CN",
-   "city": "Quebec City",
-   "province": "QC",
-   "location": "Quebec, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-28",
-   "first_seen": "2026-11-29",
-   "pay": "",
-   "experience": "",
-   "level": "Internship",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4495363241"
-  },
-  {
    "id": "23ecbc9b83",
    "title": "Firmware Developer",
    "company": "Oakenwrench Mechanical",
@@ -2625,38 +2673,6 @@
    "level": "Junior / Entry",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4486291639"
-  },
-  {
-   "id": "9663784cfb",
-   "title": "FY27 Intern - Telemetry Firmware, Driver and Tools Developer Internship - Canada (16 months)",
-   "company": "Qualcomm",
-   "city": "Markham",
-   "province": "ON",
-   "location": "Markham, Ontario, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-28",
-   "first_seen": "2026-11-09",
-   "pay": "",
-   "experience": "",
-   "level": "Internship",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4487313373"
-  },
-  {
-   "id": "b70f1fa687",
-   "title": "Embedded C/C++ SW Developer Co-op/Intern",
-   "company": "Nokia",
-   "city": "Kanata",
-   "province": "ON",
-   "location": "Kanata, Ontario, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-28",
-   "first_seen": "2026-11-09",
-   "pay": "",
-   "experience": "",
-   "level": "Internship",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4477315857"
   },
   {
    "id": "983b585f7d",
@@ -2867,22 +2883,6 @@
    "link": "https://click.appcast.io/t/OS9V_cdnt8f9AItElJZz5BakpPTiP_6nct25h7AffvI="
   },
   {
-   "id": "a00a13106f",
-   "title": "Software Developer – SQL & Application Support (Global)",
-   "company": "Ashfield Healthcare Canada Inc",
-   "city": "Ottawa",
-   "province": "ON",
-   "location": "Ottawa, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-27",
-   "first_seen": "2026-11-28",
-   "pay": "CAD 60,000 - 65,000 yearly",
-   "experience": "",
-   "level": "",
-   "source": "Glassdoor",
-   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010337131730"
-  },
-  {
    "id": "310d5bd50c",
    "title": "CNC Machinist/Programmer",
    "company": "Access Precision Machining",
@@ -3027,22 +3027,6 @@
    "link": "https://jobs.lever.co/xsolla/a71646ad-6ac5-4103-b68c-3d399fc10b35"
   },
   {
-   "id": "e9f544c9ed",
-   "title": "Firmware Design Intern",
-   "company": "Semtech",
-   "city": "Ottawa",
-   "province": "ON",
-   "location": "Ottawa, Ontario, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-27",
-   "first_seen": "2026-11-05",
-   "pay": "",
-   "experience": "",
-   "level": "Internship",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4471600010"
-  },
-  {
    "id": "22c3d96064",
    "title": "Software Engineering Co-Op (Waterdown, CAN)",
    "company": "L3Harris Technologies",
@@ -3057,70 +3041,6 @@
    "level": "Internship",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4469116378"
-  },
-  {
-   "id": "df87df247a",
-   "title": "Systems Intern - Validation, Software, Design, Architecture & Packaging (Canada)",
-   "company": "Tenstorrent",
-   "city": "Vancouver",
-   "province": "BC",
-   "location": "Vancouver, British Columbia, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-26",
-   "first_seen": "2026-11-29",
-   "pay": "",
-   "experience": "",
-   "level": "Internship",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4479514505"
-  },
-  {
-   "id": "93be6cf724",
-   "title": "Temporary Analyst - PC Support, Information Technology - JWS (35hrs)",
-   "company": "HALTON DISTRICT SCHOOL BOARD",
-   "city": "Burlington",
-   "province": "ON",
-   "location": "Burlington, ON, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-26",
-   "first_seen": "2026-11-28",
-   "pay": "CAD 39 - 46 hourly",
-   "experience": "2+ years",
-   "level": "Junior / Entry",
-   "source": "Indeed",
-   "link": "https://hdsb.simplication.com/Applicant/jobposting/jobdetails.aspx?JOB_POSTING_ID=6031b7f0-a233-4553-ba66-0c3fc44cf9a9&PAGE=1&locale=en&maf=0&sReferer=ATEINDEEDFEEDSIMP"
-  },
-  {
-   "id": "d14621c9c7",
-   "title": "Software Engineer, AI Test & Evaluation",
-   "company": "Providius",
-   "city": "Hamilton",
-   "province": "ON",
-   "location": "Hamilton, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-26",
-   "first_seen": "2026-11-28",
-   "pay": "CAD 60,000 - 80,000 yearly",
-   "experience": "1+ years",
-   "level": "Junior / Entry",
-   "source": "Glassdoor",
-   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010336821613"
-  },
-  {
-   "id": "0f3dbf7143",
-   "title": "Full-stack Developer - Agentic Platform Support",
-   "company": "Air Canada",
-   "city": "Toronto",
-   "province": "ON",
-   "location": "Toronto, ON, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-26",
-   "first_seen": "2026-11-28",
-   "pay": "",
-   "experience": "",
-   "level": "",
-   "source": "Indeed",
-   "link": "https://careers.aircanada.com/ca/en/job/AIPACICA40625EXTERNALENCA/Full-stack-Developer-Agentic-Platform-Support"
   },
   {
    "id": "f67fbce639",
@@ -3265,6 +3185,22 @@
    "level": "",
    "source": "Greenhouse",
    "link": "https://job-boards.greenhouse.io/stackadapt/jobs/4509035009"
+  },
+  {
+   "id": "29a7e6ef25",
+   "title": "Embedded Software Engineer - New Grad",
+   "company": "Ciena",
+   "city": "Ottawa",
+   "province": "ON",
+   "location": "Ottawa",
+   "workplace": "On-site",
+   "posted": "2026-11-16",
+   "first_seen": "2026-11-11",
+   "pay": "CAD 72,000 - 115,000 yearly",
+   "experience": "",
+   "level": "Junior / Entry",
+   "source": "Company careers page",
+   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R031571"
   },
   {
    "id": "d5c5b26506",
@@ -3505,6 +3441,22 @@
    "level": "Junior / Entry",
    "source": "Greenhouse",
    "link": "https://stripe.com/jobs/search?gh_jid=8231439"
+  },
+  {
+   "id": "4ebb4aa4ab",
+   "title": "SVT/PV Engineer 1 - New Grad",
+   "company": "Ciena",
+   "city": "Ottawa",
+   "province": "ON",
+   "location": "Ottawa, Ontario, Canada",
+   "workplace": "On-site",
+   "posted": "2026-09-21",
+   "first_seen": "2026-11-16",
+   "pay": "",
+   "experience": "2+ years",
+   "level": "Junior / Entry",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4461686222"
   },
   {
    "id": "8bc92b9412",
