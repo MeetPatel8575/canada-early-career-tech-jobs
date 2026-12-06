@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-06 21:27 UTC",
- "count": 228,
+ "updated": "2026-12-06 22:47 UTC",
+ "count": 232,
  "jobs": [
   {
-   "id": "74100f3ec0",
-   "title": "Junior Omniverse Developer",
-   "company": "Eclipse Automation",
-   "city": "Cambridge",
-   "province": "ON",
-   "location": "Cambridge, ON, Canada",
+   "id": "f898efb706",
+   "title": "Front End Developer",
+   "company": "Light & Wonder - iGaming",
+   "city": "Montreal",
+   "province": "QC",
+   "location": "Montreal, Quebec, Canada",
    "workplace": "On-site",
-   "posted": "2026-12-05",
-   "first_seen": "2026-12-06",
-   "pay": "CAD 65,000 - 80,000 yearly",
-   "experience": "",
+   "posted": "2026-12-06",
+   "first_seen": "2026-10-25",
+   "pay": "",
+   "experience": "2+ years",
    "level": "Junior / Entry",
-   "source": "Indeed",
-   "link": "https://jobs.dayforcehcm.com/en-CA/eclipse/CANDIDATEPORTAL/jobs/4345"
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4483143751"
   },
   {
    "id": "076ee8b948",
@@ -147,6 +147,22 @@
    "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6689f3e5-ce4c-4764-a1b5-d90dace2ebf6&ccId=19000101_000001&jobId=641986&lang=en_CA"
   },
   {
+   "id": "fd1009b175",
+   "title": "Analyste‑Programmeur",
+   "company": "Societe Generale",
+   "city": "Montreal",
+   "province": "QC",
+   "location": "Montreal, Quebec, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-05",
+   "first_seen": "2026-11-15",
+   "pay": "",
+   "experience": "",
+   "level": "",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4472956235"
+  },
+  {
    "id": "7f6ccfa83e",
    "title": "Trading électronique Fixed Income - Analyste programmeur",
    "company": "Societe Generale",
@@ -161,6 +177,22 @@
    "level": "",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4472962024"
+  },
+  {
+   "id": "b6895dd75a",
+   "title": "Developer",
+   "company": "La Maison Simons",
+   "city": "Quebec City",
+   "province": "QC",
+   "location": "Québec, Quebec, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-05",
+   "first_seen": "2026-11-14",
+   "pay": "",
+   "experience": "",
+   "level": "",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4490750568"
   },
   {
    "id": "cbde69755f",
@@ -225,6 +257,22 @@
    "level": "Junior / Entry",
    "source": "Linkedin",
    "link": "https://jobs.ashbyhq.com/ramp/f564dcf9-9390-4a3f-896f-8047a5086040/application"
+  },
+  {
+   "id": "74100f3ec0",
+   "title": "Junior Omniverse Developer",
+   "company": "Eclipse Automation",
+   "city": "Cambridge",
+   "province": "ON",
+   "location": "Cambridge, ON, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-06",
+   "pay": "CAD 65,000 - 80,000 yearly",
+   "experience": "",
+   "level": "Junior / Entry",
+   "source": "Indeed",
+   "link": "https://jobs.dayforcehcm.com/en-CA/eclipse/CANDIDATEPORTAL/jobs/4345"
   },
   {
    "id": "2143aceed4",
@@ -609,6 +657,22 @@
    "level": "",
    "source": "Indeed",
    "link": "https://ca.indeed.com/viewjob?jk=8140ff33f2d79e70"
+  },
+  {
+   "id": "fca5b60899",
+   "title": "(CONTRACT) Flight Control Laws Design, Development and Analysis - Fly by Wire Aircraft",
+   "company": "Bombardier",
+   "city": "Dorval",
+   "province": "QC",
+   "location": "Dorval, QC, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-04",
+   "first_seen": "2026-11-05",
+   "pay": "",
+   "experience": "",
+   "level": "",
+   "source": "Indeed",
+   "link": "https://jobs.bombardier.com/job/Dorval-%28CONTRACT%29-Flight-Control-Laws-Design%2C-Development-and-Analysis-Fly-by-Wire-Aircraft-Qu%C3%A9b-H4S-1Y9/1412469933"
   },
   {
    "id": "66a64b4201",
