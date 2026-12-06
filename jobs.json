@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 09:17 UTC",
- "count": 226,
+ "updated": "2026-12-06 10:18 UTC",
+ "count": 231,
  "jobs": [
   {
    "id": "076ee8b948",
@@ -99,6 +99,38 @@
    "link": "https://ca.indeed.com/viewjob?jk=c2db1dc732726b22"
   },
   {
+   "id": "e96cb73c01",
+   "title": "Junior Business Intelligence and Analytics Developer - Hybrid - Calgary",
+   "company": "Randstad",
+   "city": "Calgary",
+   "province": "AB",
+   "location": "Calgary, Canada",
+   "workplace": "Hybrid",
+   "posted": "2026-12-05",
+   "first_seen": "2026-12-06",
+   "pay": "",
+   "experience": "1+ years",
+   "level": "Junior / Entry",
+   "source": "Glassdoor",
+   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010345817155"
+  },
+  {
+   "id": "fa64809a14",
+   "title": "Software Engineer - ML Launchpad",
+   "company": "Verily Health",
+   "city": "Waterloo",
+   "province": "ON",
+   "location": "Waterloo, Ontario, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-05",
+   "first_seen": "2026-12-06",
+   "pay": "",
+   "experience": "2+ years",
+   "level": "Junior / Entry",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4497314817"
+  },
+  {
    "id": "7f6ccfa83e",
    "title": "Trading électronique Fixed Income - Analyste programmeur",
    "company": "Societe Generale",
@@ -121,7 +153,7 @@
    "city": "Toronto",
    "province": "ON",
    "location": "Toronto, ON, Canada",
-   "workplace": "Hybrid",
+   "workplace": "On-site",
    "posted": "2026-12-05",
    "first_seen": "2026-10-25",
    "pay": "CAD 50,000 - 90,000 yearly",
@@ -403,6 +435,38 @@
    "link": "https://www.glassdoor.ca/job-listing/j?jl=1010344358776"
   },
   {
+   "id": "9b59debdbf",
+   "title": "Analytics Developer",
+   "company": "Pwc Canada",
+   "city": "Toronto",
+   "province": "ON",
+   "location": "Toronto, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-06",
+   "pay": "CAD 71,500 - 119,200 yearly",
+   "experience": "",
+   "level": "",
+   "source": "Glassdoor",
+   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010344643144"
+  },
+  {
+   "id": "4c7e06ab4a",
+   "title": "BI & ML Developer",
+   "company": "Graitec",
+   "city": "Montreal",
+   "province": "QC",
+   "location": "Montréal, QC, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-06",
+   "pay": "CAD 70,000 - 90,000 yearly",
+   "experience": "",
+   "level": "",
+   "source": "Indeed",
+   "link": "https://careers.graitec.com/jobs/2251/job"
+  },
+  {
    "id": "aa06195a3e",
    "title": "Software Engineer",
    "company": "Questrade Financial Group",
@@ -659,6 +723,22 @@
    "link": "https://www.linkedin.com/jobs/view/4498208581"
   },
   {
+   "id": "7f577c8bde",
+   "title": "R&D Developer (Simulation) - La Forge",
+   "company": "Ubisoft",
+   "city": "Montreal",
+   "province": "QC",
+   "location": "Montréal, QC, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-06",
+   "pay": "",
+   "experience": "1+ years",
+   "level": "Junior / Entry",
+   "source": "Indeed",
+   "link": "https://jobs.smartrecruiters.com/Ubisoft2/744000165130488-r-d-developer-simulation-la-forge"
+  },
+  {
    "id": "f62e5a23e5",
    "title": "Developer T2 (CAN)",
    "company": "Apex Systems",
@@ -769,6 +849,22 @@
    "level": "Junior / Entry",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4485832956"
+  },
+  {
+   "id": "8e0a38f863",
+   "title": "ASIC Engineer Intern",
+   "company": "Ciena",
+   "city": "Ottawa",
+   "province": "ON",
+   "location": "Ottawa",
+   "workplace": "On-site",
+   "posted": "2026-12-03",
+   "first_seen": "2026-11-02",
+   "pay": "",
+   "experience": "",
+   "level": "Internship",
+   "source": "Company careers page",
+   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/ASIC-Engineer-Intern_R031750"
   },
   {
    "id": "ea45328897",
@@ -3137,22 +3233,6 @@
    "level": "Internship",
    "source": "Workday",
    "link": "https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Kitchener-ON/Data-Engineering-Intern_10001603"
-  },
-  {
-   "id": "8e0a38f863",
-   "title": "ASIC Engineer Intern",
-   "company": "Ciena",
-   "city": "Ottawa",
-   "province": "ON",
-   "location": "Ottawa",
-   "workplace": "On-site",
-   "posted": "2026-11-18",
-   "first_seen": "2026-11-02",
-   "pay": "",
-   "experience": "",
-   "level": "Internship",
-   "source": "Company careers page",
-   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/ASIC-Engineer-Intern_R031750"
   },
   {
    "id": "0698d61e46",
