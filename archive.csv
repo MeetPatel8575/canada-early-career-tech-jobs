@@ -1,4 +1,19 @@
 id,title,company,city,province,location,workplace,posted,first_seen,pay,experience,level,source,link
+ca94a1c5c8,Engineer - Machine Learning SW Verification,Qualcomm,Markham,ON,"Markham, Ontario, Canada",On-site,2026-11-28,2026-11-28,,2+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4495387342
+c3203668a0,Full Stack Developer,Drivearth,Montreal,QC,"Montréal, QC, Canada",On-site,2026-11-28,2026-11-28,,,,Indeed,https://ca.indeed.com/viewjob?jk=f8a6d2c94e1c9d07
+823e5f14d6,AI Inference Core - Software Integration Engineer,Cerebras,Toronto,ON,"Toronto, Ontario, Canada",On-site,2026-11-27,2026-11-08,,,,Linkedin,https://www.linkedin.com/jobs/view/4488109401
+0ce4ef2a67,Software Engineer - Python/Golang - Kubernetes,Canonical,Canada,,Canada,On-site,2026-11-27,2026-11-08,,,,Linkedin,https://www.linkedin.com/jobs/view/4434719499
+4bd3c75af6,Programmeur,Skadra,Quebec City,QC,"Québec, Quebec, Canada",On-site,2026-11-26,2026-11-28,,,,Linkedin,https://www.linkedin.com/jobs/view/4495531770
+341d17bc3a,Employment Development Specialist,Goodwill Industries Ontario Great Lakes,Burlington,ON,"Burlington, Canada",On-site,2026-11-26,2026-11-28,"CAD 50,778 - 54,400 yearly",2+ years,,Glassdoor,https://www.glassdoor.ca/job-listing/j?jl=1010336133231
+0d8bb55758,Business Applications Systems Developer,LMI Technologies,Burnaby,BC,"Burnaby, BC, Canada",On-site,2026-11-26,2026-11-28,,,,Indeed,https://lmitechnologies.applytojob.com/apply/dM04RAZJhe/Business-Applications-Systems-Developer
+128ab91b6b,Software Developer - Surgical Computer Vision,Vopemed,Montreal,QC,"Montréal, QC, Canada",On-site,2026-11-26,2026-11-28,"CAD 51,000 yearly",,,Indeed,https://ca.indeed.com/viewjob?jk=005bf83866ac6ab0
+311deb521f,Développeur Géomatique,Fujitsu,Quebec City,QC,"Québec, Quebec, Canada",On-site,2026-11-26,2026-11-17,,,,Linkedin,https://www.linkedin.com/jobs/view/4491721558
+1dbfa1bc5a,Compiler Engineer for AI Tile-based DSL,Intel Corporation,Toronto,ON,"Toronto, ON, Canada",On-site,2026-11-26,2026-11-07,"CAD 114,890 - 162,190 yearly",1+ years,Junior / Entry,Indeed,https://intel.wd1.myworkdayjobs.com/en-US/External/job/Canada-Toronto/Compiler-Engineer-for-AI-Tile-based-DSL_JR0288443
+6826298386,"Développeur de logiciels II, début de carrière",Google,Montreal,QC,"Montreal, Quebec, Canada",On-site,2026-11-26,2026-11-05,,,,Linkedin,https://www.linkedin.com/jobs/view/4486565228
+3e3ac1a1f1,Software Developer 1,Zynga,Toronto,ON,"Toronto, Ontario, Canada",On-site,2026-11-26,2026-11-05,,1+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4487584876
+05d53ee551,Analytics Engineer,Tantalus Systems,Burnaby,BC,"Burnaby, British Columbia, Canada",On-site,2026-11-26,2026-11-05,,0+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4485514703
+010d111d19,Quantitative Developer,NumerixS Technologies (NumerixS Quant),Vancouver,BC,"Vancouver, British Columbia, Canada",On-site,2026-11-26,2026-11-05,"CAD 120,000 - 160,000 yearly",1+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4415160448
+053f41ea5b,Concepteur logiciel,Haemonetics,Quebec City,QC,"Québec, Quebec, Canada",On-site,2026-11-26,2026-11-03,,,,Linkedin,https://www.linkedin.com/jobs/view/4414616975
 50ebcece53,Junior Software Developer,Toast,Cobourg,ON,"Cobourg, Ontario, Canada",On-site,2026-11-25,2026-11-25,"USD 60,000 - 65,000 yearly",0+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4493053860
 2941591613,Back End Developer (AI Infrastructure),Alignerr,Vancouver,BC,"Vancouver, British Columbia, Canada",On-site,2026-11-25,2026-11-25,USD 20 - 100 hourly,,,Linkedin,https://www.linkedin.com/jobs/view/4494468746
 a12c413be1,"Software Engineer, DevOps",Wave HQ,Remote (Canada),,"Remote, Canada",Remote,2026-11-25,2026-11-25,"CAD 76,800 - 115,200 yearly",1+ years,Junior / Entry,Indeed,https://jobs.lever.co/waveapps/3d167795-9544-4288-99ca-077b2accd5a6
@@ -428,7 +443,6 @@ e3edcd58bb,Développeur(se) logiciel IA | AI Software Developer,Valsoft,Montreal
 56c4fcdde1,Software Engineer,Aumz,Remote (Canada),,"Remote, Canada",Remote,2026-11-12,2026-11-13,"CAD 58,200 - 145,000 yearly",,,Indeed,https://ca.indeed.com/viewjob?jk=f7cd10d58e724a0d
 29a7a3c655,Creatio Developer,Bits In Glass,Toronto,ON,"Toronto, ON, Canada",On-site,2026-11-12,2026-11-13,"CAD 70,000 - 100,000 yearly",2+ years,Junior / Entry,Indeed,https://bitsinglassca.bamboohr.com/careers/542?postedDate=2026-11-12
 c11e8e5a0f,Engineer - Facilities & Equipment,Bio-Techne,Toronto,ON,"Toronto, ON, Canada",On-site,2026-11-12,2026-11-13,"CAD 56,800 - 93,400 yearly",1+ years,,Indeed,https://biotechne.wd5.myworkdayjobs.com/en-US/Biotechne/job/Toronto-Ontario/Engineer---Facilities---Equipment_JR102280
-a6d2f4f60c,Software Dev Engineer,Amazon,Toronto,ON,"Toronto, Ontario, Canada",On-site,2026-11-12,2026-11-13,,,,Linkedin,https://www.linkedin.com/jobs/view/4490322786
 00d9284615,Développeur fullstack junior (Python),AlayaCare,Montreal,QC,Greater Montreal Metropolitan Area,On-site,2026-11-12,2026-10-25,,,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4472634862
 ea7329f028,Ads Threat Intelligence,Google,Waterloo,ON,"Waterloo, Ontario, Canada",On-site,2026-11-12,2026-10-25,,2+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4481311541
 659c3229cf,Oliver Wyman — Software Developer — Data & Analytics (DNA) — Montreal,Marsh Agency,Montreal,QC,"Montreal, Quebec, Canada",On-site,2026-11-11,2026-11-14,,,,Linkedin,https://www.linkedin.com/jobs/view/4489993927
@@ -604,7 +618,6 @@ ccf5c0544f,Technical Customer Success Engineer,Procurify,Vancouver,BC,"Vancouver
 49900b25b1,CRM Integrator / Developer,Greenlight Canada Immigration and Employment,Hamilton,ON,"Hamilton, ON, Canada",On-site,2026-11-05,2026-11-08,CAD 30 hourly,,,Indeed,https://ca.indeed.com/viewjob?jk=37a5bd8293fdc24a
 ac972a533f,Fire Alarm Programmer,Dexian,Ajax,,"Ajax, Canada",On-site,2026-11-05,2026-11-07,"CAD 70,000 - 90,000 yearly",,,Glassdoor,https://www.glassdoor.ca/job-listing/j?jl=1010317038875
 0c8d4d4f7f,Junior ERP Developer,Smith and Long,Markham,ON,"Markham, Canada",On-site,2026-11-05,2026-11-07,"CAD 60,000 - 70,000 yearly",,Junior / Entry,Glassdoor,https://www.glassdoor.ca/job-listing/j?jl=1010316669511
-2f8303946b,Java Developer,Konrad,Toronto,ON,"Toronto, Ontario, Canada",On-site,2026-11-05,2026-11-07,,1+ years,Junior / Entry,Linkedin,https://www.linkedin.com/jobs/view/4485832956
 b24c0ff1a4,Manufacturing Engineer - New Graduate,Matcor-Matsu Automotive,Brampton,ON,"Brampton, Canada",On-site,2026-11-05,2026-11-07,"CAD 60,000 - 80,000 yearly",0+ years,Junior / Entry,Glassdoor,https://www.glassdoor.ca/job-listing/j?jl=1010316934355
 c21c4d26df,Platform Engineer,SAP,Vancouver,BC,"Vancouver, British Columbia, Canada",On-site,2026-11-05,2026-11-07,,,,Linkedin,https://www.linkedin.com/jobs/view/4486906686
 3c4a7ffa92,Junior Software Engineer,Rose Rocket Inc.,Toronto,ON,"Toronto, ON, Canada",Hybrid,2026-11-05,2026-11-06,"CAD 72,000 - 88,000 yearly",,Junior / Entry,Company careers page,https://jobs.ashbyhq.com/Rose%20Rocket/5ae4082e-4c3e-416f-a063-b00398e71542/application
