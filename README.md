@@ -2,9 +2,9 @@
 
 Junior, new grad, entry-level, intern and co-op software, data and IT roles in Canada, with a focus on Kitchener-Waterloo-Cambridge and the Greater Toronto Area. Many come straight from company careers pages, including small local companies that don't post on LinkedIn.
 
-**232 open roles** · updated 2026-12-07 05:20 UTC · 🆕 = first seen in the last 48 hours
+**212 open roles** · updated 2026-12-07 06:21 UTC · 🆕 = first seen in the last 48 hours
 
-- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (22) · [Greater Toronto Area](#greater-toronto-area) (65) · [Remote in Canada](#remote-in-canada) (17) · [Elsewhere in Canada](#elsewhere-in-canada) (128)
+- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (18) · [Greater Toronto Area](#greater-toronto-area) (64) · [Remote in Canada](#remote-in-canada) (17) · [Elsewhere in Canada](#elsewhere-in-canada) (113)
 - Spreadsheet: [`jobs.csv`](jobs.csv) · JSON: [`jobs.json`](jobs.json) · recently closed: [`archive.csv`](archive.csv)
 - Google Sheets: in an empty sheet, type `=IMPORTDATA("https://raw.githubusercontent.com/MeetPatel8575/canada-early-career-tech-jobs/main/jobs.csv")` in cell A1. It refreshes about every hour.
 
@@ -27,13 +27,9 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | Precinmac | CMM Programmer | Guelph, ON | 2026-12-01 | CAD 30 - 35 hourly | Indeed | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0abfced6-4a75-4be3-81ca-272c3e953300&ccId=19000101_000001&jobId=953533&lang=en_US) |
 | TextNow | Software Developer — iOS (Canada) | Waterloo, ON | 2026-12-01 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4496648566) |
 | AfterQuery Experts | Web Developer | Waterloo, ON (Remote) | 2026-11-30 | USD 50 - 100 hourly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4496088986) |
-| The Skill Studio Co | Registered Social Worker (MSW, RSW) / Child & Youth Social Skills Development | Kitchener, ON | 2026-11-30 | CAD 85 - 110 hourly | Glassdoor | [Apply](https://www.glassdoor.ca/job-listing/j?jl=1010338716585) |
-| Bliss Counselling | Speech-Language Pathologist (SLP) / Child & Youth Development | Kitchener, ON | 2026-11-29 | CAD 90 - 110 hourly | Indeed | [Apply](https://ca.indeed.com/viewjob?jk=813066ed057e2cb3) |
 | Bliss Counselling | Registered Social Worker (MSW, RSW) / Child & Youth Social Skills Development | Kitchener, ON | 2026-11-29 | CAD 85 - 110 hourly | Indeed | [Apply](https://ca.indeed.com/viewjob?jk=1547d09b5cd7c047) |
-| Randstad | Programmer-Machinist - Waterloo | Waterloo, ON | 2026-11-29 | CAD 35 - 37 hourly | Glassdoor | [Apply](https://www.glassdoor.ca/job-listing/j?jl=1010338291700) |
 | Descartes Systems Group | .Net Developer | Waterloo, ON | 2026-11-28 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4480572720) |
 | ATS Industrial Automation | Junior Control Systems Software Designer | Cambridge, ON | 2026-11-27 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4495354042) |
-| ATS Automation Tooling Systems Inc. | Junior Control Systems Software Designer | Cambridge, ON | 2026-11-27 | CAD 31 - 42 hourly | Indeed | [Apply](https://jobs.atsautomation.com/job/Cambridge-Junior-Control-Systems-Software-Designer-ON-N3H-4R7/1461508733) |
 | Canadian Solar | Data Engineering Intern | Kitchener, ON | 2026-11-19 |  | Workday | [Apply](https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Kitchener-ON/Data-Engineering-Intern_10001603) |
 | Magnetforensics | Software Engineer - Magnet One (front-end, back-end, or full-stack opportunities) | Waterloo, ON | 2026-07-10 |  | Lever | [Apply](https://jobs.lever.co/magnetforensics/39181882-5eae-41c6-b494-c3d6791c978b/apply) |
 
@@ -41,7 +37,7 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 
 | Company | Role | Location | Posted | Pay | Source | |
 |---|---|---|---|---|---|---|
-| HiredBuddy | 🆕 Web Developer | Toronto, ON (Remote) | 2026-12-07 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4498066264) |
+| HiredBuddy | 🆕 Web Developer | Toronto, ON | 2026-12-07 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4498066264) |
 | Spidosoft Tecnologías S. de R.L. | 🆕 Software Developer | Whitby, ON | 2026-12-05 | CAD 7,800 - 10,000 monthly | Indeed | [Apply](https://ca.indeed.com/viewjob?jk=bf42b0c02bafcb07) |
 | Deloitte | Business Technical Analyst | Toronto, ON | 2026-12-05 | CAD 50,000 - 90,000 yearly | Indeed | [Apply](https://careers.deloitte.ca/job/Toronto%2C-ON-Business-Technical-Analyst-ON-M5H-0A9/1442755300) |
 | Ramp | Mobile Engineer, Android | Toronto, ON | 2026-12-05 |  | Linkedin | [Apply](https://jobs.ashbyhq.com/ramp/f564dcf9-9390-4a3f-896f-8047a5086040/application) |
@@ -89,7 +85,6 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | Qualcomm | AI and DSP Applications Software Engineer | Markham, ON | 2026-11-29 | CAD 104,800 - 154,800 yearly | Indeed | [Apply](https://app.eightfold.ai/careers/job/446722003218?domain=qualcomm.com) |
 | Independent Electricity System Operator (IESO) | Analyst Solutions (Appian Developer) | Mississauga, ON | 2026-11-29 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4446941012) |
 | Fidelity Canada | Software Developer | Toronto, ON | 2026-11-29 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4458028036) |
-| Centennial College | AI Development Engineer - 2 Vacancies (18-Month Contract) | Toronto, ON | 2026-11-28 |  | Indeed | [Apply](https://indeed.njoyn.com/cl3/xweb/XWeb.asp?page=jobdetails&JobID=J1126-1166) |
 | OpenTable | Applied Machine Learning Scientist II | Toronto, ON (Hybrid) | 2026-11-28 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4461940850) |
 | Robinhood | Web Engineer, International | Toronto, ON | 2026-11-09 |  | Greenhouse | [Apply](https://boards.greenhouse.io/robinhood/jobs/8177444?t=gh_src%3D&gh_jid=8177444) |
 | Robinhood | Software Engineer, International Expansion | Toronto, ON | 2026-11-03 |  | Greenhouse | [Apply](https://boards.greenhouse.io/robinhood/jobs/8207701?t=gh_src%3D&gh_jid=8207701) |
@@ -227,30 +222,15 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | MDA Space | Satellite Flight Software (FSW) Systems Engineer | Quebec City, QC | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4485788467) |
 | MDA Space | Electronic Circuit Automation and DevOps Developer/Engineer | Quebec City, QC | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4476861436) |
 | Slalom | Salesforce Developer- Enhance & Operate | Vancouver, BC | 2026-11-30 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4409358117) |
-| Hydro Québec | Analyste informatique - UIPATH | Montreal, QC | 2026-11-29 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4494717664) |
 | Loto-Québec | Stage - service corpo | Montreal, QC | 2026-11-29 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4493932219) |
 | BRP | Développeuse ou développeur mobile, Connectivité et développement des applications | Montreal, QC | 2026-11-29 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4422967865) |
 | Thales | Développeur logiciel Full Stack spécialisé en IA agentique | Quebec City, QC | 2026-11-29 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4441566786) |
 | Planview | Software Engineer I | Vancouver, BC | 2026-11-29 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4477739433) |
 | CGI | Développeur(euse) Java fullstack | Quebec City, QC | 2026-11-28 | CAD 70,000 - 120,000 yearly | Indeed | [Apply](https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&JobID=J1126-2642&lang=2) |
-| MMIST Inc. | Android Developer | Ottawa, ON | 2026-11-28 | CAD 100,000 - 130,000 yearly | Indeed | [Apply](https://mmist.bamboohr.com/careers/199?postedDate=2026-11-27) |
-| Oakenwrench Mechanical | Firmware Developer | Calgary, AB | 2026-11-28 | CAD 97,582 yearly | Indeed | [Apply](https://ca.indeed.com/viewjob?jk=b2ac43c50f84d9c2) |
-| Pacific Salmon Foundation | Developer | Vancouver, BC | 2026-11-28 | CAD 86,000 - 105,000 yearly | Indeed | [Apply](https://psfcareers.humi.ca/job-board/salmon+programs/52713) |
-| CREM Canada | Web Developer Intern | Hamilton, ON | 2026-11-28 | CAD 23 - 47 hourly | Indeed | [Apply](https://ca.indeed.com/viewjob?jk=07307aede658b2f2) |
-| Langara College | Curriculum Developer-Psy Health & Safety in OHS | Vancouver, BC | 2026-11-28 |  | Indeed | [Apply](https://langara.wd10.myworkdayjobs.com/en-US/External_Employment_Opportunities/job/Main-Campus/Curriculum-Developer-Psy-Health---Safety-in-OHS_JR-4502-1) |
-| Canadian National Railway | Intern-Stage Onboard and Network Developer - Développeur de systèmes de bord et de réseau | Montreal, QC | 2026-11-28 |  | Indeed | [Apply](https://careers.cn.ca/job/Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau/1626-en_US) |
-| Canadian National Railway | Intern-Stage Software Engineering Developer - Développeur en génie logiciel | Montreal, QC | 2026-11-28 |  | Indeed | [Apply](https://careers.cn.ca/job/Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel/1616-fr_CA) |
 | Lumentum | Process Automation Software Engineer - MEMS | Ottawa, ON | 2026-11-28 | CAD 70,000 - 102,000 yearly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4486291639) |
 | Sadie | AI Engineer I / Ingénieur.e IA I | Quebec City, QC | 2026-11-28 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4488476192) |
 | CN | Intern-Stage Onboard and Network Developer - Développeur de systèmes de bord et de réseau | Quebec City, QC | 2026-11-27 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4495335743) |
-| Sage Cabinetry | CNC Operator/Programmer - wood manufacturing | Vancouver, BC | 2026-11-27 | CAD 30 hourly | Indeed | [Apply](https://ca.indeed.com/viewjob?jk=d07c9eec7f96d7b2) |
-| Jadeclass Education | Online English Writing and Analysis Course Developer - All Levels | Canada | 2026-11-27 |  | Glassdoor | [Apply](https://www.glassdoor.ca/job-listing/j?jl=1010337403270) |
-| Y5 Creative | Web Developer | Vancouver, BC | 2026-11-27 | CAD 40 - 42 hourly | Indeed | [Apply](https://ca.indeed.com/viewjob?jk=19c5b87716130f13) |
-| iA Groupe financier | Software Environment, Developer | Montreal, QC | 2026-11-27 |  | Indeed | [Apply](https://ia.ca/en/carrieres/job/JR10028573) |
 | Wawanesa Insurance | Développeur d'applications II - Guidewire (D2M) | Montreal, QC | 2026-11-27 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4495889594) |
-| Jeppesen ForeFlight | Software Developer I | Montreal, QC (Hybrid) | 2026-11-27 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4479173209) |
-| Xsolla | Junior Frontend Developer, Custom Webshop Development | Montreal, QC | 2026-11-27 |  | Indeed | [Apply](https://jobs.lever.co/xsolla/a71646ad-6ac5-4103-b68c-3d399fc10b35) |
-| L3Harris Technologies | Software Engineering Co-Op (Waterdown, CAN) | Waterdown, ON | 2026-11-27 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4469116378) |
 | Wave | Software Engineer, DevOps | Canada | 2026-11-24 | <div> <div>Final compensation is determined based on experience, expertise, and role alignment. Most candidates are hired within the middle of the range, with the upper end reserved for those bringing exceptional depth, impact, and immediate autonomy.</div> <div>&nbsp;</div> <div><strong>We also offer:</strong></div> <ul style="list-style-type: disc;"> <li>Bonus Structure</li> <li>Employer-paid Benefits Plan</li> <li>Health &amp; Wellness Flex Account</li> <li>Wellness Days</li> <li>Paid Holiday Shutdown</li> <li>Wave Days (extra vacation days in the summer)</li> </ul> <div>&nbsp;</div> <div><a href="https://www.waveapps.com/about-us/culture">Visit our site</a>&nbsp;to find out more about life at Wave!</div> </div> | Company careers page | [Apply](https://jobs.lever.co/waveapps/3d167795-9544-4288-99ca-077b2accd5a6/apply) |
 | Ciena | Embedded Software Developer - New Grad | Ottawa, ON | 2026-11-24 | CAD 76,200 - 121,800 yearly | Company careers page | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147) |
 | Stackadapt | Software Engineer, Identity | Canada | 2026-11-16 |  | Greenhouse | [Apply](https://job-boards.greenhouse.io/stackadapt/jobs/4509035009) |
@@ -262,4 +242,4 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | mthree Recruiting Portal | Junior Java Developer | Halifax, NS | 2026-09-03 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4710618006) |
 | mthree Recruiting Portal | Développeur génie logiciel / Junior Software Developer – Canada (Montreal) | Montreal, QC | 2024-07-30 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374767006) |
 
-955 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).
+975 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).
