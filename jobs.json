@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 07:21 UTC",
+ "updated": "2026-12-07 08:22 UTC",
  "count": 213,
  "jobs": [
   {
@@ -41,7 +41,7 @@
    "city": "Toronto",
    "province": "ON",
    "location": "Toronto, Ontario, Canada",
-   "workplace": "Remote",
+   "workplace": "On-site",
    "posted": "2026-12-07",
    "first_seen": "2026-12-07",
    "pay": "",
@@ -241,6 +241,22 @@
    "level": "",
    "source": "Glassdoor",
    "link": "https://www.glassdoor.ca/job-listing/j?jl=1010345354802"
+  },
+  {
+   "id": "d49be7ecc2",
+   "title": "Associate Software Developer",
+   "company": "Willowglen Systems",
+   "city": "Edmonton",
+   "province": "AB",
+   "location": "Edmonton, AB, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-05",
+   "first_seen": "2026-12-06",
+   "pay": "CAD 75,000 - 85,000 yearly",
+   "experience": "",
+   "level": "Junior / Entry",
+   "source": "Indeed",
+   "link": "https://willowglensystems.applytojob.com/apply/JuOWlJZayo/Associate-Software-Developer"
   },
   {
    "id": "f19cfcf45d",
@@ -561,22 +577,6 @@
    "level": "",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4496117897"
-  },
-  {
-   "id": "d49be7ecc2",
-   "title": "Associate Software Developer",
-   "company": "Willowglen Systems",
-   "city": "Edmonton",
-   "province": "AB",
-   "location": "Edmonton, AB, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-06",
-   "pay": "CAD 75,000 - 85,000 yearly",
-   "experience": "",
-   "level": "Junior / Entry",
-   "source": "Indeed",
-   "link": "https://willowglensystems.applytojob.com/apply/JuOWlJZayo/Associate-Software-Developer"
   },
   {
    "id": "18e0abee70",
