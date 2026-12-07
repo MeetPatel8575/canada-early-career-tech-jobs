@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 08:22 UTC",
- "count": 213,
+ "updated": "2026-12-07 09:23 UTC",
+ "count": 214,
  "jobs": [
   {
    "id": "47851d266f",
@@ -49,6 +49,22 @@
    "level": "Junior / Entry",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4498066264"
+  },
+  {
+   "id": "056bf0c281",
+   "title": "Développeur(euse) I - BackEnd Java",
+   "company": "Hydro Québec",
+   "city": "Montreal",
+   "province": "QC",
+   "location": "Montreal, Quebec, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-07",
+   "pay": "",
+   "experience": "",
+   "level": "",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4498081477"
   },
   {
    "id": "3184be107f",
