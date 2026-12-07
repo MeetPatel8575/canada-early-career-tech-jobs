@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 04:20 UTC",
- "count": 229,
+ "updated": "2026-12-07 05:20 UTC",
+ "count": 232,
  "jobs": [
   {
    "id": "47851d266f",
@@ -33,6 +33,22 @@
    "level": "Junior / Entry",
    "source": "Indeed",
    "link": "https://careers.vaniercollege.qc.ca/en/annonce/4675507-hourly-paid-teacher-in-digital-commerce-developer-acsaec-h4l-3x9-montreal"
+  },
+  {
+   "id": "fe8162421e",
+   "title": "Web Developer",
+   "company": "HiredBuddy",
+   "city": "Toronto",
+   "province": "ON",
+   "location": "Toronto, Ontario, Canada",
+   "workplace": "Remote",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-07",
+   "pay": "",
+   "experience": "0+ years",
+   "level": "Junior / Entry",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4498066264"
   },
   {
    "id": "3184be107f",
@@ -113,6 +129,70 @@
    "level": "Junior / Entry",
    "source": "Glassdoor",
    "link": "https://www.glassdoor.ca/job-listing/j?jl=1010345507815"
+  },
+  {
+   "id": "1788e862ab",
+   "title": "Accounting Assistant - OA5 (AESES)",
+   "company": "University of Manitoba",
+   "city": "Winnipeg",
+   "province": "MB",
+   "location": "Winnipeg, MB, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-05",
+   "first_seen": "2026-12-07",
+   "pay": "CAD 27 - 36 hourly",
+   "experience": "",
+   "level": "",
+   "source": "Indeed",
+   "link": "https://viprecprod.ad.umanitoba.ca/default.aspx?REQ_ID=52238&Language=1"
+  },
+  {
+   "id": "c38618b3ce",
+   "title": "Detailer",
+   "company": "WF Steel & Crane",
+   "city": "Nisku",
+   "province": "AB",
+   "location": "Nisku, AB, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-05",
+   "first_seen": "2026-12-07",
+   "pay": "CAD 36 - 42 hourly",
+   "experience": "",
+   "level": "",
+   "source": "Indeed",
+   "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=57b27476-248c-4111-aa81-3f44e7530fc3&ccId=19000101_000001&jobId=585779&lang=en_CA"
+  },
+  {
+   "id": "a551d50453",
+   "title": "Drafter/Detailer - Industrial Piping",
+   "company": "Jewel Welding Fabrication and Coatings Ltd.",
+   "city": "Maple Ridge",
+   "province": "",
+   "location": "Maple Ridge, Canada",
+   "workplace": "Remote",
+   "posted": "2026-12-05",
+   "first_seen": "2026-12-07",
+   "pay": "CAD 62,400 - 93,600 yearly",
+   "experience": "2+ years",
+   "level": "Junior / Entry",
+   "source": "Glassdoor",
+   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010345542702"
+  },
+  {
+   "id": "74100f3ec0",
+   "title": "Junior Omniverse Developer",
+   "company": "Eclipse Automation",
+   "city": "Cambridge",
+   "province": "ON",
+   "location": "Cambridge, ON, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-05",
+   "first_seen": "2026-12-06",
+   "pay": "CAD 65,000 - 80,000 yearly",
+   "experience": "",
+   "level": "Junior / Entry",
+   "source": "Indeed",
+   "link": "https://jobs.dayforcehcm.com/en-CA/eclipse/CANDIDATEPORTAL/jobs/4345"
   },
   {
    "id": "076ee8b948",
@@ -403,22 +483,6 @@
    "link": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=6deee5b6-2d5e-4f43-8b89-3db9dd1390cc&postingId=1a52911b-3408-47cc-b9a4-5f5f86269210"
   },
   {
-   "id": "74100f3ec0",
-   "title": "Junior Omniverse Developer",
-   "company": "Eclipse Automation",
-   "city": "Cambridge",
-   "province": "ON",
-   "location": "Cambridge, ON, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-06",
-   "pay": "CAD 65,000 - 80,000 yearly",
-   "experience": "",
-   "level": "Junior / Entry",
-   "source": "Indeed",
-   "link": "https://jobs.dayforcehcm.com/en-CA/eclipse/CANDIDATEPORTAL/jobs/4345"
-  },
-  {
    "id": "2143aceed4",
    "title": "Software Developer - AI Co-op 8 Month",
    "company": "Hammond Power Solutions",
@@ -505,7 +569,7 @@
    "city": "Calgary",
    "province": "AB",
    "location": "Calgary, AB, Canada",
-   "workplace": "Hybrid",
+   "workplace": "On-site",
    "posted": "2026-12-04",
    "first_seen": "2026-12-06",
    "pay": "",
@@ -2913,22 +2977,6 @@
    "level": "Junior / Entry",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4480572720"
-  },
-  {
-   "id": "7f266c2e41",
-   "title": "Embedded Software Engineer",
-   "company": "Analog Devices",
-   "city": "Toronto",
-   "province": "ON",
-   "location": "Toronto, Ontario, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-28",
-   "first_seen": "2026-11-05",
-   "pay": "",
-   "experience": "",
-   "level": "",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4469376115"
   },
   {
    "id": "bf844ddd4d",
