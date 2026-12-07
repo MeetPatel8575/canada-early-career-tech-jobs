@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 06:21 UTC",
- "count": 212,
+ "updated": "2026-12-07 07:21 UTC",
+ "count": 213,
  "jobs": [
   {
    "id": "47851d266f",
@@ -41,7 +41,7 @@
    "city": "Toronto",
    "province": "ON",
    "location": "Toronto, Ontario, Canada",
-   "workplace": "On-site",
+   "workplace": "Remote",
    "posted": "2026-12-07",
    "first_seen": "2026-12-07",
    "pay": "",
@@ -481,6 +481,22 @@
    "level": "Junior / Entry",
    "source": "Indeed",
    "link": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=6deee5b6-2d5e-4f43-8b89-3db9dd1390cc&postingId=1a52911b-3408-47cc-b9a4-5f5f86269210"
+  },
+  {
+   "id": "1a703f3015",
+   "title": "Fixed Income Electronic Trading - Programmer Analyst",
+   "company": "Societe Generale",
+   "city": "Montreal",
+   "province": "QC",
+   "location": "Montreal, Quebec, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-07",
+   "pay": "",
+   "experience": "",
+   "level": "",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4474334524"
   },
   {
    "id": "2143aceed4",

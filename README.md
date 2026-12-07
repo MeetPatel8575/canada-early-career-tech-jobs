@@ -2,9 +2,9 @@
 
 Junior, new grad, entry-level, intern and co-op software, data and IT roles in Canada, with a focus on Kitchener-Waterloo-Cambridge and the Greater Toronto Area. Many come straight from company careers pages, including small local companies that don't post on LinkedIn.
 
-**212 open roles** · updated 2026-12-07 06:21 UTC · 🆕 = first seen in the last 48 hours
+**213 open roles** · updated 2026-12-07 07:21 UTC · 🆕 = first seen in the last 48 hours
 
-- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (18) · [Greater Toronto Area](#greater-toronto-area) (64) · [Remote in Canada](#remote-in-canada) (17) · [Elsewhere in Canada](#elsewhere-in-canada) (113)
+- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (18) · [Greater Toronto Area](#greater-toronto-area) (64) · [Remote in Canada](#remote-in-canada) (17) · [Elsewhere in Canada](#elsewhere-in-canada) (114)
 - Spreadsheet: [`jobs.csv`](jobs.csv) · JSON: [`jobs.json`](jobs.json) · recently closed: [`archive.csv`](archive.csv)
 - Google Sheets: in an empty sheet, type `=IMPORTDATA("https://raw.githubusercontent.com/MeetPatel8575/canada-early-career-tech-jobs/main/jobs.csv")` in cell A1. It refreshes about every hour.
 
@@ -37,7 +37,7 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 
 | Company | Role | Location | Posted | Pay | Source | |
 |---|---|---|---|---|---|---|
-| HiredBuddy | 🆕 Web Developer | Toronto, ON | 2026-12-07 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4498066264) |
+| HiredBuddy | 🆕 Web Developer | Toronto, ON (Remote) | 2026-12-07 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4498066264) |
 | Spidosoft Tecnologías S. de R.L. | 🆕 Software Developer | Whitby, ON | 2026-12-05 | CAD 7,800 - 10,000 monthly | Indeed | [Apply](https://ca.indeed.com/viewjob?jk=bf42b0c02bafcb07) |
 | Deloitte | Business Technical Analyst | Toronto, ON | 2026-12-05 | CAD 50,000 - 90,000 yearly | Indeed | [Apply](https://careers.deloitte.ca/job/Toronto%2C-ON-Business-Technical-Analyst-ON-M5H-0A9/1442755300) |
 | Ramp | Mobile Engineer, Android | Toronto, ON | 2026-12-05 |  | Linkedin | [Apply](https://jobs.ashbyhq.com/ramp/f564dcf9-9390-4a3f-896f-8047a5086040/application) |
@@ -148,6 +148,7 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | Qualcomm | FY27 Intern - Applied AI Engineering Intern (Hardware Systems) - Canada (16 months) | Vancouver, BC | 2026-12-05 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4481364384) |
 | Annexair | 🆕 Programmeur·euse PLC | Quebec City, QC | 2026-12-04 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4496153193) |
 | MDA | 🆕 Electronic Circuit Automation and DevOps Developer/Engineer | Kanata, ON | 2026-12-04 |  | Indeed | [Apply](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=6deee5b6-2d5e-4f43-8b89-3db9dd1390cc&postingId=1a52911b-3408-47cc-b9a4-5f5f86269210) |
+| Societe Generale | 🆕 Fixed Income Electronic Trading - Programmer Analyst | Montreal, QC | 2026-12-04 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4474334524) |
 | Adamson Systems Engineering | 🆕 Application Developer (C++) | Port Perry | 2026-12-04 | CAD 70,000 - 90,000 yearly | Glassdoor | [Apply](https://www.glassdoor.ca/job-listing/j?jl=1010344351605) |
 | G-FORCE IT SERVICES INC | 🆕 Python Developer | Ontario, ON | 2026-12-04 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4496117897) |
 | Willowglen Systems | 🆕 Associate Software Developer | Edmonton, AB | 2026-12-04 | CAD 75,000 - 85,000 yearly | Indeed | [Apply](https://willowglensystems.applytojob.com/apply/JuOWlJZayo/Associate-Software-Developer) |
