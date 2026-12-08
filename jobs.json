@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08 09:37 UTC",
- "count": 229,
+ "updated": "2026-12-08 10:37 UTC",
+ "count": 230,
  "jobs": [
+  {
+   "id": "fde01845db",
+   "title": "Controls Service Technician",
+   "company": "Johnson Controls",
+   "city": "Dartmouth",
+   "province": "",
+   "location": "Dartmouth, Nova Scotia, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "pay": "CAD 30 - 42 hourly",
+   "experience": "",
+   "level": "",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4496870353"
+  },
   {
    "id": "a8ad1bb9ac",
    "title": "Westport CASUAL On Call network and IT Technician",
