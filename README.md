@@ -2,9 +2,9 @@
 
 Junior, new grad, entry-level, intern and co-op software, data and IT roles in Canada, with a focus on Kitchener-Waterloo-Cambridge and the Greater Toronto Area. Many come straight from company careers pages, including small local companies that don't post on LinkedIn.
 
-**226 open roles** · updated 2026-12-08 05:34 UTC · 🆕 = first seen in the last 48 hours
+**228 open roles** · updated 2026-12-08 06:35 UTC · 🆕 = first seen in the last 48 hours
 
-- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (18) · [Greater Toronto Area](#greater-toronto-area) (67) · [Remote in Canada](#remote-in-canada) (17) · [Elsewhere in Canada](#elsewhere-in-canada) (124)
+- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (18) · [Greater Toronto Area](#greater-toronto-area) (69) · [Remote in Canada](#remote-in-canada) (17) · [Elsewhere in Canada](#elsewhere-in-canada) (124)
 - Spreadsheet: [`jobs.csv`](jobs.csv) · JSON: [`jobs.json`](jobs.json) · recently closed: [`archive.csv`](archive.csv)
 - Google Sheets: in an empty sheet, type `=IMPORTDATA("https://raw.githubusercontent.com/MeetPatel8575/canada-early-career-tech-jobs/main/jobs.csv")` in cell A1. It refreshes about every hour.
 
@@ -91,8 +91,10 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | 1Password | 🆕 Customer Support Technical Representative | Toronto, ON (Hybrid) | 2026-11-27 |  | Ashby | [Apply](https://jobs.ashbyhq.com/1password/6834777e-7707-4376-960f-c47db08eea8b/application) |
 | Robinhood | Web Engineer, International | Toronto, ON | 2026-11-09 |  | Greenhouse | [Apply](https://boards.greenhouse.io/robinhood/jobs/8177444?t=gh_src%3D&gh_jid=8177444) |
 | Robinhood | Software Engineer, International Expansion | Toronto, ON | 2026-11-03 |  | Greenhouse | [Apply](https://boards.greenhouse.io/robinhood/jobs/8207701?t=gh_src%3D&gh_jid=8207701) |
+| Konrad | 🆕 Data Analyst | Toronto, ON | 2026-10-30 |  | Company careers page | [Apply](https://www.konrad.com/careers/job/data-analyst_8109497003) |
 | Stripe | Master's Machine Learning Engineer, Intern | Toronto, ON | 2026-10-30 |  | Greenhouse | [Apply](https://stripe.com/jobs/search?gh_jid=8333122) |
 | Stripe | PhD Machine Learning Engineer, Intern | Toronto, ON | 2026-10-30 |  | Greenhouse | [Apply](https://stripe.com/jobs/search?gh_jid=8328664) |
+| Konrad | 🆕 Associate Data Analyst | Toronto, ON | 2026-10-23 |  | Company careers page | [Apply](https://www.konrad.com/careers/job/associate-data-analyst_8043218003) |
 | Robinhood | Software Engineer, Web3 Backend | Toronto, ON | 2026-10-07 |  | Greenhouse | [Apply](https://boards.greenhouse.io/robinhood/jobs/8258307?t=gh_src%3D&gh_jid=8258307) |
 | Tenstorrent | Low-Level Software Engineer, LLK | Toronto, ON | 2026-10-07 |  | Greenhouse | [Apply](https://job-boards.greenhouse.io/tenstorrent/jobs/5260226007) |
 | Stripe | Software Engineer, Metronome Infrastructure | Toronto, ON (Remote) | 2026-09-30 |  | Greenhouse | [Apply](https://stripe.com/jobs/search?gh_jid=8231439) |

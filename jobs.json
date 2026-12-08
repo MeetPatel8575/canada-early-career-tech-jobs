@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 05:34 UTC",
- "count": 226,
+ "updated": "2026-12-08 06:35 UTC",
+ "count": 228,
  "jobs": [
   {
    "id": "47851d266f",
@@ -3283,6 +3283,22 @@
    "link": "https://boards.greenhouse.io/robinhood/jobs/8207701?t=gh_src%3D&gh_jid=8207701"
   },
   {
+   "id": "f0bcf193f3",
+   "title": "Data Analyst",
+   "company": "Konrad",
+   "city": "Toronto",
+   "province": "ON",
+   "location": "Toronto, ON, Canada",
+   "workplace": "On-site",
+   "posted": "2026-10-30",
+   "first_seen": "2026-12-08",
+   "pay": "",
+   "experience": "2+ years",
+   "level": "Junior / Entry",
+   "source": "Company careers page",
+   "link": "https://www.konrad.com/careers/job/data-analyst_8109497003"
+  },
+  {
    "id": "a87612aa65",
    "title": "Master's Machine Learning Engineer, Intern",
    "company": "Stripe",
@@ -3345,6 +3361,22 @@
    "level": "Junior / Entry",
    "source": "Workday",
    "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Routing-IP-Software-Engineer----New-Grad_R032006"
+  },
+  {
+   "id": "791fdd5ca0",
+   "title": "Associate Data Analyst",
+   "company": "Konrad",
+   "city": "Toronto",
+   "province": "ON",
+   "location": "Toronto, ON, Canada",
+   "workplace": "On-site",
+   "posted": "2026-10-23",
+   "first_seen": "2026-12-08",
+   "pay": "",
+   "experience": "1+ years",
+   "level": "Junior / Entry",
+   "source": "Company careers page",
+   "link": "https://www.konrad.com/careers/job/associate-data-analyst_8043218003"
   },
   {
    "id": "a89b75bae1",
