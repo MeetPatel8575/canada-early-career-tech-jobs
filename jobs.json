@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 05:07 UTC",
- "count": 210,
+ "updated": "2026-12-09 08:13 UTC",
+ "count": 206,
  "jobs": [
   {
    "id": "fa92bed937",
@@ -9,7 +9,7 @@
    "city": "Halifax",
    "province": "NS",
    "location": "Halifax, Nova Scotia, Canada",
-   "workplace": "Hybrid",
+   "workplace": "On-site",
    "posted": "2026-12-09",
    "first_seen": "2026-12-09",
    "pay": "",
@@ -2243,22 +2243,6 @@
    "link": "https://www.linkedin.com/jobs/view/4497246083"
   },
   {
-   "id": "bb85176b65",
-   "title": "Ingénieur ou ingénieure de recherche en IA",
-   "company": "Deloitte",
-   "city": "Montreal",
-   "province": "QC",
-   "location": "Montreal, Quebec, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-01",
-   "pay": "",
-   "experience": "",
-   "level": "",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4496638218"
-  },
-  {
    "id": "77518b25d7",
    "title": "Junior .NET Developer",
    "company": "Highspring",
@@ -2385,22 +2369,6 @@
    "level": "",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4487674939"
-  },
-  {
-   "id": "cdc0372718",
-   "title": "Junior Python Engineer - Montreal - Up to $145,000 CAD + Exceptional Bonuses/Benefits",
-   "company": "Hunter Bond",
-   "city": "Montreal",
-   "province": "QC",
-   "location": "Montreal, Quebec, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-01",
-   "first_seen": "2026-11-07",
-   "pay": "",
-   "experience": "2+ years",
-   "level": "Junior / Entry",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4485855311"
   },
   {
    "id": "6fc38231f5",
@@ -2675,38 +2643,6 @@
    "link": "https://www.linkedin.com/jobs/view/4441566786"
   },
   {
-   "id": "58414c52a3",
-   "title": "Software Engineer, Entry-Level (Graduation Date Winter 2026 - Spring/Summer 2027)",
-   "company": "DoorDash",
-   "city": "Toronto",
-   "province": "ON",
-   "location": "Toronto, Ontario, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-29",
-   "first_seen": "2026-11-07",
-   "pay": "",
-   "experience": "2+ years",
-   "level": "Junior / Entry",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4461991238"
-  },
-  {
-   "id": "1bdfb3119c",
-   "title": "Software Engineer I",
-   "company": "Planview",
-   "city": "Vancouver",
-   "province": "BC",
-   "location": "Vancouver, British Columbia, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-29",
-   "first_seen": "2026-11-07",
-   "pay": "",
-   "experience": "1+ years",
-   "level": "Junior / Entry",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4477739433"
-  },
-  {
    "id": "f70728de2a",
    "title": "AI and DSP Applications Software Engineer",
    "company": "Qualcomm",
@@ -2803,22 +2739,6 @@
    "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147"
   },
   {
-   "id": "29a7e6ef25",
-   "title": "Embedded Software Engineer - New Grad",
-   "company": "Ciena",
-   "city": "Ottawa",
-   "province": "ON",
-   "location": "Ottawa",
-   "workplace": "On-site",
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-11",
-   "pay": "CAD 72,000 - 115,000 yearly",
-   "experience": "",
-   "level": "Junior / Entry",
-   "source": "Company careers page",
-   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R031571"
-  },
-  {
    "id": "606b698c04",
    "title": "Software Engineer I, Fullstack (Disputes Platform)",
    "company": "Affirm",
@@ -2881,6 +2801,22 @@
    "level": "",
    "source": "Greenhouse",
    "link": "https://job-boards.greenhouse.io/stackadapt/jobs/4509035009"
+  },
+  {
+   "id": "29a7e6ef25",
+   "title": "Embedded Software Engineer - New Grad",
+   "company": "Ciena",
+   "city": "Ottawa",
+   "province": "ON",
+   "location": "Ottawa",
+   "workplace": "On-site",
+   "posted": "2026-11-16",
+   "first_seen": "2026-11-11",
+   "pay": "CAD 72,000 - 115,000 yearly",
+   "experience": "",
+   "level": "Junior / Entry",
+   "source": "Company careers page",
+   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R031571"
   },
   {
    "id": "d5c5b26506",
