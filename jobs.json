@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09 00:27 UTC",
- "count": 218,
+ "updated": "2026-12-09 05:07 UTC",
+ "count": 210,
  "jobs": [
+  {
+   "id": "fa92bed937",
+   "title": "Software Engineer Graduate Scheme - Halifax",
+   "company": "targetjobs UK",
+   "city": "Halifax",
+   "province": "NS",
+   "location": "Halifax, Nova Scotia, Canada",
+   "workplace": "Hybrid",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "pay": "",
+   "experience": "2+ years",
+   "level": "Junior / Entry",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4499067939"
+  },
   {
    "id": "fde01845db",
    "title": "Controls Service Technician",
@@ -1683,22 +1699,6 @@
    "link": "https://careers.bcfsa.ca/job/Vancouver-%28Junior%29-Data-Developer-%2812-Month-Contract%29-Brit-V6C-2T8/608582617"
   },
   {
-   "id": "8aa7b1f6cb",
-   "title": "CNC Programmer/CAD Detailer (Trade Shows & Events)",
-   "company": "Jack Morton Worldwide",
-   "city": "Oakville",
-   "province": "ON",
-   "location": "Oakville, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-02",
-   "first_seen": "2026-12-02",
-   "pay": "CAD 70,000 - 78,000 yearly",
-   "experience": "",
-   "level": "",
-   "source": "Glassdoor",
-   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010341897891"
-  },
-  {
    "id": "b701629f6f",
    "title": "Electronic Systems Software Developer",
    "company": "Tigercat Industries",
@@ -2243,22 +2243,6 @@
    "link": "https://www.linkedin.com/jobs/view/4497246083"
   },
   {
-   "id": "28a6bc0abb",
-   "title": "AI Engineer",
-   "company": "Remarcable",
-   "city": "Vancouver",
-   "province": "BC",
-   "location": "Vancouver, British Columbia, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-01",
-   "pay": "CAD 100,000 - 150,000 yearly",
-   "experience": "1+ years",
-   "level": "Junior / Entry",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4481846559"
-  },
-  {
    "id": "bb85176b65",
    "title": "Ingénieur ou ingénieure de recherche en IA",
    "company": "Deloitte",
@@ -2321,22 +2305,6 @@
    "level": "Junior / Entry",
    "source": "Indeed",
    "link": "https://generaldynamics-ca-careers.ttcportals.com/jobs/18494376-software-applications-associate-specialist?tm_job=5716&tm_event=view&tm_company=48367"
-  },
-  {
-   "id": "d671167433",
-   "title": "LLM Engineer",
-   "company": "ZS",
-   "city": "Toronto",
-   "province": "ON",
-   "location": "Toronto, Ontario, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-01",
-   "first_seen": "2026-11-11",
-   "pay": "",
-   "experience": "1+ years",
-   "level": "Junior / Entry",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4475271838"
   },
   {
    "id": "6671f391ec",
@@ -2627,38 +2595,6 @@
    "link": "https://www.linkedin.com/jobs/view/4481204483"
   },
   {
-   "id": "ea2b39fd79",
-   "title": "Internship – AI Developer (5 positions) (IMS/ADB)",
-   "company": "International Civil Aviation Organization",
-   "city": "Montreal",
-   "province": "QC",
-   "location": "Montreal, Quebec, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-30",
-   "first_seen": "2026-11-18",
-   "pay": "",
-   "experience": "",
-   "level": "Internship",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4491700527"
-  },
-  {
-   "id": "6b052d03ec",
-   "title": "DevOps Engineer, AFT",
-   "company": "Amazon",
-   "city": "Toronto",
-   "province": "ON",
-   "location": "Toronto, Ontario, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-30",
-   "first_seen": "2026-11-09",
-   "pay": "",
-   "experience": "1+ years",
-   "level": "",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4472207912"
-  },
-  {
    "id": "bd04ac40fb",
    "title": "FY27 Intern - Automotive Engineering Internship - Canada (16 months)",
    "company": "Qualcomm",
@@ -2673,22 +2609,6 @@
    "level": "Internship",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4479675638"
-  },
-  {
-   "id": "ba239ddb72",
-   "title": "Software Engineer, AI/ML Infrastructure",
-   "company": "Thumbtack",
-   "city": "Toronto",
-   "province": "ON",
-   "location": "Toronto, Ontario, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-30",
-   "first_seen": "2026-11-09",
-   "pay": "",
-   "experience": "2+ years",
-   "level": "Junior / Entry",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4409017661"
   },
   {
    "id": "c8223b2fa1",
@@ -2737,38 +2657,6 @@
    "level": "Junior / Entry",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4409358117"
-  },
-  {
-   "id": "692fb39578",
-   "title": "Registered Social Worker (MSW, RSW) | Child & Youth Social Skills Development",
-   "company": "Bliss Counselling",
-   "city": "Kitchener",
-   "province": "ON",
-   "location": "Kitchener, ON, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-29",
-   "first_seen": "2026-11-29",
-   "pay": "CAD 85 - 110 hourly",
-   "experience": "",
-   "level": "",
-   "source": "Indeed",
-   "link": "https://ca.indeed.com/viewjob?jk=1547d09b5cd7c047"
-  },
-  {
-   "id": "5b026b05d9",
-   "title": "Software Developer(Android focused)",
-   "company": "SOTI",
-   "city": "Mississauga",
-   "province": "ON",
-   "location": "Mississauga, Ontario, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-29",
-   "first_seen": "2026-11-08",
-   "pay": "",
-   "experience": "2+ years",
-   "level": "Junior / Entry",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4480564081"
   },
   {
    "id": "96b6da161b",
@@ -2833,22 +2721,6 @@
    "level": "Junior / Entry",
    "source": "Indeed",
    "link": "https://app.eightfold.ai/careers/job/446722003218?domain=qualcomm.com"
-  },
-  {
-   "id": "d9b9380b67",
-   "title": "Software Developer",
-   "company": "Fidelity Canada",
-   "city": "Toronto",
-   "province": "ON",
-   "location": "Toronto, Ontario, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-29",
-   "first_seen": "2026-11-02",
-   "pay": "",
-   "experience": "1+ years",
-   "level": "Junior / Entry",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4458028036"
   },
   {
    "id": "94bed3ab0e",
