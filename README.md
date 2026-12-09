@@ -2,9 +2,9 @@
 
 Junior, new grad, entry-level, intern and co-op software, data and IT roles in Canada, with a focus on Kitchener-Waterloo-Cambridge and the Greater Toronto Area. Many come straight from company careers pages, including small local companies that don't post on LinkedIn.
 
-**206 open roles** · updated 2026-12-09 08:13 UTC · 🆕 = first seen in the last 48 hours
+**207 open roles** · updated 2026-12-09 09:13 UTC · 🆕 = first seen in the last 48 hours
 
-- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (15) · [Greater Toronto Area](#greater-toronto-area) (60) · [Remote in Canada](#remote-in-canada) (17) · [Elsewhere in Canada](#elsewhere-in-canada) (114)
+- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (15) · [Greater Toronto Area](#greater-toronto-area) (60) · [Remote in Canada](#remote-in-canada) (17) · [Elsewhere in Canada](#elsewhere-in-canada) (115)
 - Spreadsheet: [`jobs.csv`](jobs.csv) · JSON: [`jobs.json`](jobs.json) · recently closed: [`archive.csv`](archive.csv)
 - Google Sheets: in an empty sheet, type `=IMPORTDATA("https://raw.githubusercontent.com/MeetPatel8575/canada-early-career-tech-jobs/main/jobs.csv")` in cell A1. It refreshes about every hour.
 
@@ -122,6 +122,7 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | Company | Role | Location | Posted | Pay | Source | |
 |---|---|---|---|---|---|---|
 | targetjobs UK | 🆕 Software Engineer Graduate Scheme - Halifax | Halifax, NS | 2026-12-09 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4499067939) |
+| Halifax Regional Centre for Education | 🆕 Technology Support Analyst | Dartmouth, NS | 2026-12-08 | CAD 56,451 - 70,564 yearly | Indeed | [Apply](https://hrce.simplication.com/Applicant/jobposting/jobdetails.aspx?JOB_POSTING_ID=2b01f5a5-7a14-4536-868c-8f83fa1b6900&PAGE=1&locale=en&maf=0&sReferer=ATEINDEEDFEEDSIMP) |
 | Johnson Controls | 🆕 Controls Service Technician | Dartmouth | 2026-12-08 | CAD 30 - 42 hourly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4496870353) |
 | Bibby Ste-Croix | 🆕 Programmeur(euse) CNC et robotique | Saint-Croix | 2026-12-08 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4497447667) |
 | Export Development Canada / Exportation et développement Canada | 🆕 Analyste technique de la résilience -FR 730 | Halifax, NS | 2026-12-08 | CAD 84,698 - 112,931 yearly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4500059600) |

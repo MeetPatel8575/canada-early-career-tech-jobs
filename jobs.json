@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 08:13 UTC",
- "count": 206,
+ "updated": "2026-12-09 09:13 UTC",
+ "count": 207,
  "jobs": [
   {
    "id": "fa92bed937",
@@ -17,6 +17,22 @@
    "level": "Junior / Entry",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4499067939"
+  },
+  {
+   "id": "36e596a4d8",
+   "title": "Technology Support Analyst",
+   "company": "Halifax Regional Centre for Education",
+   "city": "Dartmouth",
+   "province": "NS",
+   "location": "Dartmouth, NS, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-09",
+   "pay": "CAD 56,451 - 70,564 yearly",
+   "experience": "1+ years",
+   "level": "Junior / Entry",
+   "source": "Indeed",
+   "link": "https://hrce.simplication.com/Applicant/jobposting/jobdetails.aspx?JOB_POSTING_ID=2b01f5a5-7a14-4536-868c-8f83fa1b6900&PAGE=1&locale=en&maf=0&sReferer=ATEINDEEDFEEDSIMP"
   },
   {
    "id": "fde01845db",
