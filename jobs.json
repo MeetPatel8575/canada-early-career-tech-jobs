@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 23:08 UTC",
- "count": 221,
+ "updated": "2026-12-09 00:27 UTC",
+ "count": 218,
  "jobs": [
   {
    "id": "fde01845db",
@@ -2403,22 +2403,6 @@
    "link": "https://www.linkedin.com/jobs/view/4486257364"
   },
   {
-   "id": "c61b78973f",
-   "title": "Design Engineer - Canada",
-   "company": "Ashby",
-   "city": "Toronto",
-   "province": "ON",
-   "location": "Toronto, Ontario, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-01",
-   "first_seen": "2026-11-09",
-   "pay": "CAD 121,000 - 248,000 yearly",
-   "experience": "2+ years",
-   "level": "",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4427260024"
-  },
-  {
    "id": "063f9b4709",
    "title": "Analyste informatique",
    "company": "Hydro Québec",
@@ -2641,38 +2625,6 @@
    "level": "Junior / Entry",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4481204483"
-  },
-  {
-   "id": "6fcaaae4d4",
-   "title": "Courseware Developer",
-   "company": "University of Niagara Falls Canada",
-   "city": "Niagara Falls",
-   "province": "ON",
-   "location": "Niagara Falls, ON, Canada",
-   "workplace": "Hybrid",
-   "posted": "2026-11-30",
-   "first_seen": "2026-11-29",
-   "pay": "CAD 78,000 - 85,000 yearly",
-   "experience": "2+ years",
-   "level": "",
-   "source": "Indeed",
-   "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3b66c1f0-8cf2-4998-bb48-8075d65af718&ccId=19000101_000001&jobId=578029&lang=en_CA"
-  },
-  {
-   "id": "318d937a17",
-   "title": "AI Applied Engineer",
-   "company": "Artefact",
-   "city": "Montreal",
-   "province": "QC",
-   "location": "Montreal, Quebec, Canada",
-   "workplace": "On-site",
-   "posted": "2026-11-30",
-   "first_seen": "2026-11-24",
-   "pay": "",
-   "experience": "",
-   "level": "",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4493600642"
   },
   {
    "id": "ea2b39fd79",
@@ -2979,6 +2931,22 @@
    "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147"
   },
   {
+   "id": "29a7e6ef25",
+   "title": "Embedded Software Engineer - New Grad",
+   "company": "Ciena",
+   "city": "Ottawa",
+   "province": "ON",
+   "location": "Ottawa",
+   "workplace": "On-site",
+   "posted": "2026-11-24",
+   "first_seen": "2026-11-11",
+   "pay": "CAD 72,000 - 115,000 yearly",
+   "experience": "",
+   "level": "Junior / Entry",
+   "source": "Company careers page",
+   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R031571"
+  },
+  {
    "id": "606b698c04",
    "title": "Software Engineer I, Fullstack (Disputes Platform)",
    "company": "Affirm",
@@ -3041,22 +3009,6 @@
    "level": "",
    "source": "Greenhouse",
    "link": "https://job-boards.greenhouse.io/stackadapt/jobs/4509035009"
-  },
-  {
-   "id": "29a7e6ef25",
-   "title": "Embedded Software Engineer - New Grad",
-   "company": "Ciena",
-   "city": "Ottawa",
-   "province": "ON",
-   "location": "Ottawa",
-   "workplace": "On-site",
-   "posted": "2026-11-16",
-   "first_seen": "2026-11-11",
-   "pay": "CAD 72,000 - 115,000 yearly",
-   "experience": "",
-   "level": "Junior / Entry",
-   "source": "Company careers page",
-   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R031571"
   },
   {
    "id": "d5c5b26506",
