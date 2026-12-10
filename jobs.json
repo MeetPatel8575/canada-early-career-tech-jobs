@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 21:42 UTC",
- "count": 149,
+ "updated": "2026-12-10 10:37 UTC",
+ "count": 150,
  "jobs": [
   {
    "id": "fa92bed937",
@@ -9,7 +9,7 @@
    "city": "Halifax",
    "province": "NS",
    "location": "Halifax, Nova Scotia, Canada",
-   "workplace": "Hybrid",
+   "workplace": "On-site",
    "posted": "2026-12-09",
    "first_seen": "2026-12-09",
    "pay": "",
@@ -65,6 +65,22 @@
    "level": "Junior / Entry",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4490866976"
+  },
+  {
+   "id": "44bfcc3423",
+   "title": "Production Support Analyst /Site Reliability Engineer (SRE)",
+   "company": "mthree Recruiting Portal",
+   "city": "Halifax",
+   "province": "NS",
+   "location": "Halifax, Nova Scotia, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-09",
+   "first_seen": "2026-11-17",
+   "pay": "",
+   "experience": "",
+   "level": "",
+   "source": "Company careers page",
+   "link": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4696016006"
   },
   {
    "id": "36e596a4d8",
@@ -2243,6 +2259,22 @@
    "link": "https://stripe.com/jobs/search?gh_jid=8212517"
   },
   {
+   "id": "754fd79ab4",
+   "title": "Développeur génie logiciel / Junior Software Developer – Canada (Montreal)",
+   "company": "mthree Recruiting Portal",
+   "city": "Montreal",
+   "province": "QC",
+   "location": "Montréal, Quebec, Canada",
+   "workplace": "On-site",
+   "posted": "2026-09-14",
+   "first_seen": "2026-11-17",
+   "pay": "",
+   "experience": "",
+   "level": "Junior / Entry",
+   "source": "Company careers page",
+   "link": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4713052006"
+  },
+  {
    "id": "d6bb4e5d2c",
    "title": "Junior Java Developer",
    "company": "mthree Recruiting Portal",
@@ -2337,22 +2369,6 @@
    "level": "",
    "source": "Lever",
    "link": "https://jobs.lever.co/magnetforensics/39181882-5eae-41c6-b494-c3d6791c978b/apply"
-  },
-  {
-   "id": "754fd79ab4",
-   "title": "Développeur génie logiciel / Junior Software Developer – Canada (Montreal)",
-   "company": "mthree Recruiting Portal",
-   "city": "Montreal",
-   "province": "QC",
-   "location": "Montréal, Quebec, Canada",
-   "workplace": "On-site",
-   "posted": "2025-12-31",
-   "first_seen": "2026-11-17",
-   "pay": "",
-   "experience": "",
-   "level": "Junior / Entry",
-   "source": "Company careers page",
-   "link": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4628952006"
   },
   {
    "id": "8b774c15df",
