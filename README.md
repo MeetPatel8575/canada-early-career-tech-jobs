@@ -2,9 +2,9 @@
 
 Junior, new grad, entry-level, intern and co-op software, data and IT roles in Canada, with a focus on Kitchener-Waterloo-Cambridge and the Greater Toronto Area. Many come straight from company careers pages, including small local companies that don't post on LinkedIn.
 
-**150 open roles** · updated 2026-12-10 10:37 UTC · 🆕 = first seen in the last 48 hours
+**151 open roles** · updated 2026-12-11 11:02 UTC · 🆕 = first seen in the last 48 hours
 
-- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (9) · [Greater Toronto Area](#greater-toronto-area) (39) · [Remote in Canada](#remote-in-canada) (15) · [Elsewhere in Canada](#elsewhere-in-canada) (87)
+- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (9) · [Greater Toronto Area](#greater-toronto-area) (39) · [Remote in Canada](#remote-in-canada) (15) · [Elsewhere in Canada](#elsewhere-in-canada) (88)
 - Spreadsheet: [`jobs.csv`](jobs.csv) · JSON: [`jobs.json`](jobs.json) · recently closed: [`archive.csv`](archive.csv)
 - Google Sheets: in an empty sheet, type `=IMPORTDATA("https://raw.githubusercontent.com/MeetPatel8575/canada-early-career-tech-jobs/main/jobs.csv")` in cell A1. It refreshes about every hour.
 
@@ -53,10 +53,10 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | 1Password | Customer Support Technical Representative | Toronto, ON (Hybrid) | 2026-11-27 |  | Ashby | [Apply](https://jobs.ashbyhq.com/1password/6834777e-7707-4376-960f-c47db08eea8b/application) |
 | Robinhood | Web Engineer, International | Toronto, ON | 2026-11-09 |  | Greenhouse | [Apply](https://boards.greenhouse.io/robinhood/jobs/8177444?t=gh_src%3D&gh_jid=8177444) |
 | Robinhood | Software Engineer, International Expansion | Toronto, ON | 2026-11-03 |  | Greenhouse | [Apply](https://boards.greenhouse.io/robinhood/jobs/8207701?t=gh_src%3D&gh_jid=8207701) |
-| Konrad | 🆕 Data Analyst | Toronto, ON | 2026-10-30 |  | Company careers page | [Apply](https://www.konrad.com/careers/job/data-analyst_8109497003) |
+| Konrad | Data Analyst | Toronto, ON | 2026-10-30 |  | Company careers page | [Apply](https://www.konrad.com/careers/job/data-analyst_8109497003) |
 | Stripe | Master's Machine Learning Engineer, Intern | Toronto, ON | 2026-10-30 |  | Greenhouse | [Apply](https://stripe.com/jobs/search?gh_jid=8333122) |
 | Stripe | PhD Machine Learning Engineer, Intern | Toronto, ON | 2026-10-30 |  | Greenhouse | [Apply](https://stripe.com/jobs/search?gh_jid=8328664) |
-| Konrad | 🆕 Associate Data Analyst | Toronto, ON | 2026-10-23 |  | Company careers page | [Apply](https://www.konrad.com/careers/job/associate-data-analyst_8043218003) |
+| Konrad | Associate Data Analyst | Toronto, ON | 2026-10-23 |  | Company careers page | [Apply](https://www.konrad.com/careers/job/associate-data-analyst_8043218003) |
 | Robinhood | Software Engineer, Web3 Backend | Toronto, ON | 2026-10-07 |  | Greenhouse | [Apply](https://boards.greenhouse.io/robinhood/jobs/8258307?t=gh_src%3D&gh_jid=8258307) |
 | Tenstorrent | Low-Level Software Engineer, LLK | Toronto, ON | 2026-10-07 |  | Greenhouse | [Apply](https://job-boards.greenhouse.io/tenstorrent/jobs/5260226007) |
 | Stripe | Software Engineer, Metronome Infrastructure | Toronto, ON (Remote) | 2026-09-30 |  | Greenhouse | [Apply](https://stripe.com/jobs/search?gh_jid=8231439) |
@@ -92,20 +92,21 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 
 | Company | Role | Location | Posted | Pay | Source | |
 |---|---|---|---|---|---|---|
-| targetjobs UK | 🆕 Software Engineer Graduate Scheme - Halifax | Halifax, NS | 2026-12-09 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4499067939) |
+| Deloitte | 🆕 TetT - Ingénierie IA et données - Solutions liées aux opérations, secteurs et domaines - Stagiaires | Halifax, NS | 2026-12-10 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4498718767) |
+| targetjobs UK | 🆕 Software Engineer Graduate Scheme - Halifax | Halifax, NS (Hybrid) | 2026-12-09 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4499067939) |
 | envy+grace | 🆕 Entry Level IT Support Technician | Halifax, NS | 2026-12-09 |  | Indeed | [Apply](https://ca.indeed.com/viewjob?jk=592c826d16c45ed4) |
 | Pseudio | 🆕 Entry Level IT Support Technician | Halifax, NS | 2026-12-09 | CAD 40,735 - 63,000 yearly | Glassdoor | [Apply](https://www.glassdoor.ca/job-listing/j?jl=1010349480011) |
 | mthree Recruiting Portal | Production Support Analyst /Site Reliability Engineer (SRE) | Halifax, NS | 2026-12-09 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4696016006) |
 | Halifax Regional Centre for Education | 🆕 Technology Support Analyst | Dartmouth, NS | 2026-12-08 | CAD 56,451 - 70,564 yearly | Indeed | [Apply](https://hrce.simplication.com/Applicant/jobposting/jobdetails.aspx?JOB_POSTING_ID=2b01f5a5-7a14-4536-868c-8f83fa1b6900&PAGE=1&locale=en&maf=0&sReferer=ATEINDEEDFEEDSIMP) |
 | Dalhousie University | 🆕 Clinic Receptionist | Halifax, NS | 2026-12-08 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4499462697) |
 | TEKsystems | 🆕 Customer Service Professional - Group Benefits | Halifax, NS | 2026-12-08 | CAD 21 - 22 hourly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4499481208) |
-| Johnson Controls | 🆕 Controls Service Technician | Dartmouth | 2026-12-08 | CAD 30 - 42 hourly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4496870353) |
-| Bibby Ste-Croix | 🆕 Programmeur(euse) CNC et robotique | Saint-Croix | 2026-12-08 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4497447667) |
-| Export Development Canada / Exportation et développement Canada | 🆕 Analyste technique de la résilience -FR 730 | Halifax, NS | 2026-12-08 | CAD 84,698 - 112,931 yearly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4500059600) |
-| Bruce Sutherland Associates Limited | 🆕 Service/Sales Technician | Atlantic, NS | 2026-12-08 | CAD 75,000 - 85,000 yearly | Indeed | [Apply](https://ca.indeed.com/viewjob?jk=9dabd56e2f170f83) |
+| Johnson Controls | Controls Service Technician | Dartmouth | 2026-12-08 | CAD 30 - 42 hourly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4496870353) |
+| Bibby Ste-Croix | Programmeur(euse) CNC et robotique | Saint-Croix | 2026-12-08 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4497447667) |
+| Export Development Canada / Exportation et développement Canada | Analyste technique de la résilience -FR 730 | Halifax, NS | 2026-12-08 | CAD 84,698 - 112,931 yearly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4500059600) |
+| Bruce Sutherland Associates Limited | Service/Sales Technician | Atlantic, NS | 2026-12-08 | CAD 75,000 - 85,000 yearly | Indeed | [Apply](https://ca.indeed.com/viewjob?jk=9dabd56e2f170f83) |
 | Acadia University | 🆕 Financial Analyst | Wolfville, NS | 2026-12-07 | CAD 59,630 - 70,154 yearly | Indeed | [Apply](https://jobs.careerbeacon.com/details/financial-analyst/2246928) |
 | Metrolinx | 🆕 Superintendent, Bus Scheduling (Temp Assignment up to 18-Months) | Canada | 2026-12-07 | CAD 93,798 yearly | Glassdoor | [Apply](https://www.glassdoor.ca/job-listing/j?jl=1010347290292) |
-| Routerstack Services Corp | 🆕 Westport CASUAL On Call network and IT Technician | Carters Beach, NS | 2026-12-07 | CAD 50 - 90 hourly | Indeed | [Apply](https://routerstack.zohorecruit.com/jobs/Careers/744151000002625183/Westport-CASUAL-On-Call-network-and-IT-Technician) |
+| Routerstack Services Corp | Westport CASUAL On Call network and IT Technician | Carters Beach, NS | 2026-12-07 | CAD 50 - 90 hourly | Indeed | [Apply](https://routerstack.zohorecruit.com/jobs/Careers/744151000002625183/Westport-CASUAL-On-Call-network-and-IT-Technician) |
 | Vanier College | Hourly Paid Teacher in Software Development ACS/AEC | Montreal, QC | 2026-12-07 |  | Indeed | [Apply](https://careers.vaniercollege.qc.ca/en/annonce/4675491-hourly-paid-teacher-in-software-development-acsaec-h4l-3x9-montreal) |
 | Vanier College | Hourly Paid Teacher in Digital Commerce Developer ACS/AEC | Montreal, QC | 2026-12-07 |  | Indeed | [Apply](https://careers.vaniercollege.qc.ca/en/annonce/4675507-hourly-paid-teacher-in-digital-commerce-developer-acsaec-h4l-3x9-montreal) |
 | Hydro Québec | Développeur(euse) I - BackEnd Java | Montreal, QC | 2026-12-07 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4498081477) |
@@ -177,7 +178,7 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | Ciena | Routing/IP Software Engineer - New Grad | Ottawa, ON | 2026-10-28 |  | Workday | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Routing-IP-Software-Engineer----New-Grad_R032006) |
 | Asana | Software Engineer, AI | Vancouver, BC | 2026-10-23 |  | Greenhouse | [Apply](https://www.asana.com/jobs/apply/7962306?gh_jid=7962306) |
 | Ciena | SVT/PV Engineer 1 - New Grad | Ottawa, ON | 2026-09-21 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4461686222) |
-| mthree Recruiting Portal | Développeur génie logiciel / Junior Software Developer – Canada (Montreal) | Montreal, QC | 2026-09-14 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4713052006) |
 | mthree Recruiting Portal | Junior Java Developer | Halifax, NS | 2026-09-03 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4710618006) |
+| mthree Recruiting Portal | Développeur génie logiciel / Junior Software Developer – Canada (Montreal) | Montreal, QC | 2024-07-30 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374767006) |
 
 1071 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).
