@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13 04:13 UTC",
- "count": 159,
+ "updated": "2026-12-13 09:53 UTC",
+ "count": 162,
  "jobs": [
   {
    "id": "14290f4bf6",
@@ -35,6 +35,38 @@
    "link": "https://www.linkedin.com/jobs/view/4483060960"
   },
   {
+   "id": "5ae271bca0",
+   "title": "Full Stack Developer",
+   "company": "RBC",
+   "city": "Halifax",
+   "province": "NS",
+   "location": "Halifax, NS, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-12",
+   "first_seen": "2026-12-13",
+   "pay": "",
+   "experience": "1+ years",
+   "level": "Junior / Entry",
+   "source": "Indeed",
+   "link": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194162&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194162%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D239b327d-f5c3-11f1-a9ea-7733268598c7%26rx_job%3DR-0000194162%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T080404Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+  },
+  {
+   "id": "3e4fa2344d",
+   "title": "Full Stack Developer",
+   "company": "Royal Bank of Canada",
+   "city": "Halifax",
+   "province": "NS",
+   "location": "Halifax, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-12",
+   "first_seen": "2026-12-13",
+   "pay": "CAD 75,500 - 100,500 yearly",
+   "experience": "1+ years",
+   "level": "Junior / Entry",
+   "source": "Glassdoor",
+   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010352547681"
+  },
+  {
    "id": "667d91b53a",
    "title": "Field Service Technician - Material Handling",
    "company": "Wajax",
@@ -65,6 +97,22 @@
    "level": "",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4501561214"
+  },
+  {
+   "id": "6cadf6dde5",
+   "title": "Community Programmer Administrative Coordinator - PT Term (12 Months) - Victoria County",
+   "company": "Northwoodcare Inc.",
+   "city": "Baddeck",
+   "province": "",
+   "location": "Baddeck, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-13",
+   "pay": "CAD 22 - 27 hourly",
+   "experience": "",
+   "level": "",
+   "source": "Glassdoor",
+   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010350654083"
   },
   {
    "id": "317c7c7da9",
