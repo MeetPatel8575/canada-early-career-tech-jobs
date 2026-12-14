@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-14 02:54 UTC",
- "count": 135,
+ "updated": "2026-12-14 05:53 UTC",
+ "count": 129,
  "jobs": [
+  {
+   "id": "a575903231",
+   "title": "OperateNext - Services de gestion des Services de gestion des applications- Nouveaux diplômés 2027",
+   "company": "Deloitte",
+   "city": "Halifax",
+   "province": "NS",
+   "location": "Halifax, Nova Scotia, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "pay": "",
+   "experience": "",
+   "level": "",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4500913414"
+  },
   {
    "id": "3e4fa2344d",
    "title": "Full Stack Developer",
@@ -995,22 +1011,6 @@
    "link": "https://ca.indeed.com/viewjob?jk=bf42b0c02bafcb07"
   },
   {
-   "id": "104c3df0e5",
-   "title": "Automation Engineer",
-   "company": "Manpower",
-   "city": "Saint Thomas",
-   "province": "",
-   "location": "Saint Thomas, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-05",
-   "first_seen": "2026-12-06",
-   "pay": "CAD 55 hourly",
-   "experience": "",
-   "level": "",
-   "source": "Glassdoor",
-   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010345354802"
-  },
-  {
    "id": "d49be7ecc2",
    "title": "Associate Software Developer",
    "company": "Willowglen Systems",
@@ -1041,22 +1041,6 @@
    "level": "",
    "source": "Indeed",
    "link": "https://ca.indeed.com/viewjob?jk=2f064d46b3be354d"
-  },
-  {
-   "id": "b2668798b6",
-   "title": "QA Automation Engineer",
-   "company": "ReplayQA",
-   "city": "Remote (Canada)",
-   "province": "",
-   "location": "Remote, Canada",
-   "workplace": "Remote",
-   "posted": "2026-12-05",
-   "first_seen": "2026-12-06",
-   "pay": "CAD 62,800 - 128,000 yearly",
-   "experience": "",
-   "level": "Junior / Entry",
-   "source": "Indeed",
-   "link": "https://ca.indeed.com/viewjob?jk=c2db1dc732726b22"
   },
   {
    "id": "fa64809a14",
@@ -1203,22 +1187,6 @@
    "link": "https://jobs.ashbyhq.com/ramp/f564dcf9-9390-4a3f-896f-8047a5086040/application"
   },
   {
-   "id": "8847cdd07e",
-   "title": "Programmeur·euse PLC",
-   "company": "Annexair",
-   "city": "Quebec City",
-   "province": "QC",
-   "location": "Saint-Germain-de-Grantham, Quebec, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-07",
-   "pay": "",
-   "experience": "",
-   "level": "",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4496153193"
-  },
-  {
    "id": "3ddb8c5c3e",
    "title": "Electronic Circuit Automation and DevOps Developer/Engineer",
    "company": "MDA",
@@ -1267,22 +1235,6 @@
    "link": "https://expedia.wd108.myworkdayjobs.com/search/job/Canada---Quebec---Montreal/IT-Technical-Support-Tech_R-111217-1"
   },
   {
-   "id": "2143aceed4",
-   "title": "Software Developer - AI Co-op 8 Month",
-   "company": "Hammond Power Solutions",
-   "city": "Guelph",
-   "province": "ON",
-   "location": "Guelph, ON, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-06",
-   "pay": "CAD 22 hourly",
-   "experience": "",
-   "level": "Internship",
-   "source": "Indeed",
-   "link": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=2c69a2b5-1c1a-42cf-8ade-e9c1e0822ab6&postingId=75b2961a-843c-4ec6-8c9c-2c5d5bce309a"
-  },
-  {
    "id": "117966a586",
    "title": "Python Developer",
    "company": "G-FORCE IT SERVICES INC",
@@ -1313,54 +1265,6 @@
    "level": "Junior / Entry",
    "source": "Indeed",
    "link": "https://careers.atb.com/careers/job/1125899907745435"
-  },
-  {
-   "id": "b06c235125",
-   "title": "Software Test Engineer, Co-op",
-   "company": "Stryker",
-   "city": "Burnaby",
-   "province": "BC",
-   "location": "Burnaby, BC, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-06",
-   "pay": "CAD 44,500 - 64,350 yearly",
-   "experience": "0+ years",
-   "level": "Internship",
-   "source": "Indeed",
-   "link": "https://careers.stryker.com/software-test-engineer-co-op/job/C3008681BFBAE9E67673E561E34B65F9"
-  },
-  {
-   "id": "410e76e0cb",
-   "title": "Software Engineer in Test II",
-   "company": "Motorola Solutions",
-   "city": "Vancouver",
-   "province": "BC",
-   "location": "Vancouver, BC, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-06",
-   "pay": "CAD 95,000 - 120,000 yearly",
-   "experience": "2+ years",
-   "level": "Junior / Entry",
-   "source": "Indeed",
-   "link": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Vancouver-Canada/Software-Engineer-in-Test-II_R71422"
-  },
-  {
-   "id": "15a524a918",
-   "title": "Technical Patent Advisor - Software, computer, electrical engineering, IT or programming",
-   "company": "IPH Limited",
-   "city": "Montreal",
-   "province": "QC",
-   "location": "Montréal, QC, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-06",
-   "pay": "",
-   "experience": "",
-   "level": "",
-   "source": "Indeed",
-   "link": "https://careers.iphlimited.com/ROBIC/job/Technical-Patent-Advisor-Software%2C-computer%2C-electrical-engineering%2C-IT-or-programming/781-en_GB"
   },
   {
    "id": "d2501b1c10",
