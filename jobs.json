@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14 06:54 UTC",
- "count": 123,
+ "updated": "2026-12-14 07:55 UTC",
+ "count": 122,
  "jobs": [
   {
    "id": "a575903231",
@@ -17,6 +17,22 @@
    "level": "",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4500913414"
+  },
+  {
+   "id": "416f058f0b",
+   "title": "Remote Bilingual Customer Care Associate",
+   "company": "NTT DATA North America",
+   "city": "Halifax",
+   "province": "NS",
+   "location": "Halifax, Nova Scotia, Canada",
+   "workplace": "Remote",
+   "posted": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "pay": "",
+   "experience": "",
+   "level": "Junior / Entry",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4460546996"
   },
   {
    "id": "3e4fa2344d",
@@ -835,22 +851,6 @@
    "link": "https://www.linkedin.com/jobs/view/4483143751"
   },
   {
-   "id": "ef4b3392ba",
-   "title": "Sailpoint Developer",
-   "company": "Bank of Canada",
-   "city": "Ottawa",
-   "province": "ON",
-   "location": "Ottawa, Canada",
-   "workplace": "Remote",
-   "posted": "2026-12-05",
-   "first_seen": "2026-12-07",
-   "pay": "CAD 96,077 - 113,032 yearly",
-   "experience": "",
-   "level": "",
-   "source": "Glassdoor",
-   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010345526023"
-  },
-  {
    "id": "3ec8104725",
    "title": "Mechanical Designer/Engineer",
    "company": "Trojan Technologies",
@@ -1249,22 +1249,6 @@
    "level": "Junior / Entry",
    "source": "Greenhouse",
    "link": "https://job-boards.greenhouse.io/affirm/jobs/8222698003"
-  },
-  {
-   "id": "4c7e06ab4a",
-   "title": "BI & ML Developer",
-   "company": "Graitec",
-   "city": "Montreal",
-   "province": "QC",
-   "location": "Montréal, QC, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-06",
-   "pay": "CAD 70,000 - 90,000 yearly",
-   "experience": "",
-   "level": "",
-   "source": "Indeed",
-   "link": "https://careers.graitec.com/jobs/2251/job"
   },
   {
    "id": "f8c774b1dd",

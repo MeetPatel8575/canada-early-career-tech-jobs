@@ -2,9 +2,9 @@
 
 Junior, new grad, entry-level, intern and co-op software, data and IT roles in Canada, with a focus on Kitchener-Waterloo-Cambridge and the Greater Toronto Area. Many come straight from company careers pages, including small local companies that don't post on LinkedIn.
 
-**123 open roles** · updated 2026-12-14 06:54 UTC · 🆕 = first seen in the last 48 hours
+**122 open roles** · updated 2026-12-14 07:55 UTC · 🆕 = first seen in the last 48 hours
 
-- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (6) · [Greater Toronto Area](#greater-toronto-area) (30) · [Remote in Canada](#remote-in-canada) (15) · [Elsewhere in Canada](#elsewhere-in-canada) (72)
+- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (6) · [Greater Toronto Area](#greater-toronto-area) (30) · [Remote in Canada](#remote-in-canada) (15) · [Elsewhere in Canada](#elsewhere-in-canada) (71)
 - Spreadsheet: [`jobs.csv`](jobs.csv) · JSON: [`jobs.json`](jobs.json) · recently closed: [`archive.csv`](archive.csv)
 - Google Sheets: in an empty sheet, type `=IMPORTDATA("https://raw.githubusercontent.com/MeetPatel8575/canada-early-career-tech-jobs/main/jobs.csv")` in cell A1. It refreshes about every hour.
 
@@ -60,10 +60,10 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 
 | Company | Role | Location | Posted | Pay | Source | |
 |---|---|---|---|---|---|---|
+| NTT DATA North America | 🆕 Remote Bilingual Customer Care Associate | Halifax, NS (Remote) | 2026-12-13 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4460546996) |
 | CIBC | 🆕 Contact Center Representative (Credit Cards CARE, Remote) - (12 Months contract) | Halifax, NS (Remote) | 2026-12-11 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4501561214) |
 | BMO | Bilingual (English/French), Consultation Helpline, Remote - Specialist, Spécialiste bilingue (anglais/français), Ligne d’assistance et de consultation - Télétravail | Nova Scotia (Remote) | 2026-12-10 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4499054749) |
 | Affirm | Software Engineer I, Backend (Edge Traffic) | Remote (Canada) (Remote) | 2026-12-07 |  | Greenhouse | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |
-| Bank of Canada | Sailpoint Developer | Ottawa, ON (Remote) | 2026-12-05 | CAD 96,077 - 113,032 yearly | Glassdoor | [Apply](https://www.glassdoor.ca/job-listing/j?jl=1010345526023) |
 | Jewel Welding Fabrication and Coatings Ltd. | Drafter/Detailer - Industrial Piping | Maple Ridge (Remote) | 2026-12-05 | CAD 62,400 - 93,600 yearly | Glassdoor | [Apply](https://www.glassdoor.ca/job-listing/j?jl=1010345542702) |
 | Affirm | Software Engineer I, Backend | Remote (Canada) (Remote) | 2026-12-04 |  | Greenhouse | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
 | CSC Generation | Junior Software Engineer | Remote (Canada) | 2026-12-04 |  | Indeed | [Apply](https://jobs.lever.co/cscgeneration-2/61ba3ce6-b92b-45b4-932d-0c66e5e19185) |
@@ -139,7 +139,6 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | Societe Generale | Fixed Income Electronic Trading - Programmer Analyst | Montreal, QC | 2026-12-04 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4474334524) |
 | Expedia Group | IT Technical Support Tech | Montreal, QC | 2026-12-04 |  | Workday | [Apply](https://expedia.wd108.myworkdayjobs.com/search/job/Canada---Quebec---Montreal/IT-Technical-Support-Tech_R-111217-1) |
 | G-FORCE IT SERVICES INC | Python Developer | Ontario, ON | 2026-12-04 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4496117897) |
-| Graitec | BI & ML Developer | Montreal, QC | 2026-12-04 | CAD 70,000 - 90,000 yearly | Indeed | [Apply](https://careers.graitec.com/jobs/2251/job) |
 | Lime | Software Engineer, IoT | Canada | 2026-12-04 | CAD 121,000 - 147,000 yearly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4481376752) |
 | ATEN Canada Technologies Inc. | Software Design Engineer | Richmond, BC | 2026-12-04 | CAD 50,000 - 70,000 yearly | Indeed | [Apply](https://ca.indeed.com/viewjob?jk=8140ff33f2d79e70) |
 | Aptiv | Associate Cloud Engineer | Ottawa, ON | 2026-12-04 | CAD 65,000 - 80,000 yearly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4482833918) |
@@ -153,4 +152,4 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | mthree Recruiting Portal | Junior Java Developer | Halifax, NS | 2026-09-03 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4710618006) |
 | mthree Recruiting Portal | Développeur génie logiciel / Junior Software Developer – Canada (Montreal) | Montreal, QC | 2024-07-30 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374767006) |
 
-1111 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).
+1113 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).
