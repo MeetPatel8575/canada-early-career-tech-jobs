@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14 07:55 UTC",
- "count": 122,
+ "updated": "2026-12-14 08:55 UTC",
+ "count": 120,
  "jobs": [
   {
    "id": "a575903231",
@@ -1249,38 +1249,6 @@
    "level": "Junior / Entry",
    "source": "Greenhouse",
    "link": "https://job-boards.greenhouse.io/affirm/jobs/8222698003"
-  },
-  {
-   "id": "f8c774b1dd",
-   "title": "Software Engineer, IoT",
-   "company": "Lime",
-   "city": "Canada",
-   "province": "",
-   "location": "Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-04",
-   "first_seen": "2026-11-16",
-   "pay": "CAD 121,000 - 147,000 yearly",
-   "experience": "1+ years",
-   "level": "Junior / Entry",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4481376752"
-  },
-  {
-   "id": "6592e8dbec",
-   "title": "Python Developer",
-   "company": "VySystems",
-   "city": "Mississauga",
-   "province": "ON",
-   "location": "Mississauga, Ontario, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-04",
-   "first_seen": "2026-11-15",
-   "pay": "",
-   "experience": "",
-   "level": "",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4490786087"
   },
   {
    "id": "c78717441d",
