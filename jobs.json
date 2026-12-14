@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 00:32 UTC",
+ "updated": "2026-12-14 02:54 UTC",
  "count": 135,
  "jobs": [
   {
@@ -209,6 +209,22 @@
    "level": "Junior / Entry",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4499054749"
+  },
+  {
+   "id": "e8e54f07a8",
+   "title": "Photonic Card Software Developer - New Grad",
+   "company": "Ciena",
+   "city": "Ottawa",
+   "province": "ON",
+   "location": "Ottawa",
+   "workplace": "On-site",
+   "posted": "2026-12-10",
+   "first_seen": "2026-11-02",
+   "pay": "",
+   "experience": "0+ years",
+   "level": "Junior / Entry",
+   "source": "Company careers page",
+   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379"
   },
   {
    "id": "fa92bed937",
@@ -1841,22 +1857,6 @@
    "level": "Internship",
    "source": "Greenhouse",
    "link": "https://stripe.com/jobs/search?gh_jid=8328664"
-  },
-  {
-   "id": "e8e54f07a8",
-   "title": "Photonic Card Software Developer - New Grad",
-   "company": "Ciena",
-   "city": "Ottawa",
-   "province": "ON",
-   "location": "Ottawa",
-   "workplace": "On-site",
-   "posted": "2026-10-30",
-   "first_seen": "2026-11-02",
-   "pay": "",
-   "experience": "0+ years",
-   "level": "Junior / Entry",
-   "source": "Company careers page",
-   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379"
   },
   {
    "id": "24a9a7e025",

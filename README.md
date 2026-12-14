@@ -2,7 +2,7 @@
 
 Junior, new grad, entry-level, intern and co-op software, data and IT roles in Canada, with a focus on Kitchener-Waterloo-Cambridge and the Greater Toronto Area. Many come straight from company careers pages, including small local companies that don't post on LinkedIn.
 
-**135 open roles** · updated 2026-12-14 00:32 UTC · 🆕 = first seen in the last 48 hours
+**135 open roles** · updated 2026-12-14 02:54 UTC · 🆕 = first seen in the last 48 hours
 
 - [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (7) · [Greater Toronto Area](#greater-toronto-area) (30) · [Remote in Canada](#remote-in-canada) (16) · [Elsewhere in Canada](#elsewhere-in-canada) (82)
 - Spreadsheet: [`jobs.csv`](jobs.csv) · JSON: [`jobs.json`](jobs.json) · recently closed: [`archive.csv`](archive.csv)
@@ -93,6 +93,7 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | Deloitte | 🆕 Conseiller(ère) technique nCino | Halifax, NS | 2026-12-10 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4499768332) |
 | Pro-Oceanus Systems Inc. | 🆕 Product Assembly and Support | Bridgewater, NS | 2026-12-10 | CAD 20 - 22 hourly | Indeed | [Apply](https://ca.indeed.com/viewjob?jk=89a26b9de9200b13) |
 | Deloitte | TetT - Ingénierie IA et données - Solutions liées aux opérations, secteurs et domaines - Stagiaires | Halifax, NS | 2026-12-10 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4498718767) |
+| Ciena | Photonic Card Software Developer - New Grad | Ottawa, ON | 2026-12-10 |  | Company careers page | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379) |
 | targetjobs UK | Software Engineer Graduate Scheme - Halifax | Halifax, NS (Hybrid) | 2026-12-09 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4499067939) |
 | envy+grace | Entry Level IT Support Technician | Halifax, NS | 2026-12-09 |  | Indeed | [Apply](https://ca.indeed.com/viewjob?jk=592c826d16c45ed4) |
 | Pseudio | Entry Level IT Support Technician | Halifax, NS | 2026-12-09 | CAD 40,735 - 63,000 yearly | Glassdoor | [Apply](https://www.glassdoor.ca/job-listing/j?jl=1010349480011) |
@@ -158,7 +159,6 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | Ciena | Embedded Software Developer - New Grad | Ottawa, ON | 2026-11-24 | CAD 76,200 - 121,800 yearly | Company careers page | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147) |
 | Stackadapt | Software Engineer, Identity | Canada | 2026-11-16 |  | Greenhouse | [Apply](https://job-boards.greenhouse.io/stackadapt/jobs/4509035009) |
 | Ciena | Embedded Software Engineer - New Grad | Ottawa, ON | 2026-11-16 | CAD 72,000 - 115,000 yearly | Company careers page | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R031571) |
-| Ciena | Photonic Card Software Developer - New Grad | Ottawa, ON | 2026-10-30 |  | Company careers page | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379) |
 | Ciena | Routing/IP Software Engineer - New Grad | Ottawa, ON | 2026-10-28 |  | Workday | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Routing-IP-Software-Engineer----New-Grad_R032006) |
 | Asana | Software Engineer, AI | Vancouver, BC | 2026-10-23 |  | Greenhouse | [Apply](https://www.asana.com/jobs/apply/7962306?gh_jid=7962306) |
 | Ciena | SVT/PV Engineer 1 - New Grad | Ottawa, ON | 2026-09-21 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4461686222) |
