@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-13 10:55 UTC",
- "count": 144,
+ "updated": "2026-12-14 00:32 UTC",
+ "count": 135,
  "jobs": [
+  {
+   "id": "3e4fa2344d",
+   "title": "Full Stack Developer",
+   "company": "Royal Bank of Canada",
+   "city": "Halifax",
+   "province": "NS",
+   "location": "Halifax, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-13",
+   "first_seen": "2026-12-13",
+   "pay": "CAD 75,500 - 109,750 yearly",
+   "experience": "1+ years",
+   "level": "Junior / Entry",
+   "source": "Glassdoor",
+   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010352547681"
+  },
   {
    "id": "14290f4bf6",
    "title": "Inventory Analyst",
@@ -35,38 +51,6 @@
    "link": "https://www.linkedin.com/jobs/view/4483060960"
   },
   {
-   "id": "5ae271bca0",
-   "title": "Full Stack Developer",
-   "company": "RBC",
-   "city": "Halifax",
-   "province": "NS",
-   "location": "Halifax, NS, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-12",
-   "first_seen": "2026-12-13",
-   "pay": "",
-   "experience": "1+ years",
-   "level": "Junior / Entry",
-   "source": "Indeed",
-   "link": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194162&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194162%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D239b327d-f5c3-11f1-a9ea-7733268598c7%26rx_job%3DR-0000194162%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T080404Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
-  },
-  {
-   "id": "3e4fa2344d",
-   "title": "Full Stack Developer",
-   "company": "Royal Bank of Canada",
-   "city": "Halifax",
-   "province": "NS",
-   "location": "Halifax, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-12",
-   "first_seen": "2026-12-13",
-   "pay": "CAD 75,500 - 100,500 yearly",
-   "experience": "1+ years",
-   "level": "Junior / Entry",
-   "source": "Glassdoor",
-   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010352547681"
-  },
-  {
    "id": "667d91b53a",
    "title": "Field Service Technician - Material Handling",
    "company": "Wajax",
@@ -97,6 +81,22 @@
    "level": "",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4501561214"
+  },
+  {
+   "id": "5ae271bca0",
+   "title": "Full Stack Developer",
+   "company": "RBC",
+   "city": "Halifax",
+   "province": "NS",
+   "location": "Halifax, NS, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-13",
+   "pay": "",
+   "experience": "1+ years",
+   "level": "Junior / Entry",
+   "source": "Indeed",
+   "link": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194162&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194162%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D239b327d-f5c3-11f1-a9ea-7733268598c7%26rx_job%3DR-0000194162%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T080404Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
   },
   {
    "id": "6cadf6dde5",
@@ -1011,22 +1011,6 @@
    "link": "https://willowglensystems.applytojob.com/apply/JuOWlJZayo/Associate-Software-Developer"
   },
   {
-   "id": "f19cfcf45d",
-   "title": "UBC Winter Camps Coding Instructor",
-   "company": "Code Ninjas Richmond",
-   "city": "Vancouver",
-   "province": "BC",
-   "location": "Vancouver, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-05",
-   "first_seen": "2026-12-06",
-   "pay": "CAD 20 - 23 hourly",
-   "experience": "",
-   "level": "",
-   "source": "Glassdoor",
-   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010345664333"
-  },
-  {
    "id": "8d15b7bd37",
    "title": "QA Engineer",
    "company": "TimelyGrader AI Inc.",
@@ -1057,22 +1041,6 @@
    "level": "Junior / Entry",
    "source": "Indeed",
    "link": "https://ca.indeed.com/viewjob?jk=c2db1dc732726b22"
-  },
-  {
-   "id": "e96cb73c01",
-   "title": "Junior Business Intelligence and Analytics Developer - Hybrid - Calgary",
-   "company": "Randstad",
-   "city": "Calgary",
-   "province": "AB",
-   "location": "Calgary, Canada",
-   "workplace": "Hybrid",
-   "posted": "2026-12-05",
-   "first_seen": "2026-12-06",
-   "pay": "",
-   "experience": "1+ years",
-   "level": "Junior / Entry",
-   "source": "Glassdoor",
-   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010345817155"
   },
   {
    "id": "fa64809a14",
@@ -1299,22 +1267,6 @@
    "link": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=2c69a2b5-1c1a-42cf-8ade-e9c1e0822ab6&postingId=75b2961a-843c-4ec6-8c9c-2c5d5bce309a"
   },
   {
-   "id": "810793f6b0",
-   "title": "Software Developer - SharePoint & Automation Co-op 8 Month",
-   "company": "Hammond Power Solutions",
-   "city": "Guelph",
-   "province": "ON",
-   "location": "Guelph, ON, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-06",
-   "pay": "CAD 22 hourly",
-   "experience": "",
-   "level": "Internship",
-   "source": "Indeed",
-   "link": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=72642e13-2e86-469b-94dd-c3e226aaf057&postingId=7646277e-4c88-4cba-9877-a9602a2847ba"
-  },
-  {
    "id": "117966a586",
    "title": "Python Developer",
    "company": "G-FORCE IT SERVICES INC",
@@ -1459,22 +1411,6 @@
    "link": "https://job-boards.greenhouse.io/affirm/jobs/8222698003"
   },
   {
-   "id": "9b59debdbf",
-   "title": "Analytics Developer",
-   "company": "Pwc Canada",
-   "city": "Toronto",
-   "province": "ON",
-   "location": "Toronto, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-06",
-   "pay": "CAD 71,500 - 119,200 yearly",
-   "experience": "",
-   "level": "",
-   "source": "Glassdoor",
-   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010344643144"
-  },
-  {
    "id": "4c7e06ab4a",
    "title": "BI & ML Developer",
    "company": "Graitec",
@@ -1489,22 +1425,6 @@
    "level": "",
    "source": "Indeed",
    "link": "https://careers.graitec.com/jobs/2251/job"
-  },
-  {
-   "id": "d325a67375",
-   "title": "Health Information Coder (CUPE), Health Information",
-   "company": "Oak Valley Health",
-   "city": "Markham",
-   "province": "ON",
-   "location": "Markham, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-06",
-   "pay": "CAD 33 - 39 hourly",
-   "experience": "2+ years",
-   "level": "Junior / Entry",
-   "source": "Glassdoor",
-   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010344490464"
   },
   {
    "id": "f8c774b1dd",
@@ -1537,22 +1457,6 @@
    "level": "",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4490786087"
-  },
-  {
-   "id": "aa06195a3e",
-   "title": "Software Engineer",
-   "company": "Questrade Financial Group",
-   "city": "Toronto",
-   "province": "ON",
-   "location": "Greater Toronto Area, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-04",
-   "first_seen": "2026-11-14",
-   "pay": "CAD 80,000 - 120,000 yearly",
-   "experience": "2+ years",
-   "level": "Junior / Entry",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4489578555"
   },
   {
    "id": "c78717441d",
@@ -1619,22 +1523,6 @@
    "link": "https://ca.indeed.com/viewjob?jk=8140ff33f2d79e70"
   },
   {
-   "id": "fca5b60899",
-   "title": "(CONTRACT) Flight Control Laws Design, Development and Analysis - Fly by Wire Aircraft",
-   "company": "Bombardier",
-   "city": "Dorval",
-   "province": "QC",
-   "location": "Dorval, QC, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-04",
-   "first_seen": "2026-11-05",
-   "pay": "",
-   "experience": "",
-   "level": "",
-   "source": "Indeed",
-   "link": "https://jobs.bombardier.com/job/Dorval-%28CONTRACT%29-Flight-Control-Laws-Design%2C-Development-and-Analysis-Fly-by-Wire-Aircraft-Qu%C3%A9b-H4S-1Y9/1412469933"
-  },
-  {
    "id": "66a64b4201",
    "title": "Associate Cloud Engineer",
    "company": "Aptiv",
@@ -1649,38 +1537,6 @@
    "level": "Junior / Entry",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4482833918"
-  },
-  {
-   "id": "46c1722fb2",
-   "title": "Développeur de logiciels, professionnel I/ Software Engineer, Professional I",
-   "company": "Zebra Technologies",
-   "city": "Montreal",
-   "province": "QC",
-   "location": "Montréal, QC, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-06",
-   "pay": "CAD 67,120 - 100,680 yearly",
-   "experience": "",
-   "level": "",
-   "source": "Indeed",
-   "link": "https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Montreal-Canada/Dveloppeur-de-logiciels--professionnel-I--Software-Engineer--Professional-I_JR104225"
-  },
-  {
-   "id": "9672cf39e5",
-   "title": "PHP JavaScript Developer",
-   "company": "Compugen Inc",
-   "city": "Edmonton",
-   "province": "AB",
-   "location": "Edmonton, AB, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-06",
-   "pay": "",
-   "experience": "",
-   "level": "",
-   "source": "Indeed",
-   "link": "https://compugen-pc.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN10269&portal=ITR"
   },
   {
    "id": "8e0a38f863",
