@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-14 09:56 UTC",
- "count": 107,
+ "updated": "2026-12-14 20:34 UTC",
+ "count": 108,
  "jobs": [
+  {
+   "id": "ba903b21a7",
+   "title": "Salesforce Developer",
+   "company": "CGI",
+   "city": "Halifax",
+   "province": "NS",
+   "location": "Halifax, Nova Scotia, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "pay": "",
+   "experience": "",
+   "level": "",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4501990692"
+  },
   {
    "id": "a575903231",
    "title": "OperateNext - Services de gestion des Services de gestion des applications- Nouveaux diplômés 2027",
