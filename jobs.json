@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14 05:53 UTC",
- "count": 129,
+ "updated": "2026-12-14 06:54 UTC",
+ "count": 123,
  "jobs": [
   {
    "id": "a575903231",
@@ -803,22 +803,6 @@
    "link": "https://www.linkedin.com/jobs/view/4480081492"
   },
   {
-   "id": "3184be107f",
-   "title": "CPI intégrateur.rice SCADA, Énergies renouvelables",
-   "company": "BBA Consultants",
-   "city": "Quebec City",
-   "province": "QC",
-   "location": "Québec, Quebec, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-06",
-   "first_seen": "2026-12-07",
-   "pay": "",
-   "experience": "",
-   "level": "",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4496404410"
-  },
-  {
    "id": "3ac56a3aa4",
    "title": "Software Engineer - Mercury Command",
    "company": "Mercury",
@@ -1251,70 +1235,6 @@
    "link": "https://www.linkedin.com/jobs/view/4496117897"
   },
   {
-   "id": "18e0abee70",
-   "title": "Junior Software Developer, Salesforce - 12 Month Term",
-   "company": "ATB Financial",
-   "city": "Calgary",
-   "province": "AB",
-   "location": "Calgary, AB, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-06",
-   "pay": "",
-   "experience": "1+ years",
-   "level": "Junior / Entry",
-   "source": "Indeed",
-   "link": "https://careers.atb.com/careers/job/1125899907745435"
-  },
-  {
-   "id": "d2501b1c10",
-   "title": "DevOps & DevSecOps Engineer – Embedded Systems",
-   "company": "Mecademic",
-   "city": "Montreal",
-   "province": "QC",
-   "location": "Montréal, QC, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-06",
-   "pay": "",
-   "experience": "",
-   "level": "",
-   "source": "Indeed",
-   "link": "https://jobs.glowinthecloud.com/mecademic/20261204001?l=en"
-  },
-  {
-   "id": "a02163b98c",
-   "title": "Data Developer, Bloomberg, TGQF",
-   "company": "Ubisoft",
-   "city": "Montreal",
-   "province": "QC",
-   "location": "Montréal, QC, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-06",
-   "pay": "",
-   "experience": "",
-   "level": "",
-   "source": "Indeed",
-   "link": "https://jobs.smartrecruiters.com/Ubisoft2/744000165317968-data-developer-bloomberg-tgqf-"
-  },
-  {
-   "id": "9675a9d427",
-   "title": "Analyste-développeur BI – Analytique Web",
-   "company": "TMC Canada",
-   "city": "Montreal",
-   "province": "QC",
-   "location": "Montreal, Quebec, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-06",
-   "pay": "",
-   "experience": "",
-   "level": "",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4496111627"
-  },
-  {
    "id": "7e6e07ca8c",
    "title": "Software Engineer I, Backend",
    "company": "Affirm",
@@ -1459,22 +1379,6 @@
    "link": "https://www.linkedin.com/jobs/view/4482833918"
   },
   {
-   "id": "8e0a38f863",
-   "title": "ASIC Engineer Intern",
-   "company": "Ciena",
-   "city": "Ottawa",
-   "province": "ON",
-   "location": "Ottawa",
-   "workplace": "On-site",
-   "posted": "2026-12-03",
-   "first_seen": "2026-11-02",
-   "pay": "",
-   "experience": "",
-   "level": "Internship",
-   "source": "Company careers page",
-   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/ASIC-Engineer-Intern_R031750"
-  },
-  {
    "id": "94bed3ab0e",
    "title": "Technical Support Engineer",
    "company": "Magnetforensics",
@@ -1539,6 +1443,22 @@
    "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147"
   },
   {
+   "id": "29a7e6ef25",
+   "title": "Embedded Software Engineer - New Grad",
+   "company": "Ciena",
+   "city": "Ottawa",
+   "province": "ON",
+   "location": "Ottawa",
+   "workplace": "On-site",
+   "posted": "2026-11-24",
+   "first_seen": "2026-11-11",
+   "pay": "CAD 72,000 - 115,000 yearly",
+   "experience": "",
+   "level": "Junior / Entry",
+   "source": "Company careers page",
+   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R031571"
+  },
+  {
    "id": "606b698c04",
    "title": "Software Engineer I, Fullstack (Disputes Platform)",
    "company": "Affirm",
@@ -1601,22 +1521,6 @@
    "level": "",
    "source": "Greenhouse",
    "link": "https://job-boards.greenhouse.io/stackadapt/jobs/4509035009"
-  },
-  {
-   "id": "29a7e6ef25",
-   "title": "Embedded Software Engineer - New Grad",
-   "company": "Ciena",
-   "city": "Ottawa",
-   "province": "ON",
-   "location": "Ottawa",
-   "workplace": "On-site",
-   "posted": "2026-11-16",
-   "first_seen": "2026-11-11",
-   "pay": "CAD 72,000 - 115,000 yearly",
-   "experience": "",
-   "level": "Junior / Entry",
-   "source": "Company careers page",
-   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R031571"
   },
   {
    "id": "d5c5b26506",
