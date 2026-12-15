@@ -2,9 +2,9 @@
 
 Junior, new grad, entry-level, intern and co-op software, data and IT roles in Canada, with a focus on Kitchener-Waterloo-Cambridge and the Greater Toronto Area. Many come straight from company careers pages, including small local companies that don't post on LinkedIn.
 
-**74 open roles** · updated 2026-12-15 05:12 UTC · 🆕 = first seen in the last 48 hours
+**78 open roles** · updated 2026-12-15 06:15 UTC · 🆕 = first seen in the last 48 hours
 
-- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (18) · [Remote in Canada](#remote-in-canada) (13) · [Elsewhere in Canada](#elsewhere-in-canada) (40)
+- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (19) · [Remote in Canada](#remote-in-canada) (13) · [Elsewhere in Canada](#elsewhere-in-canada) (43)
 - Spreadsheet: [`jobs.csv`](jobs.csv) · JSON: [`jobs.json`](jobs.json) · recently closed: [`archive.csv`](archive.csv)
 - Google Sheets: in an empty sheet, type `=IMPORTDATA("https://raw.githubusercontent.com/MeetPatel8575/canada-early-career-tech-jobs/main/jobs.csv")` in cell A1. It refreshes about every hour.
 
@@ -22,6 +22,7 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 
 | Company | Role | Location | Posted | Pay | Source | |
 |---|---|---|---|---|---|---|
+| mthree Recruiting Portal | Junior Production Support/SRE Analyst | Toronto, ON | 2026-12-14 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4455218006) |
 | IBM | Confluent - Software Engineer (Full-Stack, UX-Focused) — Observability | Toronto, ON | 2026-12-09 | CAD 107,000 - 150,000 yearly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4490866976) |
 | 1Password | Customer Support Technical Representative | Toronto, ON (Hybrid) | 2026-11-27 |  | Ashby | [Apply](https://jobs.ashbyhq.com/1password/6834777e-7707-4376-960f-c47db08eea8b/application) |
 | Robinhood | Web Engineer, International | Toronto, ON | 2026-11-09 |  | Greenhouse | [Apply](https://boards.greenhouse.io/robinhood/jobs/8177444?t=gh_src%3D&gh_jid=8177444) |
@@ -63,9 +64,12 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 
 | Company | Role | Location | Posted | Pay | Source | |
 |---|---|---|---|---|---|---|
-| Experis | 🆕 Full Stack Engineer | Halifax, NS (Hybrid) | 2026-12-15 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4501415141) |
+| Experis | 🆕 Full Stack Engineer | Halifax, NS | 2026-12-15 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4501415141) |
 | CGI | 🆕 Data Migration Analyst / SQL Developer (Microsoft Dynamics GP to Dynamics 365 Finance & Operations) | Halifax, NS | 2026-12-15 | CAD 65,000 - 130,000 yearly | Indeed | [Apply](https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&JobID=J1226-1266) |
-| CGI | 🆕 Salesforce Developer | Halifax, NS | 2026-12-14 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4501990692) |
+| Deloitte | 🆕 Dayforce Technical Consultant | Halifax, NS (Hybrid) | 2026-12-15 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4502605481) |
+| Deloitte | 🆕 Dayforce Functional Consultant | Halifax, NS (Hybrid) | 2026-12-15 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4502609435) |
+| Medavie | 🆕 Business Support Analyst- 18 Month Term (Hybrid) | Nova Scotia (Hybrid) | 2026-12-14 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4499630471) |
+| CGI | 🆕 Salesforce Developer | Halifax, NS | 2026-12-14 | CAD 60,000 - 110,000 yearly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4501990692) |
 | Deloitte | 🆕 OperateNext - Services de gestion des Services de gestion des applications- Nouveaux diplômés 2027 | Halifax, NS | 2026-12-13 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4500913414) |
 | Royal Bank of Canada | 🆕 Full Stack Developer | Halifax, NS | 2026-12-13 | CAD 75,500 - 109,750 yearly | Glassdoor | [Apply](https://www.glassdoor.ca/job-listing/j?jl=1010352547681) |
 | Nova Scotia Power | 🆕 Inventory Analyst | Halifax, NS | 2026-12-12 |  | Indeed | [Apply](http://careers.emera.com/jobs/7701/job) |
@@ -104,4 +108,4 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | mthree Recruiting Portal | Junior Java Developer | Halifax, NS | 2026-09-03 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4710618006) |
 | mthree Recruiting Portal | Développeur génie logiciel / Junior Software Developer – Canada (Montreal) | Montreal, QC | 2025-12-31 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4628952006) |
 
-1164 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).
+1163 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).
