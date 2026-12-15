@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15 21:10 UTC",
- "count": 78,
+ "updated": "2026-12-15 22:11 UTC",
+ "count": 77,
  "jobs": [
   {
    "id": "238739c28c",
@@ -9,7 +9,7 @@
    "city": "Halifax",
    "province": "NS",
    "location": "Halifax, Nova Scotia, Canada",
-   "workplace": "Hybrid",
+   "workplace": "On-site",
    "posted": "2026-12-15",
    "first_seen": "2026-12-15",
    "pay": "",
@@ -801,22 +801,6 @@
    "level": "",
    "source": "Greenhouse",
    "link": "https://job-boards.greenhouse.io/stackadapt/jobs/4509035009"
-  },
-  {
-   "id": "d5c5b26506",
-   "title": "Software Engineer I, Backend (Continuous Delivery)",
-   "company": "Affirm",
-   "city": "Remote (Canada)",
-   "province": "",
-   "location": "Remote Canada",
-   "workplace": "Remote",
-   "posted": "2026-11-12",
-   "first_seen": "2026-11-13",
-   "pay": "",
-   "experience": "",
-   "level": "Junior / Entry",
-   "source": "Greenhouse",
-   "link": "https://job-boards.greenhouse.io/affirm/jobs/8181185003"
   },
   {
    "id": "fb85a9b39b",

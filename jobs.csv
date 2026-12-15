@@ -1,5 +1,5 @@
 id,title,company,city,province,location,workplace,posted,first_seen,pay,experience,level,source,link
-238739c28c,Full Stack Engineer,Experis,Halifax,NS,"Halifax, Nova Scotia, Canada",Hybrid,2026-12-15,2026-12-15,,,,Linkedin,https://www.linkedin.com/jobs/view/4501415141
+238739c28c,Full Stack Engineer,Experis,Halifax,NS,"Halifax, Nova Scotia, Canada",On-site,2026-12-15,2026-12-15,,,,Linkedin,https://www.linkedin.com/jobs/view/4501415141
 2796107194,Data Migration Analyst / SQL Developer (Microsoft Dynamics GP to Dynamics 365 Finance & Operations),CGI,Halifax,NS,"Halifax, NS, Canada",On-site,2026-12-15,2026-12-15,"CAD 65,000 - 130,000 yearly",,,Indeed,https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&JobID=J1226-1266
 bda6a139ec,Dayforce Technical Consultant,Deloitte,Halifax,NS,"Halifax, Nova Scotia, Canada",On-site,2026-12-15,2026-12-15,,,,Linkedin,https://www.linkedin.com/jobs/view/4502605481
 a5e5c734f8,Dayforce Functional Consultant,Deloitte,Halifax,NS,"Halifax, Nova Scotia, Canada",On-site,2026-12-15,2026-12-15,,,,Linkedin,https://www.linkedin.com/jobs/view/4502609435
@@ -49,7 +49,6 @@ d379cef437,Embedded Software Developer - New Grad,Ciena,Ottawa,ON,Ottawa,On-site
 3834a0ef80,"Software Engineer I, Backend (Streaming Infra)",Affirm,Remote (Canada),,Remote Canada,Remote,2026-11-20,2026-11-21,,,Junior / Entry,Greenhouse,https://job-boards.greenhouse.io/affirm/jobs/8201471003
 d72f27935d,Data Engineering Intern,Canadian Solar,Kitchener,ON,"Kitchener, ON",On-site,2026-11-19,2026-11-19,,,Internship,Workday,https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Kitchener-ON/Data-Engineering-Intern_10001603
 1cc8e1b589,"Software Engineer, Identity",Stackadapt,Canada,,Canada,On-site,2026-11-16,2026-11-16,,,,Greenhouse,https://job-boards.greenhouse.io/stackadapt/jobs/4509035009
-d5c5b26506,"Software Engineer I, Backend (Continuous Delivery)",Affirm,Remote (Canada),,Remote Canada,Remote,2026-11-12,2026-11-13,,,Junior / Entry,Greenhouse,https://job-boards.greenhouse.io/affirm/jobs/8181185003
 fb85a9b39b,Associate Validation Engineer,Canadian Solar,Remote (Canada),,Canada - Remote,Remote,2026-11-12,2026-11-13,,2+ years,Junior / Entry,Workday,https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Canada---Remote/Technical-Validation-Assistant-Engineer_10001585-1
 fb08707849,"Web Engineer, International",Robinhood,Toronto,ON,"Toronto, Canada",On-site,2026-11-09,2026-11-13,,2+ years,Junior / Entry,Greenhouse,https://boards.greenhouse.io/robinhood/jobs/8177444?t=gh_src%3D&gh_jid=8177444
 8228e5221a,"Software Engineer, ML Workload Platform",Cohere,Canada,,Canada,Remote,2026-11-06,2026-11-06,,,,Ashby,https://jobs.ashbyhq.com/cohere/8f60b8e2-55b9-4258-a4cc-813273161f97/application
