@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-15 00:39 UTC",
- "count": 72,
+ "updated": "2026-12-15 05:12 UTC",
+ "count": 74,
  "jobs": [
+  {
+   "id": "238739c28c",
+   "title": "Full Stack Engineer",
+   "company": "Experis",
+   "city": "Halifax",
+   "province": "NS",
+   "location": "Halifax, Nova Scotia, Canada",
+   "workplace": "Hybrid",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "pay": "",
+   "experience": "",
+   "level": "",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4501415141"
+  },
+  {
+   "id": "2796107194",
+   "title": "Data Migration Analyst / SQL Developer (Microsoft Dynamics GP to Dynamics 365 Finance & Operations)",
+   "company": "CGI",
+   "city": "Halifax",
+   "province": "NS",
+   "location": "Halifax, NS, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "pay": "CAD 65,000 - 130,000 yearly",
+   "experience": "",
+   "level": "",
+   "source": "Indeed",
+   "link": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&JobID=J1226-1266"
+  },
   {
    "id": "ba903b21a7",
    "title": "Salesforce Developer",
@@ -1114,13 +1146,13 @@
    "province": "QC",
    "location": "Montréal, Quebec, Canada",
    "workplace": "On-site",
-   "posted": "2024-07-30",
+   "posted": "2025-12-31",
    "first_seen": "2026-11-17",
    "pay": "",
    "experience": "",
    "level": "Junior / Entry",
    "source": "Company careers page",
-   "link": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374767006"
+   "link": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4628952006"
   },
   {
    "id": "8b774c15df",

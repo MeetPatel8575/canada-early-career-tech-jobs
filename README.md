@@ -2,9 +2,9 @@
 
 Junior, new grad, entry-level, intern and co-op software, data and IT roles in Canada, with a focus on Kitchener-Waterloo-Cambridge and the Greater Toronto Area. Many come straight from company careers pages, including small local companies that don't post on LinkedIn.
 
-**72 open roles** · updated 2026-12-15 00:39 UTC · 🆕 = first seen in the last 48 hours
+**74 open roles** · updated 2026-12-15 05:12 UTC · 🆕 = first seen in the last 48 hours
 
-- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (18) · [Remote in Canada](#remote-in-canada) (13) · [Elsewhere in Canada](#elsewhere-in-canada) (38)
+- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (18) · [Remote in Canada](#remote-in-canada) (13) · [Elsewhere in Canada](#elsewhere-in-canada) (40)
 - Spreadsheet: [`jobs.csv`](jobs.csv) · JSON: [`jobs.json`](jobs.json) · recently closed: [`archive.csv`](archive.csv)
 - Google Sheets: in an empty sheet, type `=IMPORTDATA("https://raw.githubusercontent.com/MeetPatel8575/canada-early-career-tech-jobs/main/jobs.csv")` in cell A1. It refreshes about every hour.
 
@@ -63,6 +63,8 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 
 | Company | Role | Location | Posted | Pay | Source | |
 |---|---|---|---|---|---|---|
+| Experis | 🆕 Full Stack Engineer | Halifax, NS (Hybrid) | 2026-12-15 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4501415141) |
+| CGI | 🆕 Data Migration Analyst / SQL Developer (Microsoft Dynamics GP to Dynamics 365 Finance & Operations) | Halifax, NS | 2026-12-15 | CAD 65,000 - 130,000 yearly | Indeed | [Apply](https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&JobID=J1226-1266) |
 | CGI | 🆕 Salesforce Developer | Halifax, NS | 2026-12-14 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4501990692) |
 | Deloitte | 🆕 OperateNext - Services de gestion des Services de gestion des applications- Nouveaux diplômés 2027 | Halifax, NS | 2026-12-13 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4500913414) |
 | Royal Bank of Canada | 🆕 Full Stack Developer | Halifax, NS | 2026-12-13 | CAD 75,500 - 109,750 yearly | Glassdoor | [Apply](https://www.glassdoor.ca/job-listing/j?jl=1010352547681) |
@@ -100,6 +102,6 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | Asana | Software Engineer, AI | Vancouver, BC | 2026-10-23 |  | Greenhouse | [Apply](https://www.asana.com/jobs/apply/7962306?gh_jid=7962306) |
 | Ciena | SVT/PV Engineer 1 - New Grad | Ottawa, ON | 2026-09-21 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4461686222) |
 | mthree Recruiting Portal | Junior Java Developer | Halifax, NS | 2026-09-03 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4710618006) |
-| mthree Recruiting Portal | Développeur génie logiciel / Junior Software Developer – Canada (Montreal) | Montreal, QC | 2024-07-30 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374767006) |
+| mthree Recruiting Portal | Développeur génie logiciel / Junior Software Developer – Canada (Montreal) | Montreal, QC | 2025-12-31 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4628952006) |
 
 1164 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).
