@@ -2,9 +2,9 @@
 
 Junior, new grad, entry-level, intern and co-op software, data and IT roles in Canada, with a focus on Kitchener-Waterloo-Cambridge and the Greater Toronto Area. Many come straight from company careers pages, including small local companies that don't post on LinkedIn.
 
-**78 open roles** · updated 2026-12-15 06:15 UTC · 🆕 = first seen in the last 48 hours
+**80 open roles** · updated 2026-12-15 07:16 UTC · 🆕 = first seen in the last 48 hours
 
-- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (19) · [Remote in Canada](#remote-in-canada) (13) · [Elsewhere in Canada](#elsewhere-in-canada) (43)
+- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (19) · [Remote in Canada](#remote-in-canada) (14) · [Elsewhere in Canada](#elsewhere-in-canada) (44)
 - Spreadsheet: [`jobs.csv`](jobs.csv) · JSON: [`jobs.json`](jobs.json) · recently closed: [`archive.csv`](archive.csv)
 - Google Sheets: in an empty sheet, type `=IMPORTDATA("https://raw.githubusercontent.com/MeetPatel8575/canada-early-career-tech-jobs/main/jobs.csv")` in cell A1. It refreshes about every hour.
 
@@ -46,6 +46,7 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 
 | Company | Role | Location | Posted | Pay | Source | |
 |---|---|---|---|---|---|---|
+| BAASS Business Solutions | 🆕 Sage HCM Consultant (Bilingual, English and French) (Remote Work - in Canada) | Canada (Remote) | 2026-12-15 | CAD 75,000 yearly | Glassdoor | [Apply](https://www.glassdoor.ca/job-listing/j?jl=1010354163479) |
 | NTT DATA North America | 🆕 Remote Bilingual Customer Care Associate | Halifax, NS (Remote) | 2026-12-13 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4460546996) |
 | CIBC | 🆕 Contact Center Representative (Credit Cards CARE, Remote) - (12 Months contract) | Halifax, NS (Remote) | 2026-12-11 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4501561214) |
 | BMO | Bilingual (English/French), Consultation Helpline, Remote - Specialist, Spécialiste bilingue (anglais/français), Ligne d’assistance et de consultation - Télétravail | Nova Scotia (Remote) | 2026-12-10 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4499054749) |
@@ -64,11 +65,12 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 
 | Company | Role | Location | Posted | Pay | Source | |
 |---|---|---|---|---|---|---|
-| Experis | 🆕 Full Stack Engineer | Halifax, NS | 2026-12-15 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4501415141) |
+| Experis | 🆕 Full Stack Engineer | Halifax, NS (Hybrid) | 2026-12-15 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4501415141) |
 | CGI | 🆕 Data Migration Analyst / SQL Developer (Microsoft Dynamics GP to Dynamics 365 Finance & Operations) | Halifax, NS | 2026-12-15 | CAD 65,000 - 130,000 yearly | Indeed | [Apply](https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&JobID=J1226-1266) |
 | Deloitte | 🆕 Dayforce Technical Consultant | Halifax, NS (Hybrid) | 2026-12-15 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4502605481) |
-| Deloitte | 🆕 Dayforce Functional Consultant | Halifax, NS (Hybrid) | 2026-12-15 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4502609435) |
+| Deloitte | 🆕 Dayforce Functional Consultant | Halifax, NS | 2026-12-15 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4502609435) |
 | Medavie | 🆕 Business Support Analyst- 18 Month Term (Hybrid) | Nova Scotia (Hybrid) | 2026-12-14 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4499630471) |
+| The Seaboard Transport Group | 🆕 Revenue Analyst | Dartmouth | 2026-12-14 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4502208119) |
 | CGI | 🆕 Salesforce Developer | Halifax, NS | 2026-12-14 | CAD 60,000 - 110,000 yearly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4501990692) |
 | Deloitte | 🆕 OperateNext - Services de gestion des Services de gestion des applications- Nouveaux diplômés 2027 | Halifax, NS | 2026-12-13 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4500913414) |
 | Royal Bank of Canada | 🆕 Full Stack Developer | Halifax, NS | 2026-12-13 | CAD 75,500 - 109,750 yearly | Glassdoor | [Apply](https://www.glassdoor.ca/job-listing/j?jl=1010352547681) |

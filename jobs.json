@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15 06:15 UTC",
- "count": 78,
+ "updated": "2026-12-15 07:16 UTC",
+ "count": 80,
  "jobs": [
   {
    "id": "238739c28c",
@@ -9,7 +9,7 @@
    "city": "Halifax",
    "province": "NS",
    "location": "Halifax, Nova Scotia, Canada",
-   "workplace": "On-site",
+   "workplace": "Hybrid",
    "posted": "2026-12-15",
    "first_seen": "2026-12-15",
    "pay": "",
@@ -57,7 +57,7 @@
    "city": "Halifax",
    "province": "NS",
    "location": "Halifax, Nova Scotia, Canada",
-   "workplace": "Hybrid",
+   "workplace": "On-site",
    "posted": "2026-12-15",
    "first_seen": "2026-12-15",
    "pay": "",
@@ -65,6 +65,22 @@
    "level": "",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4502609435"
+  },
+  {
+   "id": "3e0653317d",
+   "title": "Sage HCM Consultant (Bilingual, English and French) (Remote Work - in Canada)",
+   "company": "BAASS Business Solutions",
+   "city": "Canada",
+   "province": "",
+   "location": "Canada",
+   "workplace": "Remote",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "pay": "CAD 75,000 yearly",
+   "experience": "2+ years",
+   "level": "Junior / Entry",
+   "source": "Glassdoor",
+   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010354163479"
   },
   {
    "id": "02a538c5d6",
@@ -81,6 +97,22 @@
    "level": "",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4499630471"
+  },
+  {
+   "id": "78aaea04b1",
+   "title": "Revenue Analyst",
+   "company": "The Seaboard Transport Group",
+   "city": "Dartmouth",
+   "province": "",
+   "location": "Dartmouth, Nova Scotia, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "pay": "",
+   "experience": "",
+   "level": "",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4502208119"
   },
   {
    "id": "ba903b21a7",
