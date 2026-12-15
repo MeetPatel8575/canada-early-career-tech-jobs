@@ -2,9 +2,9 @@
 
 Junior, new grad, entry-level, intern and co-op software, data and IT roles in Canada, with a focus on Kitchener-Waterloo-Cambridge and the Greater Toronto Area. Many come straight from company careers pages, including small local companies that don't post on LinkedIn.
 
-**80 open roles** · updated 2026-12-15 08:17 UTC · 🆕 = first seen in the last 48 hours
+**78 open roles** · updated 2026-12-15 21:10 UTC · 🆕 = first seen in the last 48 hours
 
-- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (19) · [Remote in Canada](#remote-in-canada) (14) · [Elsewhere in Canada](#elsewhere-in-canada) (44)
+- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (19) · [Remote in Canada](#remote-in-canada) (14) · [Elsewhere in Canada](#elsewhere-in-canada) (42)
 - Spreadsheet: [`jobs.csv`](jobs.csv) · JSON: [`jobs.json`](jobs.json) · recently closed: [`archive.csv`](archive.csv)
 - Google Sheets: in an empty sheet, type `=IMPORTDATA("https://raw.githubusercontent.com/MeetPatel8575/canada-early-career-tech-jobs/main/jobs.csv")` in cell A1. It refreshes about every hour.
 
@@ -65,7 +65,7 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 
 | Company | Role | Location | Posted | Pay | Source | |
 |---|---|---|---|---|---|---|
-| Experis | 🆕 Full Stack Engineer | Halifax, NS | 2026-12-15 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4501415141) |
+| Experis | 🆕 Full Stack Engineer | Halifax, NS (Hybrid) | 2026-12-15 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4501415141) |
 | CGI | 🆕 Data Migration Analyst / SQL Developer (Microsoft Dynamics GP to Dynamics 365 Finance & Operations) | Halifax, NS | 2026-12-15 | CAD 65,000 - 130,000 yearly | Indeed | [Apply](https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&JobID=J1226-1266) |
 | Deloitte | 🆕 Dayforce Technical Consultant | Halifax, NS | 2026-12-15 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4502605481) |
 | Deloitte | 🆕 Dayforce Functional Consultant | Halifax, NS | 2026-12-15 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4502609435) |
@@ -92,13 +92,11 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | Halifax Regional Centre for Education | Technology Support Analyst | Dartmouth, NS | 2026-12-08 | CAD 56,451 - 70,564 yearly | Indeed | [Apply](https://hrce.simplication.com/Applicant/jobposting/jobdetails.aspx?JOB_POSTING_ID=2b01f5a5-7a14-4536-868c-8f83fa1b6900&PAGE=1&locale=en&maf=0&sReferer=ATEINDEEDFEEDSIMP) |
 | Dalhousie University | Clinic Receptionist | Halifax, NS | 2026-12-08 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4499462697) |
 | TEKsystems | Customer Service Professional - Group Benefits | Halifax, NS | 2026-12-08 | CAD 21 - 22 hourly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4499481208) |
-| Johnson Controls | Controls Service Technician | Dartmouth | 2026-12-08 | CAD 30 - 42 hourly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4496870353) |
 | Bibby Ste-Croix | Programmeur(euse) CNC et robotique | Saint-Croix | 2026-12-08 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4497447667) |
 | Export Development Canada / Exportation et développement Canada | Analyste technique de la résilience -FR 730 | Halifax, NS | 2026-12-08 | CAD 84,698 - 112,931 yearly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4500059600) |
 | Bruce Sutherland Associates Limited | Service/Sales Technician | Atlantic, NS | 2026-12-08 | CAD 75,000 - 85,000 yearly | Indeed | [Apply](https://ca.indeed.com/viewjob?jk=9dabd56e2f170f83) |
 | Acadia University | Financial Analyst | Wolfville, NS | 2026-12-07 | CAD 59,630 - 70,154 yearly | Indeed | [Apply](https://jobs.careerbeacon.com/details/financial-analyst/2246928) |
 | Metrolinx | Superintendent, Bus Scheduling (Temp Assignment up to 18-Months) | Canada | 2026-12-07 | CAD 93,798 yearly | Glassdoor | [Apply](https://www.glassdoor.ca/job-listing/j?jl=1010347290292) |
-| Routerstack Services Corp | Westport CASUAL On Call network and IT Technician | Carters Beach, NS | 2026-12-07 | CAD 50 - 90 hourly | Indeed | [Apply](https://routerstack.zohorecruit.com/jobs/Careers/744151000002625183/Westport-CASUAL-On-Call-network-and-IT-Technician) |
 | Expedia Group | IT Technical Support Tech | Montreal, QC | 2026-12-04 |  | Workday | [Apply](https://expedia.wd108.myworkdayjobs.com/search/job/Canada---Quebec---Montreal/IT-Technical-Support-Tech_R-111217-1) |
 | Wave | Software Engineer, DevOps | Canada | 2026-11-24 | <div> <div>Final compensation is determined based on experience, expertise, and role alignment. Most candidates are hired within the middle of the range, with the upper end reserved for those bringing exceptional depth, impact, and immediate autonomy.</div> <div>&nbsp;</div> <div><strong>We also offer:</strong></div> <ul style="list-style-type: disc;"> <li>Bonus Structure</li> <li>Employer-paid Benefits Plan</li> <li>Health &amp; Wellness Flex Account</li> <li>Wellness Days</li> <li>Paid Holiday Shutdown</li> <li>Wave Days (extra vacation days in the summer)</li> </ul> <div>&nbsp;</div> <div><a href="https://www.waveapps.com/about-us/culture">Visit our site</a>&nbsp;to find out more about life at Wave!</div> </div> | Company careers page | [Apply](https://jobs.lever.co/waveapps/3d167795-9544-4288-99ca-077b2accd5a6/apply) |
 | Ciena | Embedded Software Developer - New Grad | Ottawa, ON | 2026-11-24 | CAD 76,200 - 121,800 yearly | Company careers page | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147) |
@@ -108,6 +106,6 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | Asana | Software Engineer, AI | Vancouver, BC | 2026-10-23 |  | Greenhouse | [Apply](https://www.asana.com/jobs/apply/7962306?gh_jid=7962306) |
 | Ciena | SVT/PV Engineer 1 - New Grad | Ottawa, ON | 2026-09-21 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4461686222) |
 | mthree Recruiting Portal | Junior Java Developer | Halifax, NS | 2026-09-03 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4710618006) |
-| mthree Recruiting Portal | Développeur génie logiciel / Junior Software Developer – Canada (Montreal) | Montreal, QC | 2025-12-31 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4628952006) |
+| mthree Recruiting Portal | Développeur génie logiciel / Junior Software Developer – Canada (Montreal) | Montreal, QC | 2024-07-30 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374767006) |
 
-1163 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).
+1165 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).

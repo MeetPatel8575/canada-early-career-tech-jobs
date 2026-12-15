@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15 08:17 UTC",
- "count": 80,
+ "updated": "2026-12-15 21:10 UTC",
+ "count": 78,
  "jobs": [
   {
    "id": "238739c28c",
@@ -9,7 +9,7 @@
    "city": "Halifax",
    "province": "NS",
    "location": "Halifax, Nova Scotia, Canada",
-   "workplace": "On-site",
+   "workplace": "Hybrid",
    "posted": "2026-12-15",
    "first_seen": "2026-12-15",
    "pay": "",
@@ -531,22 +531,6 @@
    "link": "https://www.linkedin.com/jobs/view/4499481208"
   },
   {
-   "id": "fde01845db",
-   "title": "Controls Service Technician",
-   "company": "Johnson Controls",
-   "city": "Dartmouth",
-   "province": "",
-   "location": "Dartmouth, Nova Scotia, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-08",
-   "pay": "CAD 30 - 42 hourly",
-   "experience": "",
-   "level": "",
-   "source": "Linkedin",
-   "link": "https://www.linkedin.com/jobs/view/4496870353"
-  },
-  {
    "id": "9f13028853",
    "title": "Programmeur(euse) CNC et robotique",
    "company": "Bibby Ste-Croix",
@@ -625,22 +609,6 @@
    "level": "",
    "source": "Glassdoor",
    "link": "https://www.glassdoor.ca/job-listing/j?jl=1010347290292"
-  },
-  {
-   "id": "a8ad1bb9ac",
-   "title": "Westport CASUAL On Call network and IT Technician",
-   "company": "Routerstack Services Corp",
-   "city": "Carters Beach",
-   "province": "NS",
-   "location": "Carters Beach, NS, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "pay": "CAD 50 - 90 hourly",
-   "experience": "0+ years",
-   "level": "Junior / Entry",
-   "source": "Indeed",
-   "link": "https://routerstack.zohorecruit.com/jobs/Careers/744151000002625183/Westport-CASUAL-On-Call-network-and-IT-Technician"
   },
   {
    "id": "6a6b186ada",
@@ -1242,13 +1210,13 @@
    "province": "QC",
    "location": "Montréal, Quebec, Canada",
    "workplace": "On-site",
-   "posted": "2025-12-31",
+   "posted": "2024-07-30",
    "first_seen": "2026-11-17",
    "pay": "",
    "experience": "",
    "level": "Junior / Entry",
    "source": "Company careers page",
-   "link": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4628952006"
+   "link": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374767006"
   },
   {
    "id": "8b774c15df",
