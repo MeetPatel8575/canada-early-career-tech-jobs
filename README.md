@@ -2,7 +2,7 @@
 
 Junior, new grad, entry-level, intern and co-op software, data and IT roles in Canada, with a focus on Kitchener-Waterloo-Cambridge and the Greater Toronto Area. Many come straight from company careers pages, including small local companies that don't post on LinkedIn.
 
-**77 open roles** · updated 2026-12-16 06:19 UTC · 🆕 = first seen in the last 48 hours
+**77 open roles** · updated 2026-12-16 07:20 UTC · 🆕 = first seen in the last 48 hours
 
 - [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (19) · [Remote in Canada](#remote-in-canada) (13) · [Elsewhere in Canada](#elsewhere-in-canada) (42)
 - Spreadsheet: [`jobs.csv`](jobs.csv) · JSON: [`jobs.json`](jobs.json) · recently closed: [`archive.csv`](archive.csv)
@@ -65,7 +65,7 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | Company | Role | Location | Posted | Pay | Source | |
 |---|---|---|---|---|---|---|
 | Remote Dev Jobs | 🆕 Simulation, Stability and Control Engineer | Dominion | 2026-12-15 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4502783823) |
-| Experis | 🆕 Full Stack Engineer | Halifax, NS (Hybrid) | 2026-12-15 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4501415141) |
+| Experis | 🆕 Full Stack Engineer | Halifax, NS | 2026-12-15 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4501415141) |
 | CGI | 🆕 Data Migration Analyst / SQL Developer (Microsoft Dynamics GP to Dynamics 365 Finance & Operations) | Halifax, NS | 2026-12-15 | CAD 65,000 - 130,000 yearly | Indeed | [Apply](https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&JobID=J1226-1266) |
 | Deloitte | 🆕 Dayforce Technical Consultant | Halifax, NS | 2026-12-15 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4502605481) |
 | Deloitte | 🆕 Dayforce Functional Consultant | Halifax, NS | 2026-12-15 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4502609435) |
