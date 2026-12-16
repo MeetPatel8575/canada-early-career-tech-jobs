@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15 23:11 UTC",
- "count": 77,
+ "updated": "2026-12-16 00:31 UTC",
+ "count": 76,
  "jobs": [
   {
    "id": "238739c28c",
@@ -9,7 +9,7 @@
    "city": "Halifax",
    "province": "NS",
    "location": "Halifax, Nova Scotia, Canada",
-   "workplace": "Hybrid",
+   "workplace": "On-site",
    "posted": "2026-12-15",
    "first_seen": "2026-12-15",
    "pay": "",
@@ -41,7 +41,7 @@
    "city": "Halifax",
    "province": "NS",
    "location": "Halifax, Nova Scotia, Canada",
-   "workplace": "Hybrid",
+   "workplace": "On-site",
    "posted": "2026-12-15",
    "first_seen": "2026-12-15",
    "pay": "",
@@ -561,22 +561,6 @@
    "level": "",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4500059600"
-  },
-  {
-   "id": "73a1bb94f0",
-   "title": "Service/Sales Technician",
-   "company": "Bruce Sutherland Associates Limited",
-   "city": "Atlantic",
-   "province": "NS",
-   "location": "Atlantic, NS, Canada",
-   "workplace": "On-site",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-08",
-   "pay": "CAD 75,000 - 85,000 yearly",
-   "experience": "2+ years",
-   "level": "Junior / Entry",
-   "source": "Indeed",
-   "link": "https://ca.indeed.com/viewjob?jk=9dabd56e2f170f83"
   },
   {
    "id": "a21cc98d7a",
