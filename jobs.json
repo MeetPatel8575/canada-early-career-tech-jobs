@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16 00:31 UTC",
- "count": 76,
+ "updated": "2026-12-16 03:05 UTC",
+ "count": 77,
  "jobs": [
+  {
+   "id": "221c84b5f3",
+   "title": "Simulation, Stability and Control Engineer",
+   "company": "Remote Dev Jobs",
+   "city": "Dominion",
+   "province": "",
+   "location": "Dominion, Nova Scotia, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-16",
+   "pay": "",
+   "experience": "",
+   "level": "",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4502783823"
+  },
   {
    "id": "238739c28c",
    "title": "Full Stack Engineer",
@@ -9,7 +25,7 @@
    "city": "Halifax",
    "province": "NS",
    "location": "Halifax, Nova Scotia, Canada",
-   "workplace": "On-site",
+   "workplace": "Hybrid",
    "posted": "2026-12-15",
    "first_seen": "2026-12-15",
    "pay": "",
@@ -41,7 +57,7 @@
    "city": "Halifax",
    "province": "NS",
    "location": "Halifax, Nova Scotia, Canada",
-   "workplace": "On-site",
+   "workplace": "Hybrid",
    "posted": "2026-12-15",
    "first_seen": "2026-12-15",
    "pay": "",
