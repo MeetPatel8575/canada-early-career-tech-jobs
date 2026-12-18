@@ -2,9 +2,9 @@
 
 Junior, new grad, entry-level, intern and co-op software, data and IT roles in Canada, with a focus on Kitchener-Waterloo-Cambridge and the Greater Toronto Area. Many come straight from company careers pages, including small local companies that don't post on LinkedIn.
 
-**71 open roles** · updated 2026-12-18 10:28 UTC · 🆕 = first seen in the last 48 hours
+**67 open roles** · updated 2026-12-18 11:28 UTC · 🆕 = first seen in the last 48 hours
 
-- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (19) · [Remote in Canada](#remote-in-canada) (12) · [Elsewhere in Canada](#elsewhere-in-canada) (37)
+- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (18) · [Remote in Canada](#remote-in-canada) (12) · [Elsewhere in Canada](#elsewhere-in-canada) (34)
 - Spreadsheet: [`jobs.csv`](jobs.csv) · JSON: [`jobs.json`](jobs.json) · recently closed: [`archive.csv`](archive.csv)
 - Google Sheets: in an empty sheet, type `=IMPORTDATA("https://raw.githubusercontent.com/MeetPatel8575/canada-early-career-tech-jobs/main/jobs.csv")` in cell A1. It refreshes about every hour.
 
@@ -24,7 +24,6 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 |---|---|---|---|---|---|---|
 | Cohere | 🆕 Software Engineer, Product Infrastructure — Reliability & Observability | Toronto, ON (Remote) | 2026-12-18 |  | Ashby | [Apply](https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c/application) |
 | mthree Recruiting Portal | Junior Production Support/SRE Analyst | Toronto, ON | 2026-12-14 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4455218006) |
-| IBM | Confluent - Software Engineer (Full-Stack, UX-Focused) — Observability | Toronto, ON | 2026-12-09 | CAD 107,000 - 150,000 yearly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4490866976) |
 | Robinhood | Web Engineer, International | Toronto, ON | 2026-11-09 |  | Greenhouse | [Apply](https://boards.greenhouse.io/robinhood/jobs/8177444?t=gh_src%3D&gh_jid=8177444) |
 | Robinhood | Software Engineer, International Expansion | Toronto, ON | 2026-11-03 |  | Greenhouse | [Apply](https://boards.greenhouse.io/robinhood/jobs/8207701?t=gh_src%3D&gh_jid=8207701) |
 | Konrad | Data Analyst | Toronto, ON | 2026-10-30 |  | Company careers page | [Apply](https://www.konrad.com/careers/job/data-analyst_8109497003) |
@@ -88,9 +87,6 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | Pro-Oceanus Systems Inc. | Product Assembly and Support | Bridgewater, NS | 2026-12-10 | CAD 20 - 22 hourly | Indeed | [Apply](https://ca.indeed.com/viewjob?jk=89a26b9de9200b13) |
 | Deloitte | TetT - Ingénierie IA et données - Solutions liées aux opérations, secteurs et domaines - Stagiaires | Halifax, NS | 2026-12-10 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4498718767) |
 | Ciena | Photonic Card Software Developer - New Grad | Ottawa, ON | 2026-12-10 |  | Company careers page | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379) |
-| targetjobs UK | Software Engineer Graduate Scheme - Halifax | Halifax, NS (Hybrid) | 2026-12-09 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4499067939) |
-| mthree Recruiting Portal | Production Support Analyst /Site Reliability Engineer (SRE) | Halifax, NS | 2026-12-09 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4696016006) |
-| Bibby Ste-Croix | Programmeur(euse) CNC et robotique | Saint-Croix | 2026-12-08 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4497447667) |
 | Wave | Software Engineer, DevOps | Canada | 2026-11-24 | <div> <div>Final compensation is determined based on experience, expertise, and role alignment. Most candidates are hired within the middle of the range, with the upper end reserved for those bringing exceptional depth, impact, and immediate autonomy.</div> <div>&nbsp;</div> <div><strong>We also offer:</strong></div> <ul style="list-style-type: disc;"> <li>Bonus Structure</li> <li>Employer-paid Benefits Plan</li> <li>Health &amp; Wellness Flex Account</li> <li>Wellness Days</li> <li>Paid Holiday Shutdown</li> <li>Wave Days (extra vacation days in the summer)</li> </ul> <div>&nbsp;</div> <div><a href="https://www.waveapps.com/about-us/culture">Visit our site</a>&nbsp;to find out more about life at Wave!</div> </div> | Company careers page | [Apply](https://jobs.lever.co/waveapps/3d167795-9544-4288-99ca-077b2accd5a6/apply) |
 | Ciena | Embedded Software Developer - New Grad | Ottawa, ON | 2026-11-24 | CAD 76,200 - 121,800 yearly | Company careers page | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147) |
 | Stackadapt | Software Engineer, Identity | Canada | 2026-11-16 |  | Greenhouse | [Apply](https://job-boards.greenhouse.io/stackadapt/jobs/4509035009) |
@@ -101,4 +97,4 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | mthree Recruiting Portal | Développeur génie logiciel / Junior Software Developer – Canada (Montreal) | Montreal, QC | 2026-09-14 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4713052006) |
 | mthree Recruiting Portal | Junior Java Developer | Halifax, NS | 2026-09-03 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4710618006) |
 
-1180 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).
+1184 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).
