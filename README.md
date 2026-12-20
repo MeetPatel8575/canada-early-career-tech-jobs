@@ -2,9 +2,9 @@
 
 Junior, new grad, entry-level, intern and co-op software, data and IT roles in Canada, with a focus on Kitchener-Waterloo-Cambridge and the Greater Toronto Area. Many come straight from company careers pages, including small local companies that don't post on LinkedIn.
 
-**75 open roles** · updated 2026-12-20 09:13 UTC · 🆕 = first seen in the last 48 hours
+**82 open roles** · updated 2026-12-20 10:14 UTC · 🆕 = first seen in the last 48 hours
 
-- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (19) · [Remote in Canada](#remote-in-canada) (12) · [Elsewhere in Canada](#elsewhere-in-canada) (41)
+- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (19) · [Remote in Canada](#remote-in-canada) (12) · [Elsewhere in Canada](#elsewhere-in-canada) (48)
 - Spreadsheet: [`jobs.csv`](jobs.csv) · JSON: [`jobs.json`](jobs.json) · recently closed: [`archive.csv`](archive.csv)
 - Google Sheets: in an empty sheet, type `=IMPORTDATA("https://raw.githubusercontent.com/MeetPatel8575/canada-early-career-tech-jobs/main/jobs.csv")` in cell A1. It refreshes about every hour.
 
@@ -63,17 +63,24 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 
 | Company | Role | Location | Posted | Pay | Source | |
 |---|---|---|---|---|---|---|
+| BMO | 🆕 Partner Support Specialist, BMO Investorline (Bilingual in French and English) | Nova Scotia | 2026-12-19 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4495897154) |
+| ADP | 🆕 HCM Consultant, Upmarket Account Services (MAS, Upmarket) | Dartmouth | 2026-12-19 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4494241446) |
+| BMO Groupe financier | 🆕 Spécialiste, Soutien Aux Partenaires, BMO Ligne d’action (Biligue) | Nova Scotia | 2026-12-19 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4495355132) |
+| IBM | 🆕 Associate SAP AI and Process Automation Specialist – 2027 | Bedford | 2026-12-19 | CAD 60,000 yearly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4504317486) |
 | KPMG Canada | DevSecOps Engineer | Hamilton, ON | 2026-12-19 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4488112142) |
 | CGI | 🆕 Business Analyst | Halifax, NS | 2026-12-18 | CAD 60,000 - 110,000 yearly | Indeed | [Apply](https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&JobID=J1226-1768) |
 | Intact | 🆕 Business Analyst - Operations and planning | Halifax, NS | 2026-12-18 | CAD 74,800 - 91,400 yearly | Indeed | [Apply](https://careers.intactfc.com/business-analyst-operations-and-planning/job/R157215) |
 | CGI | 🆕 Product Owner (Digital Products) | Halifax, NS | 2026-12-18 | CAD 65,000 - 130,000 yearly | Indeed | [Apply](https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&JobID=J1226-1757) |
 | Moneris | 🆕 Bilingual (Cantonese/Mandarin) Customer Service Representative - Technical | Lower Sackville, NS | 2026-12-18 | CAD 36,200 - 45,000 yearly | Indeed | [Apply](https://moneris.wd3.myworkdayjobs.com/en-US/Moneris/job/Sackville/Bilingual--Cantonese-Mandarin--Customer-Service-Representative---Technical_JR105894) |
 | Ultra Maritime | 🆕 Test Engineer | Dartmouth | 2026-12-18 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4479584627) |
-| Royal Bank of Canada | 🆕 2027 Summer Student Opportunities Capital Markets, QTS - Software Developer, 4 months, Halifax | Bedford | 2026-12-18 |  | Glassdoor | [Apply](https://www.glassdoor.ca/job-listing/j?jl=1010357543255) |
+| Royal Bank of Canada | 🆕 2027 Summer Student Opportunities Capital Markets, QTS - Software Developer, 4 months, Halifax | Bedford | 2026-12-18 | CAD 68,200 - 108,250 yearly | Glassdoor | [Apply](https://www.glassdoor.ca/job-listing/j?jl=1010357543255) |
+| EY | 🆕 HR Systems and Process Specialist (9-month contract) | Halifax, NS | 2026-12-18 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4486551734) |
 | RBC | 2027 Summer Student Opportunities Capital Markets, QTS - Software Developer, 4 months, Halifax | Bedford, NS | 2026-12-18 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4503462297) |
 | Supercity Office Systems | 🆕 Help Desk Analyst | Dartmouth, NS | 2026-12-17 | CAD 45,000 - 55,000 yearly | Indeed | [Apply](https://jobs.employmenthero.com/application_jobs/5e6c355d-422d-42ad-91eb-1cd654a17302/view) |
 | Province of Nova Scotia | 🆕 Technical Specialist (Computer Services Officer 3) | Halifax, NS | 2026-12-17 | CAD 2,913 - 3,547 monthly | Indeed | [Apply](https://jobs.novascotia.ca/job/HALIFAX-Technical-Specialist-%28Computer-Services-Officer-3%29-NS-B3K-2A6/609101617) |
 | Scotia Investments Limited | 🆕 Business Intelligence Analyst | Bedford, NS | 2026-12-17 | CAD 65,000 - 75,000 yearly | Indeed | [Apply](https://ca.indeed.com/viewjob?jk=22288564b1a00aed) |
+| Bell | 🆕 Account Service Coordinator, Bell Mobility | Halifax, NS | 2026-12-17 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4503743948) |
+| Bell | 🆕 Coordinateur, service des comptes, Bell Mobilité | Halifax, NS | 2026-12-17 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4503703968) |
 | Lockheed Martin | 🆕 Systems Engineer Associate-CSI ISS (In Service Support) | Meaghers Grant, NS | 2026-12-17 |  | Indeed | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478567853?domain=lockheedmartin.com) |
 | Lockheed Martin | 🆕 Cybersecurity Verification & Validation (V&V) Test Engineer | Halifax, NS | 2026-12-16 | CAD 91,250 - 119,750 yearly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4484175445) |
 | CGI | Tableau Developer | Halifax, NS | 2026-12-16 | CAD 65,000 - 130,000 yearly | Indeed | [Apply](https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&JobID=J1226-0781) |
