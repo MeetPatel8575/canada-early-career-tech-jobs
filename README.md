@@ -2,9 +2,9 @@
 
 Junior, new grad, entry-level, intern and co-op software, data and IT roles in Canada, with a focus on Kitchener-Waterloo-Cambridge and the Greater Toronto Area. Many come straight from company careers pages, including small local companies that don't post on LinkedIn.
 
-**75 open roles** · updated 2026-12-21 21:41 UTC · 🆕 = first seen in the last 48 hours
+**74 open roles** · updated 2026-12-21 23:41 UTC · 🆕 = first seen in the last 48 hours
 
-- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (19) · [Remote in Canada](#remote-in-canada) (10) · [Elsewhere in Canada](#elsewhere-in-canada) (43)
+- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (19) · [Remote in Canada](#remote-in-canada) (10) · [Elsewhere in Canada](#elsewhere-in-canada) (42)
 - Spreadsheet: [`jobs.csv`](jobs.csv) · JSON: [`jobs.json`](jobs.json) · recently closed: [`archive.csv`](archive.csv)
 - Google Sheets: in an empty sheet, type `=IMPORTDATA("https://raw.githubusercontent.com/MeetPatel8575/canada-early-career-tech-jobs/main/jobs.csv")` in cell A1. It refreshes about every hour.
 
@@ -90,7 +90,6 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | Medavie | Business Support Analyst- 18 Month Term (Hybrid) | Nova Scotia (Hybrid) | 2026-12-14 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4499630471) |
 | The Seaboard Transport Group | Revenue Analyst | Dartmouth | 2026-12-14 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4502208119) |
 | CGI | Salesforce Developer | Halifax, NS | 2026-12-14 | CAD 60,000 - 110,000 yearly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4501990692) |
-| Deloitte | OperateNext - Services de gestion des Services de gestion des applications- Nouveaux diplômés 2027 | Halifax, NS | 2026-12-13 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4500913414) |
 | Royal Bank of Canada | Full Stack Developer | Halifax, NS | 2026-12-13 | CAD 75,500 - 109,750 yearly | Glassdoor | [Apply](https://www.glassdoor.ca/job-listing/j?jl=1010352547681) |
 | Nova Scotia Power | Inventory Analyst | Halifax, NS | 2026-12-12 |  | Indeed | [Apply](http://careers.emera.com/jobs/7701/job) |
 | RBC | Full Stack Developer | Halifax, NS | 2026-12-12 |  | Indeed | [Apply](https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194162&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194162%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D239b327d-f5c3-11f1-a9ea-7733268598c7%26rx_job%3DR-0000194162%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T080404Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic) |
@@ -105,4 +104,4 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | mthree Recruiting Portal | Junior Java Developer | Halifax, NS | 2026-09-03 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4710618006) |
 | mthree Recruiting Portal | Développeur génie logiciel / Junior Software Developer – Canada (Montreal) | Montreal, QC | 2024-06-04 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374534006) |
 
-1191 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).
+1192 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).
