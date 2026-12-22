@@ -2,9 +2,9 @@
 
 Junior, new grad, entry-level, intern and co-op software, data and IT roles in Canada, with a focus on Kitchener-Waterloo-Cambridge and the Greater Toronto Area. Many come straight from company careers pages, including small local companies that don't post on LinkedIn.
 
-**76 open roles** · updated 2026-12-22 07:10 UTC · 🆕 = first seen in the last 48 hours
+**79 open roles** · updated 2026-12-22 08:11 UTC · 🆕 = first seen in the last 48 hours
 
-- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (19) · [Remote in Canada](#remote-in-canada) (10) · [Elsewhere in Canada](#elsewhere-in-canada) (44)
+- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (19) · [Remote in Canada](#remote-in-canada) (10) · [Elsewhere in Canada](#elsewhere-in-canada) (47)
 - Spreadsheet: [`jobs.csv`](jobs.csv) · JSON: [`jobs.json`](jobs.json) · recently closed: [`archive.csv`](archive.csv)
 - Google Sheets: in an empty sheet, type `=IMPORTDATA("https://raw.githubusercontent.com/MeetPatel8575/canada-early-career-tech-jobs/main/jobs.csv")` in cell A1. It refreshes about every hour.
 
@@ -63,8 +63,11 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 |---|---|---|---|---|---|---|
 | Jazz Aviation LP | 🆕 Maintenance Operations Analyst | Halifax, NS | 2026-12-22 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4503132969) |
 | Compugen Inc. | 🆕 Bilingual (EN/FR) Service Desk Analyst | Canada | 2026-12-22 | CAD 23 - 33 hourly | Glassdoor | [Apply](https://www.glassdoor.ca/job-listing/j?jl=1010359844500) |
+| Government of Nova Scotia | 🆕 Revenue Policy Officer | Halifax, NS | 2026-12-22 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4505101365) |
+| UPLAND / Planning + Design | 🆕 Development Planner | Halifax, NS | 2026-12-22 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4504070037) |
 | CloudKettle | 🆕 Salesforce QA Analyst | Halifax, NS (Hybrid) | 2026-12-21 | CAD 85,000 - 95,000 yearly | Indeed | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bac8b058-33cf-427f-837d-a045403bf4e9&ccId=19000101_000001&jobId=596659&lang=en_CA) |
 | Kainos | 🆕 Workday EDM Forward Deployed Engineer (HCM Consultant) | Kings | 2026-12-21 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4480527202) |
+| Scotiabank | 🆕 Credit Solutions Associate | Halifax, NS | 2026-12-21 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4504076525) |
 | BMO | 🆕 Partner Support Specialist, BMO Investorline (Bilingual in French and English) | Nova Scotia | 2026-12-19 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4495897154) |
 | ADP | 🆕 HCM Consultant, Upmarket Account Services (MAS, Upmarket) | Dartmouth | 2026-12-19 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4494241446) |
 | BMO Groupe financier | 🆕 Spécialiste, Soutien Aux Partenaires, BMO Ligne d’action (Biligue) | Nova Scotia | 2026-12-19 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4495355132) |
