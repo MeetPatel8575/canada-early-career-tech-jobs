@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 06:10 UTC",
- "count": 75,
+ "updated": "2026-12-22 07:10 UTC",
+ "count": 76,
  "jobs": [
   {
    "id": "6a05e3044c",
@@ -17,6 +17,22 @@
    "level": "Junior / Entry",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4503132969"
+  },
+  {
+   "id": "79ba0165e3",
+   "title": "Bilingual (EN/FR) Service Desk Analyst",
+   "company": "Compugen Inc.",
+   "city": "Canada",
+   "province": "",
+   "location": "Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "pay": "CAD 23 - 33 hourly",
+   "experience": "2+ years",
+   "level": "Junior / Entry",
+   "source": "Glassdoor",
+   "link": "https://www.glassdoor.ca/job-listing/j?jl=1010359844500"
   },
   {
    "id": "e4b7772561",
