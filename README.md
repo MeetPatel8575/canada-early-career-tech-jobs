@@ -2,9 +2,9 @@
 
 Junior, new grad, entry-level, intern and co-op software, data and IT roles in Canada, with a focus on Kitchener-Waterloo-Cambridge and the Greater Toronto Area. Many come straight from company careers pages, including small local companies that don't post on LinkedIn.
 
-**79 open roles** · updated 2026-12-23 00:02 UTC · 🆕 = first seen in the last 48 hours
+**78 open roles** · updated 2026-12-23 01:43 UTC · 🆕 = first seen in the last 48 hours
 
-- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (19) · [Remote in Canada](#remote-in-canada) (11) · [Elsewhere in Canada](#elsewhere-in-canada) (46)
+- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (19) · [Remote in Canada](#remote-in-canada) (11) · [Elsewhere in Canada](#elsewhere-in-canada) (45)
 - Spreadsheet: [`jobs.csv`](jobs.csv) · JSON: [`jobs.json`](jobs.json) · recently closed: [`archive.csv`](archive.csv)
 - Google Sheets: in an empty sheet, type `=IMPORTDATA("https://raw.githubusercontent.com/MeetPatel8575/canada-early-career-tech-jobs/main/jobs.csv")` in cell A1. It refreshes about every hour.
 
@@ -93,7 +93,6 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | Lockheed Martin | Systems Engineer Associate-CSI ISS (In Service Support) | Meaghers Grant, NS | 2026-12-17 |  | Indeed | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478567853?domain=lockheedmartin.com) |
 | Lockheed Martin | Cybersecurity Verification & Validation (V&V) Test Engineer | Halifax, NS | 2026-12-16 | CAD 91,250 - 119,750 yearly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4484175445) |
 | CGI | Tableau Developer | Halifax, NS | 2026-12-16 | CAD 65,000 - 130,000 yearly | Indeed | [Apply](https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&JobID=J1226-0781) |
-| Remote Dev Jobs | Simulation, Stability and Control Engineer | Dominion | 2026-12-15 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4502783823) |
 | Experis | Full Stack Engineer | Halifax, NS (Hybrid) | 2026-12-15 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4501415141) |
 | CGI | Data Migration Analyst / SQL Developer (Microsoft Dynamics GP to Dynamics 365 Finance & Operations) | Halifax, NS | 2026-12-15 | CAD 65,000 - 130,000 yearly | Indeed | [Apply](https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&JobID=J1226-1266) |
 | Deloitte | Dayforce Technical Consultant | Halifax, NS (Hybrid) | 2026-12-15 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4502605481) |
@@ -109,4 +108,4 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | mthree Recruiting Portal | Junior Java Developer | Halifax, NS | 2026-09-03 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4710618006) |
 | mthree Recruiting Portal | Développeur génie logiciel / Junior Software Developer – Canada (Montreal) | Montreal, QC | 2024-06-04 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374534006) |
 
-1199 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).
+1200 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).
