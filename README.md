@@ -2,7 +2,7 @@
 
 Junior, new grad, entry-level, intern and co-op software, data and IT roles in Canada, with a focus on Kitchener-Waterloo-Cambridge and the Greater Toronto Area. Many come straight from company careers pages, including small local companies that don't post on LinkedIn.
 
-**78 open roles** · updated 2026-12-23 01:43 UTC · 🆕 = first seen in the last 48 hours
+**78 open roles** · updated 2026-12-23 06:42 UTC · 🆕 = first seen in the last 48 hours
 
 - [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (19) · [Remote in Canada](#remote-in-canada) (11) · [Elsewhere in Canada](#elsewhere-in-canada) (45)
 - Spreadsheet: [`jobs.csv`](jobs.csv) · JSON: [`jobs.json`](jobs.json) · recently closed: [`archive.csv`](archive.csv)
@@ -67,7 +67,7 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | Government of Nova Scotia | 🆕 Revenue Policy Officer | Halifax, NS | 2026-12-22 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4505101365) |
 | UPLAND / Planning + Design | 🆕 Development Planner | Halifax, NS | 2026-12-22 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4504070037) |
 | Deloitte | 🆕 Conseiller ou conseillère en soutien Oracle Cloud - gestion du capital humain - Services d'exécution 1 | Halifax, NS | 2026-12-22 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4496632396) |
-| Deloitte | 🆕 Product Scrum & Functional Consultant - Operate | Halifax, NS (Hybrid) | 2026-12-22 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4496768639) |
+| Deloitte | 🆕 Product Scrum & Functional Consultant - Operate | Halifax, NS | 2026-12-22 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4496768639) |
 | Expedia Group | IT Technical Support Tech | Montreal, QC | 2026-12-22 |  | Workday | [Apply](https://expedia.wd108.myworkdayjobs.com/search/job/Canada---Quebec---Montreal/IT-Technical-Support-Tech_R-111217-1) |
 | CloudKettle | 🆕 Salesforce QA Analyst | Halifax, NS (Hybrid) | 2026-12-21 | CAD 85,000 - 95,000 yearly | Indeed | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bac8b058-33cf-427f-837d-a045403bf4e9&ccId=19000101_000001&jobId=596659&lang=en_CA) |
 | Kainos | 🆕 Workday EDM Forward Deployed Engineer (HCM Consultant) | Kings | 2026-12-21 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4480527202) |
