@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-23 06:42 UTC",
- "count": 78,
+ "updated": "2026-12-23 09:44 UTC",
+ "count": 79,
  "jobs": [
+  {
+   "id": "3b4ad0c5b6",
+   "title": "Service Desk Analyst",
+   "company": "ABM Integrated Solutions",
+   "city": "Dartmouth",
+   "province": "NS",
+   "location": "Dartmouth, NS, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23",
+   "pay": "CAD 43,500 yearly",
+   "experience": "",
+   "level": "",
+   "source": "Indeed",
+   "link": "https://ca.indeed.com/viewjob?jk=227917e36b25ba60"
+  },
   {
    "id": "6a05e3044c",
    "title": "Maintenance Operations Analyst",

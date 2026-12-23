@@ -2,9 +2,9 @@
 
 Junior, new grad, entry-level, intern and co-op software, data and IT roles in Canada, with a focus on Kitchener-Waterloo-Cambridge and the Greater Toronto Area. Many come straight from company careers pages, including small local companies that don't post on LinkedIn.
 
-**78 open roles** · updated 2026-12-23 06:42 UTC · 🆕 = first seen in the last 48 hours
+**79 open roles** · updated 2026-12-23 09:44 UTC · 🆕 = first seen in the last 48 hours
 
-- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (19) · [Remote in Canada](#remote-in-canada) (11) · [Elsewhere in Canada](#elsewhere-in-canada) (45)
+- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (19) · [Remote in Canada](#remote-in-canada) (11) · [Elsewhere in Canada](#elsewhere-in-canada) (46)
 - Spreadsheet: [`jobs.csv`](jobs.csv) · JSON: [`jobs.json`](jobs.json) · recently closed: [`archive.csv`](archive.csv)
 - Google Sheets: in an empty sheet, type `=IMPORTDATA("https://raw.githubusercontent.com/MeetPatel8575/canada-early-career-tech-jobs/main/jobs.csv")` in cell A1. It refreshes about every hour.
 
@@ -62,6 +62,7 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 
 | Company | Role | Location | Posted | Pay | Source | |
 |---|---|---|---|---|---|---|
+| ABM Integrated Solutions | 🆕 Service Desk Analyst | Dartmouth, NS | 2026-12-22 | CAD 43,500 yearly | Indeed | [Apply](https://ca.indeed.com/viewjob?jk=227917e36b25ba60) |
 | Jazz Aviation LP | 🆕 Maintenance Operations Analyst | Halifax, NS | 2026-12-22 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4503132969) |
 | Compugen Inc. | 🆕 Bilingual (EN/FR) Service Desk Analyst | Canada | 2026-12-22 | CAD 23 - 33 hourly | Glassdoor | [Apply](https://www.glassdoor.ca/job-listing/j?jl=1010359844500) |
 | Government of Nova Scotia | 🆕 Revenue Policy Officer | Halifax, NS | 2026-12-22 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4505101365) |
