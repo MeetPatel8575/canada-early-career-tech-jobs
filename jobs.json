@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 23:01 UTC",
- "count": 77,
+ "updated": "2026-12-23 00:02 UTC",
+ "count": 79,
  "jobs": [
   {
    "id": "6a05e3044c",
@@ -113,6 +113,38 @@
    "level": "",
    "source": "Lever",
    "link": "https://jobs.lever.co/pointclickcare/028f90e1-8cfb-49e0-b81b-0e5d0598e542/apply"
+  },
+  {
+   "id": "8d079fde05",
+   "title": "Conseiller ou conseillère en soutien Oracle Cloud - gestion du capital humain - Services d'exécution 1",
+   "company": "Deloitte",
+   "city": "Halifax",
+   "province": "NS",
+   "location": "Halifax, Nova Scotia, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "pay": "",
+   "experience": "",
+   "level": "",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4496632396"
+  },
+  {
+   "id": "07e97d31fc",
+   "title": "Product Scrum & Functional Consultant - Operate",
+   "company": "Deloitte",
+   "city": "Halifax",
+   "province": "NS",
+   "location": "Halifax, Nova Scotia, Canada",
+   "workplace": "Hybrid",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "pay": "",
+   "experience": "",
+   "level": "",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4496768639"
   },
   {
    "id": "15063e9921",
