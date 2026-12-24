@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 07:16 UTC",
- "count": 83,
+ "updated": "2026-12-24 08:16 UTC",
+ "count": 84,
  "jobs": [
   {
    "id": "81d6e43867",
@@ -49,6 +49,22 @@
    "level": "",
    "source": "Linkedin",
    "link": "https://www.linkedin.com/jobs/view/4496628664"
+  },
+  {
+   "id": "5d5809d737",
+   "title": "Observability Platform Consultant (Datadog/AWS)",
+   "company": "CGI",
+   "city": "Halifax",
+   "province": "NS",
+   "location": "Halifax, Nova Scotia, Canada",
+   "workplace": "On-site",
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-24",
+   "pay": "",
+   "experience": "",
+   "level": "",
+   "source": "Linkedin",
+   "link": "https://www.linkedin.com/jobs/view/4478628933"
   },
   {
    "id": "bb85176b65",

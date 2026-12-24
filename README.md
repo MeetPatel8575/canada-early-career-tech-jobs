@@ -2,9 +2,9 @@
 
 Junior, new grad, entry-level, intern and co-op software, data and IT roles in Canada, with a focus on Kitchener-Waterloo-Cambridge and the Greater Toronto Area. Many come straight from company careers pages, including small local companies that don't post on LinkedIn.
 
-**83 open roles** · updated 2026-12-24 07:16 UTC · 🆕 = first seen in the last 48 hours
+**84 open roles** · updated 2026-12-24 08:16 UTC · 🆕 = first seen in the last 48 hours
 
-- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (19) · [Remote in Canada](#remote-in-canada) (11) · [Elsewhere in Canada](#elsewhere-in-canada) (50)
+- [Kitchener-Waterloo-Cambridge](#kitchener-waterloo-cambridge) (3) · [Greater Toronto Area](#greater-toronto-area) (19) · [Remote in Canada](#remote-in-canada) (11) · [Elsewhere in Canada](#elsewhere-in-canada) (51)
 - Spreadsheet: [`jobs.csv`](jobs.csv) · JSON: [`jobs.json`](jobs.json) · recently closed: [`archive.csv`](archive.csv)
 - Google Sheets: in an empty sheet, type `=IMPORTDATA("https://raw.githubusercontent.com/MeetPatel8575/canada-early-career-tech-jobs/main/jobs.csv")` in cell A1. It refreshes about every hour.
 
@@ -65,6 +65,7 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | IBM | 🆕 Associate Applied AI Specialist – Front-End Development – 2027 | Bedford | 2026-12-23 | CAD 60,000 - 70,000 yearly | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4503860443) |
 | BDO Canada | 🆕 Business Analyst, Data & Analytics (New Grad) - May 2027 | Halifax, NS | 2026-12-23 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4505969458) |
 | Deloitte | 🆕 Ingénieur ou ingénieure de données - Conseiller ou conseillère Databricks | Halifax, NS | 2026-12-23 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4496628664) |
+| CGI | 🆕 Observability Platform Consultant (Datadog/AWS) | Halifax, NS | 2026-12-23 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4478628933) |
 | Deloitte | Ingénieur ou ingénieure de recherche en IA | Montreal, QC | 2026-12-23 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4496638218) |
 | ABM Integrated Solutions | 🆕 Service Desk Analyst | Dartmouth, NS | 2026-12-22 | CAD 43,500 yearly | Indeed | [Apply](https://ca.indeed.com/viewjob?jk=227917e36b25ba60) |
 | Jazz Aviation LP | 🆕 Maintenance Operations Analyst | Halifax, NS | 2026-12-22 |  | Linkedin | [Apply](https://www.linkedin.com/jobs/view/4503132969) |
@@ -113,4 +114,4 @@ Junior, new grad, entry-level, intern and co-op software, data and IT roles in C
 | mthree Recruiting Portal | Junior Java Developer | Halifax, NS | 2026-09-03 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4710618006) |
 | mthree Recruiting Portal | Développeur génie logiciel / Junior Software Developer – Canada (Montreal) | Montreal, QC | 2024-06-04 |  | Company careers page | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374534006) |
 
-1162 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).
+1161 roles that closed in the last 60 days are in [`archive.csv`](archive.csv).
